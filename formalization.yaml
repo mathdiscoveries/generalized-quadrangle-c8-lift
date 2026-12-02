@@ -31,12 +31,12 @@ sources:
   - title: "No C8-Free (p_1, l_1)-Lift of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}"
     authors:
       - "Tyler B. Hughes"
-    id: "https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift"
+    id: "https://doi.org/10.5281/zenodo.24745964"
     type: other
-    location: "https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift"
+    location: "https://doi.org/10.5281/zenodo.24745964"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion claim ledger (lean/sources/claims.md) and planned catalog page / verification archive (not yet published; no companion manuscript yet). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+    note: "Companion claim ledger (lean/sources/claims.md) and planned catalog page / verification archive (not yet published; no companion manuscript yet). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift."
   - title: "Some families of graphs, hypergraphs and digraphs defined by triangular systems of polynomial equations"
     authors:
       - "Felix Lazebnik"

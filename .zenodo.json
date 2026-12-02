@@ -22,6 +22,11 @@
   ],
   "related_identifiers": [
     {
+      "identifier": "https://doi.org/10.5281/zenodo.24745964",
+      "relation": "isSupplementTo",
+      "resource_type": "publication-preprint"
+    },
+    {
       "identifier": "https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift",
       "relation": "isSupplementTo",
       "resource_type": "other"
