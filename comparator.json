@@ -1,0 +1,30 @@
+{
+  "challenge_module": "Challenge",
+  "solution_module": "Solution",
+  "theorem_names": [
+    "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+    "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+    "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+    "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+    "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+    "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+    "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+    "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+    "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+    "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+    "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+    "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27"
+  ],
+  "definition_names": [],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ]
+}

@@ -1,0 +1,1713 @@
+{
+  "status": "PASS",
+  "mode": "full_kernel_build",
+  "pure_init_fast_path": false,
+  "verify_file": "GeneralizedQuadrangleC8Lift/Verify.lean",
+  "declarations_verified": 69,
+  "axioms_stdout_sha256": "2faa4ceb3452e19d39daa166b10823c61bf2344d8738899af99bc2633f4d8fc7",
+  "kernel_bound": true,
+  "spec_footguns": [
+    {
+      "file": "Challenge.lean",
+      "line": 88,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedQuadrangleC8Lift.det3",
+      "snippet": "(u j - u i) * (v k - v i) - (u k - u i) * (v j - v i)",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 96,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedQuadrangleC8Lift.q4Form",
+      "snippet": "w₀ * w₀ * (u i₀ - u i₁) + (w₀ + w₁) * (w₀ + w₁) * (u i₁ - u i₂) +",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 103,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "snippet": "(hnp : ¬ IsPlanar fun a => g a b - g a b') :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    },
+    {
+      "file": "Challenge.lean",
+      "line": 110,
+      "kind": "nat_truncating_sub",
+      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "snippet": "(hq : ∀ b b' : ZMod p, b ≠ b' → IsQuadraticFunction fun a => g a b - g a b') :",
+      "details": [],
+      "sources": [
+        "static"
+      ]
+    }
+  ],
+  "fidelity": {
+    "ok": true,
+    "file": "fidelity.json",
+    "schema_version": 2,
+    "strict": true,
+    "kernel_bound": true,
+    "total_claims": 18,
+    "exact_lean_claims": 18,
+    "lean_coverage_pct": 100.0,
+    "counts_by_fidelity": {
+      "exact": 18,
+      "weaker": 0,
+      "different": 0,
+      "unformalized": 0
+    },
+    "g11_summary": "18 of 18 claims exact in Lean",
+    "auditors_count": 1,
+    "errors": []
+  },
+  "fidelity_evidence_sha256": "43925a45ddd54916bfb361f19d9550da1e8aeae487d9e23731b875084480590d",
+  "kernel_audit": {
+    "ok": true,
+    "theorem_types": {
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": "∀ (p : Nat),   Nat.Prime p →     ∀ (g : ZMod p → ZMod p → ZMod p) (b b' : ZMod p),       Ne b b' →         Not (GeneralizedQuadrangleC8Lift.IsPlanar fun a => instHSub.hSub (g a b) (g a b')) →           (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": "∀ (p : Nat),   Nat.Prime p →     instLENat.le 5 p →       ∀ (g : ZMod p → ZMod p → ZMod p),         (∀ (b b' : ZMod p),             Ne b b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun a => instHSub.hSub (g a b) (g a b')) →           (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": "∀ (p : Nat),   Nat.Prime p →     instLENat.le 5 p →       GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p →         ∀ (g : ZMod p → ZMod p → ZMod p),           (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": "∀ (p : Nat) (g : ZMod p → ZMod p → ZMod p),   Nonempty     ((GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g).Iso       (GeneralizedQuadrangleC8Lift.quadrangleLift p fun x y => g y x))",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": "∀ (p : Nat),   Nat.Prime p →     instLENat.le 5 p →       GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p →         ∀ (g : ZMod p → ZMod p → ZMod p),           (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5),   (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift 5 g)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5),   (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 g)",
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": "∀ {F : Type u_1} [inst : CommRing F] (G₂ G₃ G₄ : F → F → F) (a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ : F),   Eq (GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →     Eq (GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →       Eq (GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →         Ne a₀ a₁ →           Ne a₁ a₂ →             Ne a₂ a₃ →               Ne a₃ a₀ →                 Ne b₀ b₁ →                   Ne b₁ b₂ →                     Ne b₂ b₃ →                       Ne b₃ b₀ →                         Or (Ne a₀ a₂)                             (Or (Ne (GeneralizedQuadrangleC8Lift.dP G₂ a₀ a₁ a₂ b₀ b₁) 0)                               (Or (Ne (GeneralizedQuadrangleC8Lift.dP G₃ a₀ a₁ a₂ b₀ b₁) 0)                                 (Ne (GeneralizedQuadrangleC8Lift.dP G₄ a₀ a₁ a₂ b₀ b₁) 0))) →                           Or (Ne a₁ a₃)                               (Or (Ne (GeneralizedQuadrangleC8Lift.dP G₂ a₁ a₂ a₃ b₁ b₂) 0)                                 (Or (Ne (GeneralizedQuadrangleC8Lift.dP G₃ a₁ a₂ a₃ b₁ b₂) 0)                                   (Ne (GeneralizedQuadrangleC8Lift.dP G₄ a₁ a₂ a₃ b₁ b₂) 0))) →                             Or (Ne b₀ b₂)                                 (Or (Ne (GeneralizedQuadrangleC8Lift.dL G₂ a₁ a₂ b₀ b₁ b₂) 0)                                   (Or (Ne (GeneralizedQuadrangleC8Lift.dL G₃ a₁ a₂ b₀ b₁ b₂) 0)                                     (Ne (GeneralizedQuadrangleC8Lift.dL G₄ a₁ a₂ b₀ b₁ b₂) 0))) →                               Or (Ne b₁ b₃)                                   (Or (Ne (GeneralizedQuadrangleC8Lift.dL G₂ a₂ a₃ b₁ b₂ b₃) 0)                                     (Or (Ne (GeneralizedQuadrangleC8Lift.dL G₃ a₂ a₃ b₁ b₂ b₃) 0)                                       (Ne (GeneralizedQuadrangleC8Lift.dL G₄ a₂ a₃ b₁ b₂ b₃) 0))) →                                 (SimpleGraph.cycleGraph 8).IsContained                                   (GeneralizedQuadrangleC8Lift.bg4Graph (fun p₁ l₁ => G₂ p₁ l₁)                                     (fun p₁ l₁ x x_1 => G₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => G₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],   Eq (ringChar F) 2 →     instLENat.le 4 (Fintype.card F) →       ∀ (f₂ f₃ f₄ : F → F → F),         (SimpleGraph.cycleGraph 8).IsContained           (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],   instLENat.le 4 (Fintype.card F) →     ∀ (g₂ g₃ g₄ : F → F),       (SimpleGraph.cycleGraph 8).IsContained         (GeneralizedQuadrangleC8Lift.bg4Graph (fun p₁ l₁ => instHMul.hMul (g₂ p₁) l₁)           (fun p₁ l₁ x x_1 => instHMul.hMul (g₃ p₁) l₁) fun p₁ l₁ x x_1 x_2 x_3 => instHMul.hMul (g₄ p₁) l₁)",
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": "∀ {F : Type u_1} [inst : Field F] {m : Nat},   Ne 2 0 →     ∀ (c : F → Fin m) (pos : F → Fin 3),       (∀ (b b' : F), Eq (c b) (c b') → Eq (pos b) (pos b') → Eq b b') →         ∀ (u v : Fin m → F),           (∀ (i j : Fin m), instLTFin.lt i j → Ne (u i) (u j)) →             (∀ (i j k : Fin m),                 instLTFin.lt i j → instLTFin.lt j k → Ne (GeneralizedQuadrangleC8Lift.det3 u v i j k) 0) →               (∀ (a b c d : Fin m),                   instLTFin.lt a b →                     instLTFin.lt b c →                       instLTFin.lt c d →                         And (Ne (GeneralizedQuadrangleC8Lift.q4Form u v a b c d) 0)                           (And (Ne (GeneralizedQuadrangleC8Lift.q4Form u v a b d c) 0)                             (Ne (GeneralizedQuadrangleC8Lift.q4Form u v a c b d) 0))) →                 Not                   ((SimpleGraph.cycleGraph 8).IsContained                     (GeneralizedQuadrangleC8Lift.bg4Graph (fun p₁ l₁ => instHMul.hMul p₁ (u (c l₁)))                       (fun p₁ l₁ x x_1 => instHMul.hMul p₁ (v (c l₁))) fun p₁ l₁ x x_1 x_2 x_3 =>                       instHMul.hMul (instHPow.hPow p₁ 2) (u (c l₁))))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": "Exists fun f₂ =>   Exists fun f₃ =>     Exists fun f₄ =>       Not         ((SimpleGraph.cycleGraph 8).IsContained           (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": "Exists fun f₂ =>   Exists fun f₃ =>     Exists fun f₄ =>       Not         ((SimpleGraph.cycleGraph 8).IsContained           (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": "Exists fun f₂ =>   Exists fun f₃ =>     Exists fun f₄ =>       Not         ((SimpleGraph.cycleGraph 8).IsContained           (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": "Exists fun f₂ =>   Exists fun f₃ =>     Exists fun f₄ =>       Not         ((SimpleGraph.cycleGraph 8).IsContained           (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],   Eq (Fintype.card F) 25 →     Exists fun f₂ =>       Exists fun f₃ =>         Exists fun f₄ =>           Not             ((SimpleGraph.cycleGraph 8).IsContained               (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 =>                 f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F],   Eq (Fintype.card F) 27 →     Exists fun f₂ =>       Exists fun f₃ =>         Exists fun f₄ =>           Not             ((SimpleGraph.cycleGraph 8).IsContained               (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 =>                 f₄ p₁ l₁))",
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk": "∀ {F : Type u_1} [inst : CommRing F] (G₂ G₃ G₄ : F → F → F) (a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ : F),   Eq (GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →     Eq (GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →       Eq (GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃) 0 →         Ne a₀ a₁ →           Ne a₁ a₂ →             Ne a₂ a₃ →               Ne a₃ a₀ →                 Ne b₀ b₁ →                   Ne b₁ b₂ →                     Ne b₂ b₃ →                       Ne b₃ b₀ →                         Or (Ne a₀ a₂)                             (Ne                               (instHAdd.hAdd (instHSub.hSub (G₂ a₁ b₀) (G₂ a₀ b₀))                                 (instHSub.hSub (G₂ a₂ b₁) (G₂ a₁ b₁)))                               0) →                           Or (Ne a₁ a₃)                               (Ne                                 (instHAdd.hAdd (instHSub.hSub (G₂ a₂ b₁) (G₂ a₁ b₁))                                   (instHSub.hSub (G₂ a₃ b₂) (G₂ a₂ b₂)))                                 0) →                             Or (Ne b₀ b₂)                                 (Ne                                   (instHAdd.hAdd (instHSub.hSub (G₂ a₁ b₁) (G₂ a₁ b₀))                                     (instHSub.hSub (G₂ a₂ b₂) (G₂ a₂ b₁)))                                   0) →                               Or (Ne b₁ b₃)                                   (Ne                                     (instHAdd.hAdd (instHSub.hSub (G₂ a₂ b₂) (G₂ a₂ b₁))                                       (instHSub.hSub (G₂ a₃ b₃) (G₂ a₃ b₂)))                                     0) →                                 (SimpleGraph.cycleGraph 8).IsContained                                   (GeneralizedQuadrangleC8Lift.bg4Graph (fun p₁ l₁ => G₂ p₁ l₁)                                     (fun p₁ l₁ x x_1 => G₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => G₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_main": "∀ {p : Nat},   Nat.Prime p →     ∀ (g : ZMod p → ZMod p → ZMod p) (x a₀ t : ZMod p),       Ne 2 0 →         Ne x 0 →           Ne x 1 →             Ne x 2 →               Ne t 0 →                 Eq                     (GeneralizedQuadrangleC8Lift.hol4 g a₀                       (instHAdd.hAdd a₀ (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₀ x)))                       (instHAdd.hAdd (instHAdd.hAdd a₀ (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₀ x)))                         (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₁ x)))                       (instHAdd.hAdd                         (instHAdd.hAdd (instHAdd.hAdd a₀ (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₀ x)))                           (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₁ x)))                         (instHMul.hMul t (GeneralizedQuadrangleC8Lift.mw₂ x)))                       0 1 2 x)                     0 →                   (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_reordered": "∀ {p : Nat},   Nat.Prime p →     instLENat.le 5 p →       ∀ (g : ZMod p → ZMod p → ZMod p),         Eq (GeneralizedQuadrangleC8Lift.hol4 g 0 (-2) 4 6 0 1 3 2) 0 →           (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.nf5_check": "∀ (y₂ y₃ y₄ : ZMod 5),   (∀ (s : ZMod 5),       Ne s 0 →         ∀ (x x' : ZMod 5),           Eq               (instHSub.hSub (GeneralizedQuadrangleC8Lift.nf5 y₂ y₃ y₄ (instHAdd.hAdd x s))                 (GeneralizedQuadrangleC8Lift.nf5 y₂ y₃ y₄ x))               (instHSub.hSub (GeneralizedQuadrangleC8Lift.nf5 y₂ y₃ y₄ (instHAdd.hAdd x' s))                 (GeneralizedQuadrangleC8Lift.nf5 y₂ y₃ y₄ x')) →             Eq x x') →     Exists fun α =>       And (Ne α 0)         (∀ (x : ZMod 5),           Eq (GeneralizedQuadrangleC8Lift.nf5 y₂ y₃ y₄ x) (instHMul.hMul α (instHSub.hSub (instHMul.hMul x x) x)))",
+      "GeneralizedQuadrangleC8Lift.c8_of_constant_columns": "∀ {F : Type u_1} [inst : CommRing F] (G₂ G₃ G₄ : F → F → F),   (∀ (x x' b b' : F), Eq (instHSub.hSub (G₂ x b) (G₂ x b')) (instHSub.hSub (G₂ x' b) (G₂ x' b'))) →     (∀ (x x' b b' : F), Eq (instHSub.hSub (G₃ x b) (G₃ x b')) (instHSub.hSub (G₃ x' b) (G₃ x' b'))) →       (∀ (x x' b b' : F), Eq (instHSub.hSub (G₄ x b) (G₄ x b')) (instHSub.hSub (G₄ x' b) (G₄ x' b'))) →         ∀ (e₀ e₁ e₂ e₃ : F),           Ne e₀ e₁ →             Ne e₀ e₂ →               Ne e₀ e₃ →                 Ne e₁ e₂ →                   Ne e₁ e₃ →                     Ne e₂ e₃ →                       (SimpleGraph.cycleGraph 8).IsContained                         (GeneralizedQuadrangleC8Lift.bg4Graph (fun p₁ l₁ => G₂ p₁ l₁) (fun p₁ l₁ x x_1 => G₃ p₁ l₁)                           fun p₁ l₁ x x_1 x_2 x_3 => G₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.bg4Graph_iso_of_addEquiv": "∀ {F : Type u_1} {K : Type u_2} [inst : Add F] [inst_1 : Add K] (e : AddEquiv F K) (f₂ f₃ f₄ : F → F → F),   Nonempty     ((GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun p₁ l₁ x x_1 => f₃ p₁ l₁) fun p₁ l₁ x x_1 x_2 x_3 => f₄ p₁ l₁).Iso       (GeneralizedQuadrangleC8Lift.bg4Graph         (fun a b =>           EquivLike.toFunLike.coe e (f₂ (EquivLike.toFunLike.coe e.symm a) (EquivLike.toFunLike.coe e.symm b)))         (fun a b x x_1 =>           EquivLike.toFunLike.coe e (f₃ (EquivLike.toFunLike.coe e.symm a) (EquivLike.toFunLike.coe e.symm b)))         fun a b x x_1 x_2 x_3 =>         EquivLike.toFunLike.coe e (f₄ (EquivLike.toFunLike.coe e.symm a) (EquivLike.toFunLike.coe e.symm b))))",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example": "GeneralizedQuadrangleC8Lift.bg4Incident (fun a b => instHMul.hMul a b)   (fun a b x x_1 => instHMul.hMul a (instHPow.hPow b 2)) (fun a b x x_1 x_2 x_3 => instHAdd.hAdd a b)   { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } }   { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 3 } } }",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example": "Not   (GeneralizedQuadrangleC8Lift.bg4Incident (fun a b => instHMul.hMul a b)     (fun a b x x_1 => instHMul.hMul a (instHPow.hPow b 2)) (fun a b x x_1 x_2 x_3 => instHAdd.hAdd a b)     { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } }     { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 4 } } })",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example": "(GeneralizedQuadrangleC8Lift.bg4Graph (fun a b => instHMul.hMul a b)       (fun a b x x_1 => instHMul.hMul a (instHPow.hPow b 2)) fun a b x x_1 x_2 x_3 => instHAdd.hAdd a b).Adj   (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })   (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 3 } } })",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example": "Not   ((GeneralizedQuadrangleC8Lift.bg4Graph (fun a b => instHMul.hMul a b)         (fun a b x x_1 => instHMul.hMul a (instHPow.hPow b 2)) fun a b x x_1 x_2 x_3 => instHAdd.hAdd a b).Adj     (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })     (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 4 } } }))",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points": "Not   ((GeneralizedQuadrangleC8Lift.bg4Graph (fun a b => instHMul.hMul a b)         (fun a b x x_1 => instHMul.hMul a (instHPow.hPow b 2)) fun a b x x_1 x_2 x_3 => instHAdd.hAdd a b).Adj     (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })     (Sum.inl { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 3 } } }))",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example": "(GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun a b => instHMul.hMul a b).Adj   (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })   (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 2 } } })",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example": "Not   ((GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun a b => instHMul.hMul a b).Adj     (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })     (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 3 } } }))",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8": "(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun x x_1 => 0)",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example": "(GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun a b => instHMul.hMul a b).Adj   (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })   (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 2, snd := 2 } } })",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example": "Not   ((GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun a b => instHMul.hMul a b).Adj     (Sum.inl { fst := 1, snd := { fst := 2, snd := { fst := 3, snd := 0 } } })     (Sum.inr { fst := 2, snd := { fst := 0, snd := { fst := 1, snd := 2 } } }))",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8": "(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun x x_1 => 0)",
+      "GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five": "GeneralizedQuadrangleC8Lift.IsPlanar fun x => instHPow.hPow x 2",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five": "Not (GeneralizedQuadrangleC8Lift.IsPlanar fun x => x)",
+      "GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun x => instHAdd.hAdd (instHMul.hMul 2 (instHPow.hPow x 2)) 1",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine": "Not (GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun x => instHAdd.hAdd (instHMul.hMul 2 x) 1)",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one": "Not (GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 1)",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example": "(GeneralizedQuadrangleC8Lift.bg4Graph       (fun p₁ l₁ =>         instHMul.hMul p₁           (GeneralizedQuadrangleC8Lift.u13             (GeneralizedQuadrangleC8Lift.zmodClass 13 5               GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)))       (fun p₁ l₁ x x_1 =>         instHMul.hMul p₁           (GeneralizedQuadrangleC8Lift.v13             (GeneralizedQuadrangleC8Lift.zmodClass 13 5               GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)))       fun p₁ l₁ x x_1 x_2 x_3 =>       instHMul.hMul (instHPow.hPow p₁ 2)         (GeneralizedQuadrangleC8Lift.u13           (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1             l₁))).Adj   (Sum.inl { fst := 2, snd := { fst := 1, snd := { fst := 0, snd := 3 } } })   (Sum.inr { fst := 6, snd := { fst := 4, snd := { fst := 8, snd := 7 } } })",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example": "Not   ((GeneralizedQuadrangleC8Lift.bg4Graph         (fun p₁ l₁ =>           instHMul.hMul p₁             (GeneralizedQuadrangleC8Lift.u13               (GeneralizedQuadrangleC8Lift.zmodClass 13 5                 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)))         (fun p₁ l₁ x x_1 =>           instHMul.hMul p₁             (GeneralizedQuadrangleC8Lift.v13               (GeneralizedQuadrangleC8Lift.zmodClass 13 5                 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)))         fun p₁ l₁ x x_1 x_2 x_3 =>         instHMul.hMul (instHPow.hPow p₁ 2)           (GeneralizedQuadrangleC8Lift.u13             (GeneralizedQuadrangleC8Lift.zmodClass 13 5               GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁))).Adj     (Sum.inl { fst := 2, snd := { fst := 1, snd := { fst := 0, snd := 3 } } })     (Sum.inr { fst := 6, snd := { fst := 4, snd := { fst := 8, snd := 8 } } }))",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_example": "Eq (GeneralizedQuadrangleC8Lift.hol4 (fun a b => instHMul.hMul a b) 0 1 2 1 0 1 0 1) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example": "Ne (GeneralizedQuadrangleC8Lift.hol4 (fun a b => instHMul.hMul a b) 0 1 2 3 0 1 2 0) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_example": "Eq (GeneralizedQuadrangleC8Lift.dP (fun a b => instHMul.hMul a b) 0 1 2 1 2) 3",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example": "Ne (GeneralizedQuadrangleC8Lift.dP (fun a b => instHMul.hMul a b) 0 1 2 1 2) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_example": "Eq (GeneralizedQuadrangleC8Lift.dL (fun a b => instHMul.hMul a b) 1 2 0 1 2) 3",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example": "Ne (GeneralizedQuadrangleC8Lift.dL (fun a b => instHMul.hMul a b) 1 2 0 1 2) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_example": "Eq (GeneralizedQuadrangleC8Lift.det3 GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2) 4",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example": "Ne (GeneralizedQuadrangleC8Lift.det3 GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_example": "Eq (GeneralizedQuadrangleC8Lift.q4Form GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 3) 11",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example": "Ne (GeneralizedQuadrangleC8Lift.q4Form GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 3) 0",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous": "Exists fun p => Exists fun x => Exists fun g => Exists fun b => Exists fun b' => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous": "Exists fun p => Exists fun x => Exists fun x => Exists fun g => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous": "Exists fun p => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited": "Exists fun p => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous": "Exists fun p => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous": "Exists fun p => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited": "Exists fun p => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous": "Exists fun f => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous": "Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous": "Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous": "Exists fun F =>   Exists fun x =>     Exists fun G₂ =>       Exists fun G₃ =>         Exists fun G₄ =>           Exists fun a₀ =>             Exists fun a₁ =>               Exists fun a₂ =>                 Exists fun a₃ =>                   Exists fun b₀ =>                     Exists fun b₁ =>                       Exists fun b₂ =>                         Exists fun b₃ =>                           Exists fun x_1 =>                             Exists fun x_2 =>                               Exists fun x_3 =>                                 Exists fun x_4 =>                                   Exists fun x_5 =>                                     Exists fun x_6 =>                                       Exists fun x_7 =>                                         Exists fun x_8 =>                                           Exists fun x_9 =>                                             Exists fun x_10 => Exists fun x_11 => Exists fun x_12 => Exists ⋯",
+      "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous": "Exists fun F =>   Exists fun x => Exists fun x_1 => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous": "Exists fun F => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous": "Exists fun F =>   Exists fun x =>     Exists fun m =>       Exists fun x_1 =>         Exists fun c =>           Exists fun pos =>             Exists fun x_2 => Exists fun u => Exists fun v => Exists fun x_3 => Exists fun x_4 => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous": "Exists fun F => Exists fun x => Exists fun x => Exists fun x => True",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous": "Exists fun F => Exists fun x => Exists fun x => Exists fun x => True"
+    },
+    "trusted_definition_surface": [
+      "GeneralizedQuadrangleC8Lift.IsPlanar (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.IsQuadraticFunction (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 (GeneralizedQuadrangleC8Lift.Sanity)",
+      "GeneralizedQuadrangleC8Lift.bg4Graph (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.bg4Incident (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.dL (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.dP (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.det3 (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.hol4 (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.mw₀ (GeneralizedQuadrangleC8Lift.Quadrangle)",
+      "GeneralizedQuadrangleC8Lift.mw₀._proof_1 (GeneralizedQuadrangleC8Lift.Quadrangle)",
+      "GeneralizedQuadrangleC8Lift.mw₁ (GeneralizedQuadrangleC8Lift.Quadrangle)",
+      "GeneralizedQuadrangleC8Lift.mw₂ (GeneralizedQuadrangleC8Lift.Quadrangle)",
+      "GeneralizedQuadrangleC8Lift.nf5 (GeneralizedQuadrangleC8Lift.PlanarFive)",
+      "GeneralizedQuadrangleC8Lift.nf5._proof_1 (GeneralizedQuadrangleC8Lift.PlanarFive)",
+      "GeneralizedQuadrangleC8Lift.nf5._proof_2 (GeneralizedQuadrangleC8Lift.PlanarFive)",
+      "GeneralizedQuadrangleC8Lift.nf5._proof_3 (GeneralizedQuadrangleC8Lift.PlanarFive)",
+      "GeneralizedQuadrangleC8Lift.q4Form (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift (GeneralizedQuadrangleC8Lift.Defs)",
+      "GeneralizedQuadrangleC8Lift.u13 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.u13._proof_1 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.u13._proof_2 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.u13._proof_3 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.u13.match_1 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.v13 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.v13._proof_1 (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.zmodClass (GeneralizedQuadrangleC8Lift.Witnesses)",
+      "GeneralizedQuadrangleC8Lift.zmodClass._proof_2 (GeneralizedQuadrangleC8Lift.Witnesses)"
+    ],
+    "custom_definition_count": 30,
+    "spec_comparator_checked": 30,
+    "spec_mismatches": [],
+    "stderr_tail": ""
+  },
+  "kernel_fidelity": {
+    "ok": true,
+    "errors": [],
+    "spec_module": "Challenge",
+    "statements": {
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": "∀ (p : ℕ), Nat.Prime p → ∀ (g : ZMod p → ZMod p → ZMod p) (b b' : ZMod p), b ≠ b' → (¬GeneralizedQuadrangleC8Lift.IsPlanar fun (a : ZMod p) => g a b - g a b') → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → ∀ (g : ZMod p → ZMod p → ZMod p), (∀ (b b' : ZMod p), b ≠ b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (a : ZMod p) => g a b - g a b') → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": "∀ (p : ℕ) (g : ZMod p → ZMod p → ZMod p), Nonempty (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g ≃g GeneralizedQuadrangleC8Lift.quadrangleLift p fun (x y : ZMod p) => g y x)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g)",
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift 5 g)",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 g)",
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": "∀ {F : Type u_1} [inst : CommRing F] (G₂ G₃ G₄ : F → F → F) (a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ : F), GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → a₀ ≠ a₁ → a₁ ≠ a₂ → a₂ ≠ a₃ → a₃ ≠ a₀ → b₀ ≠ b₁ → b₁ ≠ b₂ → b₂ ≠ b₃ → b₃ ≠ b₀ → a₀ ≠ a₂ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₀ a₁ a₂ b₀ b₁ ≠ 0 → a₁ ≠ a₃ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₁ a₂ a₃ b₁ b₂ ≠ 0 → b₀ ≠ b₂ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₁ a₂ b₀ b₁ b₂ ≠ 0 → b₁ ≠ b₃ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₂ a₃ b₁ b₂ b₃ ≠ 0 → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => G₂ p₁ l₁) (fun (p₁ l₁ x x_1 : F) => G₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => G₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], ringChar F = 2 → 4 ≤ Fintype.card F → ∀ (f₂ f₃ f₄ : F → F → F), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], 4 ≤ Fintype.card F → ∀ (g₂ g₃ g₄ : F → F), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => g₂ p₁ * l₁) (fun (p₁ l₁ x x_1 : F) => g₃ p₁ * l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => g₄ p₁ * l₁)",
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": "∀ {F : Type u_1} [inst : Field F] {m : ℕ}, 2 ≠ 0 → ∀ (c : F → Fin m) (pos : F → Fin 3), (∀ (b b' : F), c b = c b' → pos b = pos b' → b = b') → ∀ (u v : Fin m → F), (∀ (i j : Fin m), i < j → u i ≠ u j) → (∀ (i j k : Fin m), i < j → j < k → GeneralizedQuadrangleC8Lift.det3 u v i j k ≠ 0) → (∀ (a b c d : Fin m), a < b → b < c → c < d → GeneralizedQuadrangleC8Lift.q4Form u v a b c d ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a b d c ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a c b d ≠ 0) → ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => p₁ * u (c l₁)) (fun (p₁ l₁ x x_1 : F) => p₁ * v (c l₁)) fun (p₁ l₁ x x_1 x_2 x_3 : F) => p₁ ^ 2 * u (c l₁))",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": "∃ (f₂ : ZMod 13 → ZMod 13 → ZMod 13) (f₃ : ZMod 13 → ZMod 13 → ZMod 13) (f₄ : ZMod 13 → ZMod 13 → ZMod 13), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 13) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 13) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": "∃ (f₂ : ZMod 17 → ZMod 17 → ZMod 17) (f₃ : ZMod 17 → ZMod 17 → ZMod 17) (f₄ : ZMod 17 → ZMod 17 → ZMod 17), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 17) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 17) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": "∃ (f₂ : ZMod 19 → ZMod 19 → ZMod 19) (f₃ : ZMod 19 → ZMod 19 → ZMod 19) (f₄ : ZMod 19 → ZMod 19 → ZMod 19), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 19) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 19) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": "∃ (f₂ : ZMod 23 → ZMod 23 → ZMod 23) (f₃ : ZMod 23 → ZMod 23 → ZMod 23) (f₄ : ZMod 23 → ZMod 23 → ZMod 23), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 23) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 23) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], Fintype.card F = 25 → ∃ (f₂ : F → F → F) (f₃ : F → F → F) (f₄ : F → F → F), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], Fintype.card F = 27 → ∃ (f₂ : F → F → F) (f₃ : F → F → F) (f₄ : F → F → F), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)"
+    },
+    "statement_sha256": {
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": "4261da9b916d8197682ee2e78fc8c5d5e2a63f59321aec1ed4dbc9e19824d4d4",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": "600ba0eb8d389d6c5de88b6bc14c0feaaa42de03898feba1542ef168e6a57e8d",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": "61d0b47f75fe78637de8d553e0f46694278040f5613a79f0a20371aec8175ad8",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": "4365ca5ae9db358128a3e55c3cf8c50ce59df7c5158dbb2cdbe6d6ca2e5eec50",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": "ed0293529c82f3b0781c0f81bd01c4db06f7dc973b9fd0da9f620530af5005d9",
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": "af01aec0584d789634af22572f043b07f16ed55a5bf875aa581a86caab87979c",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": "f31dcdf3eaa2a332e0ba819dd95071efe8175fd03dda806ea65b1b92086d00d9",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": "524793e0ac46535c5de3ad4aea0afac777aeab44e410b539d2c33e80ef9462ea",
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": "b740239a375dfbe7ba4836c1ca430bcb2b7b257552f88955a5817a9ab5cc34e4",
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": "c72214dea4302766a21d3c204f125b1ca309a1db8f04e4909f567f0eaa22ab33",
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": "600bd93d161182bb7d98cc351e3a878a64bdfd4640b41227c6452309d0114b33",
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": "4d7f640f72bb082a367bec98bf1a965662482cc2c52312682a581625b34c03bc",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": "fe26d525658dc1e55def7763858edfb8f8579439a8919a49c7bc1ee976802423",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": "5071eed4ed5187606a6fc46e0f95b116c1bfffba0a8e921661b61e3cac4bd3a5",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": "dd740ad88059c40bfc8ea601217ee4ada2be860d79f6fbc91655153729bfdac8",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": "cd72c288da478d95dc6f1353f8c2b702379543f25bebb13b48a10e7f170c30d9",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": "0961c88106fe39f2af270d99a66dc08589b984983ffb143f069fd9a8f833dbaf",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": "7fae1ff134f88d3506578ad7571889fe0a0ba34054d6d01462339b1891139625"
+    },
+    "binders": {
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": 7,
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": 5,
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": 4,
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": 2,
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": 4,
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": 2,
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": 1,
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": 1,
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": 28,
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": 8,
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": 7,
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": 12,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": 0,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": 0,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": 0,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": 0,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": 4,
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": 4
+    },
+    "nonvacuity": {
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": "∃ (p : ℕ) (_ : Nat.Prime p) (g : ZMod p → ZMod p → ZMod p) (b : ZMod p) (b' : ZMod p) (_ : b ≠ b') (_ : ¬GeneralizedQuadrangleC8Lift.IsPlanar fun (a : ZMod p) => g a b - g a b'), True",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (g : ZMod p → ZMod p → ZMod p) (_ : ∀ (b b' : ZMod p), b ≠ b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (a : ZMod p) => g a b - g a b'), True",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (g : ZMod p → ZMod p → ZMod p), True",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": "∃ (p : ℕ) (g : ZMod p → ZMod p → ZMod p), True",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (g : ZMod p → ZMod p → ZMod p), True",
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": "∃ (f : ZMod 5 → ZMod 5) (_ : GeneralizedQuadrangleC8Lift.IsPlanar f), True",
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": "∃ (g : ZMod 5 → ZMod 5 → ZMod 5), True",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": "∃ (g : ZMod 5 → ZMod 5 → ZMod 5), True",
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": "∃ (F : Type u_1) (inst : CommRing F) (G₂ : F → F → F) (G₃ : F → F → F) (G₄ : F → F → F) (a₀ : F) (a₁ : F) (a₂ : F) (a₃ : F) (b₀ : F) (b₁ : F) (b₂ : F) (b₃ : F) (_ : GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : a₀ ≠ a₁) (_ : a₁ ≠ a₂) (_ : a₂ ≠ a₃) (_ : a₃ ≠ a₀) (_ : b₀ ≠ b₁) (_ : b₁ ≠ b₂) (_ : b₂ ≠ b₃) (_ : b₃ ≠ b₀) (_ : a₀ ≠ a₂ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₀ a₁ a₂ b₀ b₁ ≠ 0) (_ : a₁ ≠ a₃ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₁ a₂ a₃ b₁ b₂ ≠ 0) (_ : b₀ ≠ b₂ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₁ a₂ b₀ b₁ b₂ ≠ 0) (_ : b₁ ≠ b₃ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₂ a₃ b₁ b₂ b₃ ≠ 0), True",
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": "∃ (F : Type) (inst : Field F) (inst_1 : Fintype F) (_ : ringChar F = 2) (_ : 4 ≤ Fintype.card F) (f₂ : F → F → F) (f₃ : F → F → F) (f₄ : F → F → F), True",
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": "∃ (F : Type) (inst : Field F) (inst : Fintype F) (_ : 4 ≤ Fintype.card F) (g₂ : F → F) (g₃ : F → F) (g₄ : F → F), True",
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": "∃ (F : Type u_1) (inst : Field F) (m : ℕ) (_ : 2 ≠ 0) (c : F → Fin m) (pos : F → Fin 3) (_ : ∀ (b b' : F), c b = c b' → pos b = pos b' → b = b') (u : Fin m → F) (v : Fin m → F) (_ : ∀ (i j : Fin m), i < j → u i ≠ u j) (_ : ∀ (i j k : Fin m), i < j → j < k → GeneralizedQuadrangleC8Lift.det3 u v i j k ≠ 0) (_ : ∀ (a b c d : Fin m), a < b → b < c → c < d → GeneralizedQuadrangleC8Lift.q4Form u v a b c d ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a b d c ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a c b d ≠ 0), True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": "True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": "True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": "True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": "True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": "∃ (F : Type) (inst : Field F) (inst : Fintype F) (_ : Fintype.card F = 25), True",
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": "∃ (F : Type) (inst : Field F) (inst : Fintype F) (_ : Fintype.card F = 27), True"
+    },
+    "witnesses": {
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited"
+      ],
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso": [
+        "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep": [
+        "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13": [],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17": [],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19": [],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23": [],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25": [
+        "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27": [
+        "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two": [
+        "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five": [
+        "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited"
+      ],
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar": [
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic": [
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+        "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous"
+      ],
+      "GeneralizedQuadrangleC8Lift.wengerType_contains_C8": [
+        "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous"
+      ]
+    },
+    "surface": [
+      "GeneralizedQuadrangleC8Lift.quadrangleLift",
+      "GeneralizedQuadrangleC8Lift.bg4Graph",
+      "GeneralizedQuadrangleC8Lift.bg4Incident",
+      "GeneralizedQuadrangleC8Lift.IsPlanar",
+      "GeneralizedQuadrangleC8Lift.IsQuadraticFunction",
+      "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic",
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift",
+      "GeneralizedQuadrangleC8Lift.dL",
+      "GeneralizedQuadrangleC8Lift.dP",
+      "GeneralizedQuadrangleC8Lift.hol4",
+      "GeneralizedQuadrangleC8Lift.q4Form",
+      "GeneralizedQuadrangleC8Lift.det3"
+    ],
+    "footguns": [],
+    "orphan_instances": [],
+    "sanity_theorems": [
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test",
+        "statement": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
+        "statement": "∃ (p : ℕ) (x : ZMod p → ZMod p → ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Incident"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example",
+        "statement": "GeneralizedQuadrangleC8Lift.bg4Incident (fun (a b : ZMod 5) => a * b) (fun (a b x x_1 : ZMod 5) => a * b ^ 2) (fun (a b x x_1 x_2 x_3 : ZMod 5) => a + b) (1, 2, 3, 0) (2, 0, 1, 3)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
+        "statement": "∃ (F : Type) (x : Field F) (x : Fintype F) (_ : Fintype.card F = 27), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.hol4",
+          "GeneralizedQuadrangleC8Lift.dP",
+          "GeneralizedQuadrangleC8Lift.dL"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
+        "statement": "∃ (F : Type) (x : CommRing F) (G₂ : F → F → F) (G₃ : F → F → F) (G₄ : F → F → F) (a₀ : F) (a₁ : F) (a₂ : F) (a₃ : F) (b₀ : F) (b₁ : F) (b₂ : F) (b₃ : F) (_ : GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0) (_ : a₀ ≠ a₁) (_ : a₁ ≠ a₂) (_ : a₂ ≠ a₃) (_ : a₃ ≠ a₀) (_ : b₀ ≠ b₁) (_ : b₁ ≠ b₂) (_ : b₂ ≠ b₃) (_ : b₃ ≠ b₀) (_ : a₀ ≠ a₂ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₀ a₁ a₂ b₀ b₁ ≠ 0) (_ : a₁ ≠ a₃ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₁ a₂ a₃ b₁ b₂ ≠ 0) (_ : b₀ ≠ b₂ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₁ a₂ b₀ b₁ b₂ ≠ 0) (_ : b₁ ≠ b₃ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₂ a₃ b₁ b₂ b₃ ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (x : ZMod p → ZMod p → ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Graph"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example",
+        "statement": "¬(GeneralizedQuadrangleC8Lift.bg4Graph (fun (a b : ZMod 5) => a * b) (fun (a b x x_1 : ZMod 5) => a * b ^ 2) fun (a b x x_1 x_2 x_3 : ZMod 5) => a + b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 1, 4))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
+        "statement": "∃ (F : Type) (x : Field F) (x_1 : Fintype F) (_ : ringChar F = 2) (_ : 4 ≤ Fintype.card F) (x : F → F → F) (x : F → F → F) (x : F → F → F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsQuadraticFunction"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example",
+        "statement": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (x : ZMod 5) => 2 * x ^ 2 + 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
+        "statement": "∃ (F : Type) (x : Field F) (x : Fintype F) (_ : Fintype.card F = 25), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.quadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example",
+        "statement": "¬(GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun (a b : ZMod 5) => a * b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 1, 3))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.hol4"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example",
+        "statement": "GeneralizedQuadrangleC8Lift.hol4 (fun (a b : ZMod 5) => a * b) 0 1 2 3 0 1 2 0 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.q4Form",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example",
+        "statement": "GeneralizedQuadrangleC8Lift.q4Form GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 3 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (_ : GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p) (x : ZMod p → ZMod p → ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.quadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8",
+        "statement": "(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun (x x_1 : ZMod 5) => 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsPlanar"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five",
+        "statement": "GeneralizedQuadrangleC8Lift.IsPlanar fun (x : ZMod 5) => x ^ 2"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (_ : GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p) (x : ZMod p → ZMod p → ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.dL"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example",
+        "statement": "GeneralizedQuadrangleC8Lift.dL (fun (a b : ZMod 5) => a * b) 1 2 0 1 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8",
+        "statement": "(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun (x x_1 : ZMod 5) => 0)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Graph",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.zmodClass",
+          "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example",
+        "statement": "¬(GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : ZMod 13) => p₁ * GeneralizedQuadrangleC8Lift.u13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)) (fun (p₁ l₁ x x_1 : ZMod 13) => p₁ * GeneralizedQuadrangleC8Lift.v13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 13) => p₁ ^ 2 * GeneralizedQuadrangleC8Lift.u13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)).Adj (Sum.inl (2, 1, 0, 3)) (Sum.inr (6, 4, 8, 8))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.dL"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.dL_example",
+        "statement": "GeneralizedQuadrangleC8Lift.dL (fun (a b : ZMod 5) => a * b) 1 2 0 1 2 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example",
+        "statement": "(GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun (a b : ZMod 5) => a * b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 2, 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Incident"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example",
+        "statement": "¬GeneralizedQuadrangleC8Lift.bg4Incident (fun (a b : ZMod 5) => a * b) (fun (a b x x_1 : ZMod 5) => a * b ^ 2) (fun (a b x x_1 x_2 x_3 : ZMod 5) => a + b) (1, 2, 3, 0) (2, 0, 1, 4)"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Graph"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points",
+        "statement": "¬(GeneralizedQuadrangleC8Lift.bg4Graph (fun (a b : ZMod 5) => a * b) (fun (a b x x_1 : ZMod 5) => a * b ^ 2) fun (a b x x_1 x_2 x_3 : ZMod 5) => a + b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inl (2, 0, 1, 3))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.det3",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.det3_example",
+        "statement": "GeneralizedQuadrangleC8Lift.det3 GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 = 4"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+        "statement": "∃ (x : ZMod 5 → ZMod 5 → ZMod 5), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Graph"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example",
+        "statement": "(GeneralizedQuadrangleC8Lift.bg4Graph (fun (a b : ZMod 5) => a * b) (fun (a b x x_1 : ZMod 5) => a * b ^ 2) fun (a b x x_1 x_2 x_3 : ZMod 5) => a + b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 1, 3))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.dP"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.dP_example",
+        "statement": "GeneralizedQuadrangleC8Lift.dP (fun (a b : ZMod 5) => a * b) 0 1 2 1 2 = 3"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsPlanar"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (g : ZMod p → ZMod p → ZMod p) (b : ZMod p) (b' : ZMod p) (_ : b ≠ b') (_ : ¬GeneralizedQuadrangleC8Lift.IsPlanar fun (a : ZMod p) => g a b - g a b'), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.bg4Graph",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.zmodClass",
+          "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example",
+        "statement": "(GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : ZMod 13) => p₁ * GeneralizedQuadrangleC8Lift.u13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)) (fun (p₁ l₁ x x_1 : ZMod 13) => p₁ * GeneralizedQuadrangleC8Lift.v13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 13) => p₁ ^ 2 * GeneralizedQuadrangleC8Lift.u13 (GeneralizedQuadrangleC8Lift.zmodClass 13 5 GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example._proof_1 l₁)).Adj (Sum.inl (2, 1, 0, 3)) (Sum.inr (6, 4, 8, 7))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsQuadraticFunction"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine",
+        "statement": "¬GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (x : ZMod 5) => 2 * x + 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.det3",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example",
+        "statement": "GeneralizedQuadrangleC8Lift.det3 GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.dP"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example",
+        "statement": "GeneralizedQuadrangleC8Lift.dP (fun (a b : ZMod 5) => a * b) 0 1 2 1 2 ≠ 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsQuadraticFunction"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (g : ZMod p → ZMod p → ZMod p) (_ : ∀ (b b' : ZMod p), b ≠ b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (a : ZMod p) => g a b - g a b'), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example",
+        "statement": "¬(GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 fun (a b : ZMod 5) => a * b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 1, 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited",
+        "statement": "∃ (p : ℕ) (_ : Nat.Prime p) (_ : 5 ≤ p) (x : ZMod p → ZMod p → ZMod p), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsPlanar"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
+        "statement": "∃ (f : ZMod 5 → ZMod 5) (_ : GeneralizedQuadrangleC8Lift.IsPlanar f), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
+        "statement": "∃ (x : ZMod 5 → ZMod 5 → ZMod 5), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.det3",
+          "GeneralizedQuadrangleC8Lift.q4Form"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
+        "statement": "∃ (F : Type) (x : Field F) (m : ℕ) (_ : 2 ≠ 0) (c : F → Fin m) (pos : F → Fin 3) (_ : ∀ (b b' : F), c b = c b' → pos b = pos b' → b = b') (u : Fin m → F) (v : Fin m → F) (_ : ∀ (i j : Fin m), i < j → u i ≠ u j) (_ : ∀ (i j k : Fin m), i < j → j < k → GeneralizedQuadrangleC8Lift.det3 u v i j k ≠ 0) (_ : ∀ (a b c d : Fin m), a < b → b < c → c < d → GeneralizedQuadrangleC8Lift.q4Form u v a b c d ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a b d c ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a c b d ≠ 0), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.IsPlanar"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five",
+        "statement": "¬GeneralizedQuadrangleC8Lift.IsPlanar fun (x : ZMod 5) => x"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "negative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one",
+        "statement": "¬GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 1"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.quadrangleLift"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example",
+        "statement": "(GeneralizedQuadrangleC8Lift.quadrangleLift 5 fun (a b : ZMod 5) => a * b).Adj (Sum.inl (1, 2, 3, 0)) (Sum.inr (2, 0, 1, 2))"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.hol4"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.hol4_example",
+        "statement": "GeneralizedQuadrangleC8Lift.hol4 (fun (a b : ZMod 5) => a * b) 0 1 2 1 0 1 0 1 = 0"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Classical.choice",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
+        "statement": "∃ (F : Type) (x : Field F) (x : Fintype F) (_ : 4 ≤ Fintype.card F) (x : F → F) (x : F → F) (x : F → F), True"
+      },
+      {
+        "axioms": [
+          "propext",
+          "Quot.sound"
+        ],
+        "bad_axioms": [],
+        "class": "affirmative",
+        "constants": [
+          "GeneralizedQuadrangleC8Lift.q4Form",
+          "GeneralizedQuadrangleC8Lift.u13",
+          "GeneralizedQuadrangleC8Lift.v13"
+        ],
+        "name": "GeneralizedQuadrangleC8Lift.Sanity.q4Form_example",
+        "statement": "GeneralizedQuadrangleC8Lift.q4Form GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 3 = 11"
+      }
+    ],
+    "bridges": [],
+    "packet_sha256": "d496925cabb9ccd922394cb40ee33c261766865f286aa0f413613c1c249f927f",
+    "cited_hypotheses": [
+      "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
+    ],
+    "cited_binders": {
+      "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8": [
+        "hGH"
+      ],
+      "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8": [
+        "hGH"
+      ]
+    }
+  },
+  "target": "GeneralizedQuadrangleC8Lift",
+  "spec_file": "Challenge.lean",
+  "blind_spec_file": null,
+  "sanity_file": "GeneralizedQuadrangleC8Lift/Sanity.lean",
+  "source_doc": "/work/build/generalized-quadrangle-c8-lift/lean/sources/claims.md",
+  "source_files": 11,
+  "sources_sha256": "76aaa1d36aa752c6a15fafd9de591c8ed8cce9b552f755918b074fab1b2680ab",
+  "per_file_sha256": {
+    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
+    "GeneralizedQuadrangleC8Lift/Basic.lean": "10afaec596cc300d584fa7c92c8cb9ced6ac3920ca3507eb2401682a7b4ae771",
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
+    "GeneralizedQuadrangleC8Lift/Defs.lean": "2c2bfd0a3ce1eaa99f0f929d2d03290fc9ff8e25d9a4142474efec898299b394",
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "0b728347fe6caa09d3e3bd036a6b810be434a9dc4105e1aca5c758af1cff45ab",
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "4881a7fd67916954c595491e27e5db16f4a1d99d94fa58688cf826758495bfdc",
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": "046a12b13e587ae673c8dc1080a60f763362c626bbb6f7cf76270e165d768ef0",
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
+    "GeneralizedQuadrangleC8Lift/Verify.lean": "42df7e7942a98203f13cc217cc963e90e62adfacc689d01c6343922bc73311bd",
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682"
+  },
+  "inputs_sha256": {
+    "GeneralizedQuadrangleC8Lift/Verify.lean": "42df7e7942a98203f13cc217cc963e90e62adfacc689d01c6343922bc73311bd",
+    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
+    "GeneralizedQuadrangleC8Lift/Basic.lean": "10afaec596cc300d584fa7c92c8cb9ced6ac3920ca3507eb2401682a7b4ae771",
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
+    "GeneralizedQuadrangleC8Lift/Defs.lean": "2c2bfd0a3ce1eaa99f0f929d2d03290fc9ff8e25d9a4142474efec898299b394",
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "0b728347fe6caa09d3e3bd036a6b810be434a9dc4105e1aca5c758af1cff45ab",
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "4881a7fd67916954c595491e27e5db16f4a1d99d94fa58688cf826758495bfdc",
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": "046a12b13e587ae673c8dc1080a60f763362c626bbb6f7cf76270e165d768ef0",
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "4a579f5914002956f73293894a2f07bd6440a8329913f52a08b854121d836d6c"
+  },
+  "per_file_code_signatures": {
+    "GeneralizedQuadrangleC8Lift.lean": {
+      "code_sha256": "8bf5c220051d9e8f9fcd71d4ed22ae05dde38fbe74992f02f2a8cbf2468bc14c",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Basic.lean": {
+      "code_sha256": "2092e759f1e854c586a90d6df251120b1583c03bbd8fe1a0955599d1f5e82204",
+      "code_lines": 4,
+      "doc_slots": [
+        [
+          4,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": {
+      "code_sha256": "6f11e2b30dd6ac00051f0880810f3e36791f9ab9de021804ee2072e75045fa39",
+      "code_lines": 149,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Defs.lean": {
+      "code_sha256": "f8bd88cb61cb044909efc7943362619d25e94a3ea1728011170422343d364075",
+      "code_lines": 43,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          4,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          14,
+          false,
+          "decl_doc"
+        ],
+        [
+          18,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          30,
+          false,
+          "decl_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          34,
+          false,
+          "decl_doc"
+        ],
+        [
+          36,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": {
+      "code_sha256": "d0902d86dd4c2ec990c68ae6ca2fff6e828e7137569b5f83b038d9fba02c210c",
+      "code_lines": 226,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": {
+      "code_sha256": "07be36a56ca6a5b167b107e2a5d8ac068c6cb27030b225919785906168ab21c2",
+      "code_lines": 51,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": {
+      "code_sha256": "34bc2549b40f4fbf7ad021ee95b7c40ed22fc20e6a91af68753ee924e6a70fda",
+      "code_lines": 293,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": {
+      "code_sha256": "e70890cdd065ebbda1ac596819196a4308036cd150c8bacf000dfe940ecd5cff",
+      "code_lines": 203,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": {
+      "code_sha256": "918fa9f57b6794b14e5910d45767764dad0370dd63e3fc5a5e0477bb759584e4",
+      "code_lines": 462,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "mod_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Verify.lean": {
+      "code_sha256": "7221365cd0c56a86f8033db59fea3ddd1ca78c11ca2794624c4e35696dafca42",
+      "code_lines": 72,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": {
+      "code_sha256": "744422361bab816654516bb000f12c05f2c8aa416c75bdbe6c753a4a7c62f84f",
+      "code_lines": 334,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "mod_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "4a579f5914002956f73293894a2f07bd6440a8329913f52a08b854121d836d6c",
+    "lakefile.toml": "67c8b1580dbd060b9e51f917a97fbb8fcd93fbd1051ad81eac2f5302e605ab1c"
+  },
+  "allow_native_decide": false,
+  "fidelity_mode": true,
+  "fidelity_graded": true,
+  "audit": {
+    "ok": true,
+    "file": "audit.md"
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8",
+      "GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five",
+      "GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 15,
+    "negative_tests": 14,
+    "errors": []
+  },
+  "blind_spec": null
+}

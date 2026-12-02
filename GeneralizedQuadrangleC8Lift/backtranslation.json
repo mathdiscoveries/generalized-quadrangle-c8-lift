@@ -1,0 +1,131 @@
+{
+  "schema_version": 1,
+  "packet_sha256": "d496925cabb9ccd922394cb40ee33c261766865f286aa0f413613c1c249f927f",
+  "model": "gpt-6.2-astra",
+  "family": "openai",
+  "harness": "codex",
+  "definitions": [
+    {
+      "name": "GeneralizedQuadrangleC8Lift.IsPlanar",
+      "english": "For implicit R : Type u_1 with [Ring R], this predicate takes f : R → R and returns a proposition. For every s : R with s ≠ 0, the self-map x ↦ f(x+s) − f(x) of R is bijective. Both injectivity and surjectivity are required for each such s. The zero shift is excluded, so the condition is vacuous in the one-element ring."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction",
+      "english": "For implicit R : Type u_1 with [Ring R], this predicate takes f : R → R and returns a proposition. There exist α, β, γ in R with α ≠ 0 such that for every x in R, f(x) = (α * x² + β * x) + γ. The same coefficients work for all x, and the multiplications put the coefficients on the left. This specifies values of a function without choosing a formal polynomial for f or requiring uniqueness of the coefficients. In the one-element ring no α qualifies."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic",
+      "english": "A predicate ℕ → Prop. At p it says that for every f : ZMod p → ZMod p, IsPlanar f implies IsQuadraticFunction f. The modulus p ranges over all natural numbers. ZMod 0 is the integer ring, ZMod 1 is the one-element ring, and ZMod 2 has characteristic two. At p = 1 the unique self-map satisfies the vacuous shift condition and has no nonzero leading coefficient, so the implication fails. At p = 2 the shift by 1 gives equal differences at 0 and 1, so no f satisfies the premise. Also x² = x there, illustrating the pointwise meaning of the quadratic predicate."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.bg4Graph",
+      "english": "For implicit F : Type u_1 with [Add F], take curried functions f₂, f₃, f₄ from respectively two, four and six F arguments to F. With Q = F × (F × (F × F)), the result has type SimpleGraph (Q ⊕ Q). For either tuple X, (x₁,x₂,x₃,x₄) means (X.1,X.2.1,X.2.2.1,X.2.2.2) in the right-nested product. The defining relation on ordered vertices x,y holds when there exist P,L : Q such that x = Sum.inl P, y = Sum.inr L and bg4Incident f₂ f₃ f₄ P L holds. SimpleGraph.fromRel gives adjacency for distinct vertices when this relation holds in either direction. Thus each edge joins opposite tags, even when the underlying tuples agree. Reversing an edge preserves the roles of P and L inside the incidence equations."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.bg4Incident",
+      "english": "For implicit F : Type u_1 with [Add F], take curried F-valued functions f₂, f₃, f₄ of respectively two, four and six F arguments, followed by P and L in F × (F × (F × F)). The result is a proposition. For either tuple X, (x₁,x₂,x₃,x₄) means (X.1,X.2.1,X.2.2.1,X.2.2.2) in the right-nested product. Write the coordinates of P as p₁,…,p₄ and of L as l₁,…,l₄. All three equalities must hold: p₂ + l₂ = f₂(p₁,l₁), p₃ + l₃ = f₃(p₁,l₁,p₂,l₂), and p₄ + l₄ = f₄(p₁,l₁,p₂,l₂,p₃,l₃). Each sum puts the P-coordinate first. Add F supplies the operation without commutativity or associativity hypotheses."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift",
+      "english": "For each explicit p : ℕ, take a curried g : ZMod p → ZMod p → ZMod p. With A = ZMod p and Q = A × (A × (A × A)), return a SimpleGraph (Q ⊕ Q) by applying bg4Graph. For either tuple X, (x₁,x₂,x₃,x₄) means (X.1,X.2.1,X.2.2.1,X.2.2.2) in the right-nested product. Its functions, in order, are (p₁,l₁) ↦ p₁ * l₁, (p₁,l₁,p₂,l₂) ↦ p₁ * l₂ (ignoring l₁,p₂), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ g(p₁,l₁) (ignoring the last four arguments). The modulus p ranges over all natural numbers. ZMod 0 is the integer ring, ZMod 1 is the one-element ring, and ZMod 2 has characteristic two."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.dL",
+      "english": "For implicit F : Type u_1 with [CommRing F], take G : F → F → F and then the F arguments x,y,u,v,w in that order. Return the element of F equal to (G(x,v) − G(x,u)) + (G(y,w) − G(y,v)). The arguments may repeat."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.dP",
+      "english": "For implicit F : Type u_1 with [CommRing F], take G : F → F → F and then the F arguments x,y,z,u,v in that order. Return the element of F equal to (G(y,u) − G(x,u)) + (G(z,v) − G(y,v)). The arguments may repeat."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.det3",
+      "english": "For implicit F : Type u_1 with [CommRing F] and implicit m : ℕ, take explicit u,v : Fin m → F followed by i,j,k : Fin m. Return the element (u(j) − u(i)) * (v(k) − v(i)) − (u(k) − u(i)) * (v(j) − v(i)) of F. The indices need neither be ordered nor distinct. For m = 0 there are no index arguments to supply."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.hol4",
+      "english": "For implicit F : Type u_1 with [CommRing F], take G : F → F → F and then the F arguments a₀,a₁,a₂,a₃,b₀,b₁,b₂,b₃ in that order. Return the element of F equal to ((G(a₁,b₀) − G(a₀,b₀) + (G(a₂,b₁) − G(a₁,b₁))) + (G(a₃,b₂) − G(a₂,b₂))) + (G(a₀,b₃) − G(a₃,b₃)). The arguments may repeat."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.q4Form",
+      "english": "For implicit F : Type u_1 with [CommRing F] and implicit m : ℕ, take explicit u,v : Fin m → F followed by i₀,i₁,i₂,i₃ : Fin m. Write D(i,j,k) = det3 u v i j k. Set w₀ = D(i₁,i₂,i₃), w₁ = −D(i₀,i₂,i₃), and w₃ = −D(i₀,i₁,i₂). Return the element (w₀*w₀)*(u(i₀) − u(i₁)) + ((w₀+w₁)*(w₀+w₁))*(u(i₁) − u(i₂)) + (w₃*w₃)*(u(i₂) − u(i₃)) of F. There is no ordering or distinctness hypothesis. For m = 0 there are no index arguments to supply."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift",
+      "english": "For each explicit p : ℕ, take a curried g : ZMod p → ZMod p → ZMod p. With A = ZMod p and Q = A × (A × (A × A)), return a SimpleGraph (Q ⊕ Q) by applying bg4Graph. For either tuple X, (x₁,x₂,x₃,x₄) means (X.1,X.2.1,X.2.2.1,X.2.2.2) in the right-nested product. Its functions, in order, are (p₁,l₁) ↦ p₁ * l₁, (p₁,l₁,p₂,l₂) ↦ p₁ * l₁² (ignoring p₂,l₂), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ g(p₁,l₁) (ignoring the last four arguments). The modulus p ranges over all natural numbers. ZMod 0 is the integer ring, ZMod 1 is the one-element ring, and ZMod 2 has characteristic two."
+    }
+  ],
+  "renderings": [
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+      "english": "For every natural p, assuming Nat.Prime p, 5 ≤ p, and PlanarFunctionsQuadratic p (every planar self-map of ZMod p is quadratic in the pointwise sense), for every g : ZMod p → ZMod p → ZMod p, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into biaffineQuadrangleLift p g. Extra edges among the image vertices are allowed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+      "english": "For every g : ZMod 5 → ZMod 5 → ZMod 5, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into biaffineQuadrangleLift 5 g. Extra edges among the image vertices are allowed. There are no further hypotheses."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+      "english": "For every p : ℕ and every g : ZMod p → ZMod p → ZMod p, the type of graph isomorphisms from biaffineQuadrangleLift p g to quadrangleLift p (fun x y => g y x) is nonempty. The target uses the transposed function. This asserts the existence of an adjacency-preserving and adjacency-reflecting vertex bijection, without specifying one. It includes p = 0, 1 and 2."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+      "english": "For every implicit F : Type u_1 with [CommRing F], all G₂,G₃,G₄ : F → F → F and all a₀,a₁,a₂,a₃,b₀,b₁,b₂,b₃ : F, assume hol4 G a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 for each of the three functions G. Assume a₀ ≠ a₁, a₁ ≠ a₂, a₂ ≠ a₃, a₃ ≠ a₀ and b₀ ≠ b₁, b₁ ≠ b₂, b₂ ≠ b₃, b₃ ≠ b₀. Require all four of the following disjunctions, with G chosen independently from G₂,G₃,G₄ in each: (1) a₀ ≠ a₂ or some dP G a₀ a₁ a₂ b₀ b₁ ≠ 0, (2) a₁ ≠ a₃ or some dP G a₁ a₂ a₃ b₁ b₂ ≠ 0, (3) b₀ ≠ b₂ or some dL G a₁ a₂ b₀ b₁ b₂ ≠ 0, (4) b₁ ≠ b₃ or some dL G a₂ a₃ b₁ b₂ b₃ ≠ 0. Then there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into bg4Graph with functions (p₁,l₁) ↦ G₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ G₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ G₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. Extra edges among the image vertices are allowed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+      "english": "Over F = ZMod 13, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+      "english": "Over F = ZMod 17, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+      "english": "Over F = ZMod 19, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+      "english": "Over F = ZMod 23, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+      "english": "For every explicit F : Type (universe 0) with [Field F] and [Fintype F], if Fintype.card F = 25, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+      "english": "For every explicit F : Type (universe 0) with [Field F] and [Fintype F], if Fintype.card F = 27, there exist three functions f₂,f₃,f₄ : F → F → F such that no injective graph homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. The negation applies to containment for these witnesses, including non-induced copies."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+      "english": "For every explicit F : Type (universe 0) with [Field F] and [Fintype F], if ringChar F = 2 and 4 ≤ Fintype.card F, then for every f₂,f₃,f₄ : F → F → F, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into bg4Graph with functions (p₁,l₁) ↦ f₂(p₁,l₁), (p₁,l₁,p₂,l₂) ↦ f₃(p₁,l₁), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ f₄(p₁,l₁). The latter two functions ignore their last two and four inputs, respectively. Extra edges among the image vertices are allowed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+      "english": "PlanarFunctionsQuadratic 5 holds without hypotheses. For every f : ZMod 5 → ZMod 5, if x ↦ f(x+s) − f(x) is bijective on ZMod 5 for every nonzero s in ZMod 5, then there exist α,β,γ in ZMod 5 with α ≠ 0 such that f(x) = α*x² + β*x + γ for every x in ZMod 5."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+      "english": "For every natural p, assuming Nat.Prime p, 5 ≤ p, and PlanarFunctionsQuadratic p (every planar self-map of ZMod p is quadratic in the pointwise sense), for every g : ZMod p → ZMod p → ZMod p, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into quadrangleLift p g. Extra edges among the image vertices are allowed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "english": "For every p : ℕ with Nat.Prime p, every g : ZMod p → ZMod p → ZMod p, and every b,b′ : ZMod p, if b ≠ b′ and the particular function h(a) = g(a,b) − g(a,b′) fails IsPlanar, then there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into quadrangleLift p g. Extra edges among the image vertices are allowed. Nonplanarity negates the whole shift condition on h, so one nonzero shift for which its difference map fails bijectivity suffices. One qualifying ordered pair suffices. There is no lower bound 5 ≤ p."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "english": "For every p : ℕ with Nat.Prime p and 5 ≤ p, and every g : ZMod p → ZMod p → ZMod p, suppose that for every b,b′ : ZMod p with b ≠ b′ the function a ↦ g(a,b) − g(a,b′) satisfies IsQuadraticFunction. Its coefficients in ZMod p may depend on the ordered pair b,b′, with a nonzero leading coefficient and the same coefficients for all a for that pair. Then there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into quadrangleLift p g. Extra edges among the image vertices are allowed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+      "english": "For every g : ZMod 5 → ZMod 5 → ZMod 5, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into quadrangleLift 5 g. Extra edges among the image vertices are allowed. There are no further hypotheses."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+      "english": "For every implicit F : Type u_1 with [Field F] and implicit m : ℕ, assume 2 ≠ 0 (the field reading is (2 : F) ≠ 0; the packet prints the numerals without a type annotation). For all c : F → Fin m and pos : F → Fin 3, assume that for all b,b′ : F, c(b) = c(b′) and pos(b) = pos(b′) together imply b = b′. For all u,v : Fin m → F assume (1) u(i) ≠ u(j) for every i,j : Fin m with i < j, (2) det3 u v i j k ≠ 0 for every i,j,k : Fin m with i < j and j < k, and (3) for every a,b,e,d : Fin m with a < b < e < d, all three values q4Form u v a b e d, q4Form u v a b d e, and q4Form u v a e b d are nonzero. Here e renames the locally bound third index c. Then no injective homomorphism from SimpleGraph.cycleGraph 8 exists into bg4Graph with functions (p₁,l₁) ↦ p₁*u(c(l₁)), (p₁,l₁,p₂,l₂) ↦ p₁*v(c(l₁)), and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ p₁²*u(c(l₁)). The last two functions discard the final two and four inputs respectively. Only the joint map (c,pos) must be injective, and pos occurs solely in the hypothesis. The negation excludes even non-induced copies. No Fintype F instance or lower bound on m is assumed."
+    },
+    {
+      "lean_theorem": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+      "english": "For every explicit F : Type (universe 0) with [Field F] and [Fintype F], if 4 ≤ Fintype.card F, then for every three unary functions g₂,g₃,g₄ : F → F, there exists an injective graph homomorphism from SimpleGraph.cycleGraph 8 into bg4Graph with functions (p₁,l₁) ↦ g₂(p₁)*l₁, (p₁,l₁,p₂,l₂) ↦ g₃(p₁)*l₁, and (p₁,l₁,p₂,l₂,p₃,l₃) ↦ g₄(p₁)*l₁. The latter two functions ignore their final two and four inputs respectively. Extra edges among the image vertices are allowed. There is no characteristic assumption."
+    }
+  ]
+}

@@ -1,0 +1,172 @@
+{
+  "definitions": [
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.IsPlanar",
+      "type": "{R : Type u_1} → [Ring R] → (R → R) → Prop",
+      "value": "fun {R : Type u_1} [Ring R] (f : R → R) => ∀ (s : R), s ≠ 0 → Function.Bijective fun (x : R) => f (x + s) - f x"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction",
+      "type": "{R : Type u_1} → [Ring R] → (R → R) → Prop",
+      "value": "fun {R : Type u_1} [Ring R] (f : R → R) => ∃ (α : R) (β : R) (γ : R), α ≠ 0 ∧ ∀ (x : R), f x = α * x ^ 2 + β * x + γ"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic",
+      "type": "ℕ → Prop",
+      "value": "fun (p : ℕ) =>\n  ∀ (f : ZMod p → ZMod p), GeneralizedQuadrangleC8Lift.IsPlanar f → GeneralizedQuadrangleC8Lift.IsQuadraticFunction f"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.bg4Graph",
+      "type": "{F : Type u_1} →\n  [Add F] →\n    (F → F → F) → (F → F → F → F → F) → (F → F → F → F → F → F → F) → SimpleGraph (F × F × F × F ⊕ F × F × F × F)",
+      "value": "fun {F : Type u_1} [Add F] (f₂ : F → F → F) (f₃ : F → F → F → F → F) (f₄ : F → F → F → F → F → F → F) =>\n  SimpleGraph.fromRel fun (x y : F × F × F × F ⊕ F × F × F × F) =>\n    ∃ (P : F × F × F × F) (L : F × F × F × F),\n      x = Sum.inl P ∧ y = Sum.inr L ∧ GeneralizedQuadrangleC8Lift.bg4Incident f₂ f₃ f₄ P L"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.bg4Incident",
+      "type": "{F : Type u_1} →\n  [Add F] → (F → F → F) → (F → F → F → F → F) → (F → F → F → F → F → F → F) → F × F × F × F → F × F × F × F → Prop",
+      "value": "fun {F : Type u_1} [Add F] (f₂ : F → F → F) (f₃ : F → F → F → F → F) (f₄ : F → F → F → F → F → F → F)\n    (P L : F × F × F × F) =>\n  P.2.1 + L.2.1 = f₂ P.1 L.1 ∧\n    P.2.2.1 + L.2.2.1 = f₃ P.1 L.1 P.2.1 L.2.1 ∧ P.2.2.2 + L.2.2.2 = f₄ P.1 L.1 P.2.1 L.2.1 P.2.2.1 L.2.2.1"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift",
+      "type": "(p : ℕ) →\n  (ZMod p → ZMod p → ZMod p) → SimpleGraph (ZMod p × ZMod p × ZMod p × ZMod p ⊕ ZMod p × ZMod p × ZMod p × ZMod p)",
+      "value": "fun (p : ℕ) (g : ZMod p → ZMod p → ZMod p) =>\n  GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : ZMod p) => p₁ * l₁) (fun (p₁ x x_1 l₂ : ZMod p) => p₁ * l₂)\n    fun (p₁ l₁ x x_1 x_2 x_3 : ZMod p) => g p₁ l₁"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.dL",
+      "type": "{F : Type u_1} → [CommRing F] → (F → F → F) → F → F → F → F → F → F",
+      "value": "fun {F : Type u_1} [CommRing F] (G : F → F → F) (x y u v w : F) => G x v - G x u + (G y w - G y v)"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.dP",
+      "type": "{F : Type u_1} → [CommRing F] → (F → F → F) → F → F → F → F → F → F",
+      "value": "fun {F : Type u_1} [CommRing F] (G : F → F → F) (x y z u v : F) => G y u - G x u + (G z v - G y v)"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.det3",
+      "type": "{F : Type u_1} → [CommRing F] → {m : ℕ} → (Fin m → F) → (Fin m → F) → Fin m → Fin m → Fin m → F",
+      "value": "fun {F : Type u_1} [CommRing F] {m : ℕ} (u v : Fin m → F) (i j k : Fin m) =>\n  (u j - u i) * (v k - v i) - (u k - u i) * (v j - v i)"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.hol4",
+      "type": "{F : Type u_1} → [CommRing F] → (F → F → F) → F → F → F → F → F → F → F → F → F",
+      "value": "fun {F : Type u_1} [CommRing F] (G : F → F → F) (a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ : F) =>\n  G a₁ b₀ - G a₀ b₀ + (G a₂ b₁ - G a₁ b₁) + (G a₃ b₂ - G a₂ b₂) + (G a₀ b₃ - G a₃ b₃)"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.q4Form",
+      "type": "{F : Type u_1} → [CommRing F] → {m : ℕ} → (Fin m → F) → (Fin m → F) → Fin m → Fin m → Fin m → Fin m → F",
+      "value": "fun {F : Type u_1} [CommRing F] {m : ℕ} (u v : Fin m → F) (i₀ i₁ i₂ i₃ : Fin m) =>\n  have w₀ := GeneralizedQuadrangleC8Lift.det3 u v i₁ i₂ i₃;\n  have w₁ := -GeneralizedQuadrangleC8Lift.det3 u v i₀ i₂ i₃;\n  have w₃ := -GeneralizedQuadrangleC8Lift.det3 u v i₀ i₁ i₂;\n  w₀ * w₀ * (u i₀ - u i₁) + (w₀ + w₁) * (w₀ + w₁) * (u i₁ - u i₂) + w₃ * w₃ * (u i₂ - u i₃)"
+    },
+    {
+      "kind": "def",
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift",
+      "type": "(p : ℕ) →\n  (ZMod p → ZMod p → ZMod p) → SimpleGraph (ZMod p × ZMod p × ZMod p × ZMod p ⊕ ZMod p × ZMod p × ZMod p × ZMod p)",
+      "value": "fun (p : ℕ) (g : ZMod p → ZMod p → ZMod p) =>\n  GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : ZMod p) => p₁ * l₁) (fun (p₁ l₁ x x_1 : ZMod p) => p₁ * l₁ ^ 2)\n    fun (p₁ l₁ x x_1 x_2 x_3 : ZMod p) => g p₁ l₁"
+    }
+  ],
+  "footguns": [],
+  "kind": "ourotrix-fidelity-packet",
+  "schema_version": 1,
+  "spec_module": "Challenge",
+  "theorems": [
+    {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g)",
+      "statement_sha256": "ed0293529c82f3b0781c0f81bd01c4db06f7dc973b9fd0da9f620530af5005d9"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+      "statement": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 g)",
+      "statement_sha256": "524793e0ac46535c5de3ad4aea0afac777aeab44e410b539d2c33e80ef9462ea"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+      "statement": "∀ (p : ℕ) (g : ZMod p → ZMod p → ZMod p), Nonempty (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g ≃g GeneralizedQuadrangleC8Lift.quadrangleLift p fun (x y : ZMod p) => g y x)",
+      "statement_sha256": "4365ca5ae9db358128a3e55c3cf8c50ce59df7c5158dbb2cdbe6d6ca2e5eec50"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+      "statement": "∀ {F : Type u_1} [inst : CommRing F] (G₂ G₃ G₄ : F → F → F) (a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ : F), GeneralizedQuadrangleC8Lift.hol4 G₂ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → GeneralizedQuadrangleC8Lift.hol4 G₃ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → GeneralizedQuadrangleC8Lift.hol4 G₄ a₀ a₁ a₂ a₃ b₀ b₁ b₂ b₃ = 0 → a₀ ≠ a₁ → a₁ ≠ a₂ → a₂ ≠ a₃ → a₃ ≠ a₀ → b₀ ≠ b₁ → b₁ ≠ b₂ → b₂ ≠ b₃ → b₃ ≠ b₀ → a₀ ≠ a₂ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₀ a₁ a₂ b₀ b₁ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₀ a₁ a₂ b₀ b₁ ≠ 0 → a₁ ≠ a₃ ∨ GeneralizedQuadrangleC8Lift.dP G₂ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₃ a₁ a₂ a₃ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dP G₄ a₁ a₂ a₃ b₁ b₂ ≠ 0 → b₀ ≠ b₂ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₁ a₂ b₀ b₁ b₂ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₁ a₂ b₀ b₁ b₂ ≠ 0 → b₁ ≠ b₃ ∨ GeneralizedQuadrangleC8Lift.dL G₂ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₃ a₂ a₃ b₁ b₂ b₃ ≠ 0 ∨ GeneralizedQuadrangleC8Lift.dL G₄ a₂ a₃ b₁ b₂ b₃ ≠ 0 → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => G₂ p₁ l₁) (fun (p₁ l₁ x x_1 : F) => G₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => G₄ p₁ l₁)",
+      "statement_sha256": "b740239a375dfbe7ba4836c1ca430bcb2b7b257552f88955a5817a9ab5cc34e4"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+      "statement": "∃ (f₂ : ZMod 13 → ZMod 13 → ZMod 13) (f₃ : ZMod 13 → ZMod 13 → ZMod 13) (f₄ : ZMod 13 → ZMod 13 → ZMod 13), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 13) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 13) => f₄ p₁ l₁)",
+      "statement_sha256": "fe26d525658dc1e55def7763858edfb8f8579439a8919a49c7bc1ee976802423"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+      "statement": "∃ (f₂ : ZMod 17 → ZMod 17 → ZMod 17) (f₃ : ZMod 17 → ZMod 17 → ZMod 17) (f₄ : ZMod 17 → ZMod 17 → ZMod 17), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 17) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 17) => f₄ p₁ l₁)",
+      "statement_sha256": "5071eed4ed5187606a6fc46e0f95b116c1bfffba0a8e921661b61e3cac4bd3a5"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+      "statement": "∃ (f₂ : ZMod 19 → ZMod 19 → ZMod 19) (f₃ : ZMod 19 → ZMod 19 → ZMod 19) (f₄ : ZMod 19 → ZMod 19 → ZMod 19), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 19) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 19) => f₄ p₁ l₁)",
+      "statement_sha256": "dd740ad88059c40bfc8ea601217ee4ada2be860d79f6fbc91655153729bfdac8"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+      "statement": "∃ (f₂ : ZMod 23 → ZMod 23 → ZMod 23) (f₃ : ZMod 23 → ZMod 23 → ZMod 23) (f₄ : ZMod 23 → ZMod 23 → ZMod 23), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : ZMod 23) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : ZMod 23) => f₄ p₁ l₁)",
+      "statement_sha256": "cd72c288da478d95dc6f1353f8c2b702379543f25bebb13b48a10e7f170c30d9"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+      "statement": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], Fintype.card F = 25 → ∃ (f₂ : F → F → F) (f₃ : F → F → F) (f₄ : F → F → F), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)",
+      "statement_sha256": "0961c88106fe39f2af270d99a66dc08589b984983ffb143f069fd9a8f833dbaf"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+      "statement": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], Fintype.card F = 27 → ∃ (f₂ : F → F → F) (f₃ : F → F → F) (f₄ : F → F → F), ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)",
+      "statement_sha256": "7fae1ff134f88d3506578ad7571889fe0a0ba34054d6d01462339b1891139625"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+      "statement": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], ringChar F = 2 → 4 ≤ Fintype.card F → ∀ (f₂ f₃ f₄ : F → F → F), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph f₂ (fun (p₁ l₁ x x_1 : F) => f₃ p₁ l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => f₄ p₁ l₁)",
+      "statement_sha256": "c72214dea4302766a21d3c204f125b1ca309a1db8f04e4909f567f0eaa22ab33"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+      "statement": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5",
+      "statement_sha256": "af01aec0584d789634af22572f043b07f16ed55a5bf875aa581a86caab87979c"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "statement_sha256": "61d0b47f75fe78637de8d553e0f46694278040f5613a79f0a20371aec8175ad8"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "statement": "∀ (p : ℕ), Nat.Prime p → ∀ (g : ZMod p → ZMod p → ZMod p) (b b' : ZMod p), b ≠ b' → (¬GeneralizedQuadrangleC8Lift.IsPlanar fun (a : ZMod p) => g a b - g a b') → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "statement_sha256": "4261da9b916d8197682ee2e78fc8c5d5e2a63f59321aec1ed4dbc9e19824d4d4"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → ∀ (g : ZMod p → ZMod p → ZMod p), (∀ (b b' : ZMod p), b ≠ b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (a : ZMod p) => g a b - g a b') → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "statement_sha256": "600ba0eb8d389d6c5de88b6bc14c0feaaa42de03898feba1542ef168e6a57e8d"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+      "statement": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift 5 g)",
+      "statement_sha256": "f31dcdf3eaa2a332e0ba819dd95071efe8175fd03dda806ea65b1b92086d00d9"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+      "statement": "∀ {F : Type u_1} [inst : Field F] {m : ℕ}, 2 ≠ 0 → ∀ (c : F → Fin m) (pos : F → Fin 3), (∀ (b b' : F), c b = c b' → pos b = pos b' → b = b') → ∀ (u v : Fin m → F), (∀ (i j : Fin m), i < j → u i ≠ u j) → (∀ (i j k : Fin m), i < j → j < k → GeneralizedQuadrangleC8Lift.det3 u v i j k ≠ 0) → (∀ (a b c d : Fin m), a < b → b < c → c < d → GeneralizedQuadrangleC8Lift.q4Form u v a b c d ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a b d c ≠ 0 ∧ GeneralizedQuadrangleC8Lift.q4Form u v a c b d ≠ 0) → ¬(SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => p₁ * u (c l₁)) (fun (p₁ l₁ x x_1 : F) => p₁ * v (c l₁)) fun (p₁ l₁ x x_1 x_2 x_3 : F) => p₁ ^ 2 * u (c l₁))",
+      "statement_sha256": "4d7f640f72bb082a367bec98bf1a965662482cc2c52312682a581625b34c03bc"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+      "statement": "∀ (F : Type) [inst : Field F] [inst_1 : Fintype F], 4 ≤ Fintype.card F → ∀ (g₂ g₃ g₄ : F → F), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.bg4Graph (fun (p₁ l₁ : F) => g₂ p₁ * l₁) (fun (p₁ l₁ x x_1 : F) => g₃ p₁ * l₁) fun (p₁ l₁ x x_1 x_2 x_3 : F) => g₄ p₁ * l₁)",
+      "statement_sha256": "600bd93d161182bb7d98cc351e3a878a64bdfd4640b41227c6452309d0114b33"
+    }
+  ]
+}

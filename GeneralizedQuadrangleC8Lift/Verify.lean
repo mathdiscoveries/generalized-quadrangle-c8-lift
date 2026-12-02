@@ -1,0 +1,89 @@
+/-
+Copyright (c) 2026 Tyler B. Hughes. All rights reserved.
+Released under Apache 2.0 license as described in the file LICENSE.
+Authors: Tyler B. Hughes
+-/
+module
+
+public import GeneralizedQuadrangleC8Lift.Basic
+public import GeneralizedQuadrangleC8Lift.Sanity
+
+/-!
+# Verification entry point for `generalized-quadrangle-c8-lift`
+
+Every `Challenge` theorem, the main lemmas behind them, and every `Sanity` witness/test has
+its axiom footprint printed below; each must depend only on `propext`, `Classical.choice` and
+`Quot.sound` (`allow_native_decide: false`).
+
+Generated and checked by AI systems.
+-/
+
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso
+#print axioms GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep
+#print axioms GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two
+#print axioms GeneralizedQuadrangleC8Lift.wengerType_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25
+#print axioms GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27
+#print axioms GeneralizedQuadrangleC8Lift.c8_of_closed_walk
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_main
+#print axioms GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_reordered
+#print axioms GeneralizedQuadrangleC8Lift.nf5_check
+#print axioms GeneralizedQuadrangleC8Lift.c8_of_constant_columns
+#print axioms GeneralizedQuadrangleC8Lift.bg4Graph_iso_of_addEquiv
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.hol4_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.dP_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.dL_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.det3_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.q4Form_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous
+#print axioms GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous

@@ -1,0 +1,148 @@
+# yaml-language-server: $schema=https://raw.githubusercontent.com/mathlib-initiative/formalization.yaml/main/schema/formalization.schema.json
+version: "v0.4"
+
+project:
+  name: "No C8-Free (p_1, l_1)-Lift of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}"
+  description: >-
+    For an additive structure F, the bipartite graph BGamma_4(F; f_2, f_3, f_4) on F^4 + F^4
+    has incidence p_2 + l_2 = f_2(p_1, l_1), p_3 + l_3 = f_3(p_1, l_1, p_2, l_2), and
+    p_4 + l_4 = f_4(p_1, l_1, p_2, l_2, p_3, l_3). Addressing Lazebnik-Wang Problem 11 on
+    C_8-free BGamma_4 graphs, this Lean 4 + Mathlib formalization proves that for every prime
+    p >= 5 and g : F_p^2 -> F_p, both BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) and
+    BGamma_4(F_p; p_1 l_1, p_1 l_2, g(p_1, l_1)) contain an 8-cycle, parameterized over the
+    prime-field planar-function classification (unconditionally at p = 5). For all p in N and g,
+    BGamma_4(Z/pZ; p_1 l_1, p_1 l_2, g(p_1, l_1)) is isomorphic to
+    BGamma_4(Z/pZ; p_1 l_1, p_1 l_1^2, g^T(p_1, l_1)) with g^T(x, y) = g(y, x). Companion
+    theorems prove a closed-walk holonomy C_8-containment criterion, C_8 existence for
+    characteristic-2 (p_1, l_1)-only and generalized Wenger BGamma_4 graphs (|F| >= 4), a twin
+    blow-up C_8-freeness criterion, and C_8-free (p_1, l_1)-only BGamma_4 graphs at
+    q in {13, 17, 19, 23, 25, 27}. https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift
+  authors:
+    - "Tyler B. Hughes"
+  license: "Apache-2.0"
+  responsible_maintainers:
+    - "Tyler B. Hughes"
+
+classification:
+  arxiv: ["math.CO", "math.NT"]
+  msc2020: ["05C35", "05C38", "51E12", "11T06"]
+
+sources:
+  - title: "No C8-Free (p_1, l_1)-Lift of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}"
+    authors:
+      - "Tyler B. Hughes"
+    id: "https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift"
+    type: other
+    location: "https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift"
+    relationship: formalizes
+    author_endorsement: participated
+    note: "Companion claim ledger (lean/sources/claims.md) and planned catalog page / verification archive (not yet published; no companion manuscript yet). Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+  - title: "Some families of graphs, hypergraphs and digraphs defined by triangular systems of polynomial equations"
+    authors:
+      - "Felix Lazebnik"
+      - "Ye Wang"
+    id: "doi:10.37236/14054"
+    type: paper
+    location: "The Electronic Journal of Combinatorics (2026), Dynamic Survey DS28"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Poses Problem 11 on C_8-free algebraically defined graphs BGamma_4(F_q; f_2, f_3, f_4) and records the biaffine generalized quadrangle isomorphism."
+  - title: "A note on permutation polynomials and finite geometries"
+    authors:
+      - "David Gluck"
+    id: "doi:10.1016/0012-365X(90)90299-W"
+    type: paper
+    location: "Discrete Mathematics 80 (1990), no. 1, 97-100"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Classifies planar functions over prime fields F_p (p odd prime) as quadratic polynomials, entering as the explicit atomic hypothesis PlanarFunctionsQuadratic p."
+  - title: "A conjecture on affine planes of prime order"
+    authors:
+      - "Yutaka Hiramine"
+    id: "doi:10.1016/0097-3165(89)90060-5"
+    type: paper
+    location: "Journal of Combinatorial Theory, Series A 52 (1989), no. 1, 44-50"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, supplying the external theorem parameterized as PlanarFunctionsQuadratic p."
+  - title: "Planar functions over finite fields"
+    authors:
+      - "Lajos Rónyai"
+      - "Tamás Szőnyi"
+    id: "doi:10.1007/BF02125898"
+    type: paper
+    location: "Combinatorica 9 (1989), no. 3, 315-320"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, supplying the external theorem parameterized as PlanarFunctionsQuadratic p."
+
+related_formalizations: []
+
+status:
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only; 18 compared theorems). 16 of 18 compared theorems are proved unconditionally in the Lean 4 kernel, including Steps 1 and 3 of the prime-field lift obstruction, the transposed biaffine quadrangle isomorphism, the unconditional p = 5 prime-field theorems, the general closed-walk holonomy C_8-containment criterion, the characteristic-2 and generalized Wenger BGamma_4 theorems, the general twin blow-up C_8-freeness criterion, and all six explicit C_8-free (p_1, l_1)-only BGamma_4 witnesses at q in {13, 17, 19, 23, 25, 27}. The 2 general-prime theorems quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8 are parameterized over the single atomic published theorem PlanarFunctionsQuadratic p (Gluck 1990, Hiramine 1989, Rónyai-Szőnyi 1989)."
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Quot.sound", "Classical.choice"]
+
+automation:
+  methods:
+    - method: agent
+      models: []
+      framework: "AI systems"
+      tool_setup: "AI systems."
+      cost:
+        wall_time: "not tracked"
+        spend_usd: "not tracked"
+        hardware: "cloud VM"
+      prompting_notes: "Goal-directed mathematical discovery and Lean 4 formalization."
+  spend_usd: "not tracked"
+  notes: "Generated and checked by AI systems. No human mathematician has yet refereed the proof."
+
+fidelity:
+  divergences: "No statement-level divergences on the 16 unconditional compared theorems. On the 2 general-prime theorems (quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8), the published classification of planar functions over odd prime fields F_p (Gluck 1990, Hiramine 1989, Rónyai-Szőnyi 1989; not in Mathlib) is passed explicitly as the atomic Prop hypothesis PlanarFunctionsQuadratic p rather than assumed globally; at p = 5, planarFunctionsQuadratic_five proves it unconditionally in the kernel."
+
+review:
+  status: agent-reviewed
+  reviewers:
+    - "AI review systems"
+  notes: "Checked via GeneralizedQuadrangleC8Lift/Verify.lean (zero sorry, zero native_decide, standard axioms only). The GCP Pass-1 receipt records full-kernel checking of 69 declarations across 11 library/audit files, and the catalog records an 18/18 Palomar Comparator pass; Palomar Registry submission and Pass-2 fidelity grading are pending. No human mathematician has yet refereed the proof."
+
+alignment:
+  namespace: "GeneralizedQuadrangleC8Lift"
+  theorems:
+    - name: "quadrangleLift_contains_C8_of_not_planar"
+      informal: "Step 1. If a column difference a -> g(a, b) - g(a, b') with b != b' is not planar over F_p, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "quadrangleLift_contains_C8_of_quadratic"
+      informal: "Step 3. For prime p >= 5, if every column difference a -> g(a, b) - g(a, b') (b != b') is a quadratic function, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "quadrangleLift_contains_C8"
+      informal: "Prime-field quadrangle-lift obstruction. For every prime p >= 5 satisfying PlanarFunctionsQuadratic p and every g : F_p^2 -> F_p, BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "biaffineQuadrangleLift_iso"
+      informal: "For every p in N and g : (Z/pZ)^2 -> Z/pZ, BGamma_4(Z/pZ; p_1 l_1, p_1 l_2, g(p_1, l_1)) is isomorphic to BGamma_4(Z/pZ; p_1 l_1, p_1 l_1^2, g(l_1, p_1))."
+    - name: "biaffineQuadrangleLift_contains_C8"
+      informal: "Prime-field quadrangle-lift obstruction (W(p) form). For every prime p >= 5 satisfying PlanarFunctionsQuadratic p and every g : F_p^2 -> F_p, BGamma_4(F_p; p_1 l_1, p_1 l_2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "planarFunctionsQuadratic_five"
+      informal: "Every planar function F_5 -> F_5 is quadratic (PlanarFunctionsQuadratic 5, proved unconditionally)."
+    - name: "quadrangleLift_five_contains_C8"
+      informal: "Prime-field quadrangle-lift obstruction at p = 5, unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "biaffineQuadrangleLift_five_contains_C8"
+      informal: "Prime-field quadrangle-lift obstruction for W(5), unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_2, g(p_1, l_1)) contains an 8-cycle."
+    - name: "c8_of_closed_walk_sep"
+      informal: "Closed-walk holonomy C_8-containment criterion: over any commutative ring F, if coordinates a_0, ..., a_3, b_0, ..., b_3 satisfy vanishing holonomy in all three coordinates, distinct consecutive point and line first coordinates, and diagonal-pair separation by first coordinate or nonzero dP/dL displacement in at least one of G_2, G_3, G_4, then BGamma_4(F; G_2(p_1, l_1), G_3(p_1, l_1), G_4(p_1, l_1)) contains an 8-cycle."
+    - name: "plOnly_contains_C8_of_ringChar_two"
+      informal: "Characteristic-2 (p_1, l_1)-only C_8-containment: over any finite field F of characteristic 2 with |F| >= 4, every (p_1, l_1)-only BGamma_4(F; f_2, f_3, f_4) contains an 8-cycle."
+    - name: "wengerType_contains_C8"
+      informal: "Generalized Wenger C_8-containment: over any finite field F with |F| >= 4, every generalized Wenger graph BGamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1) contains an 8-cycle."
+    - name: "twinBlowup_not_contains_C8"
+      informal: "Twin blow-up C_8-freeness criterion: over any field F with char(F) != 2, if a class map c : F -> Fin m has fibres of size at most 3 and (u, v) : Fin m -> F^2 satisfies u injective, no three points collinear (det3 != 0), and q4Form != 0 on all distinct quadruples in all three cyclic orders, then BGamma_4(F; p_1 u(c l_1), p_1 v(c l_1), p_1^2 u(c l_1)) is C_8-free."
+    - name: "exists_c8_free_plOnly_13"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 13: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_13."
+    - name: "exists_c8_free_plOnly_17"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 17: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_17."
+    - name: "exists_c8_free_plOnly_19"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 19: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_19."
+    - name: "exists_c8_free_plOnly_23"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 23: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_23."
+    - name: "exists_c8_free_plOnly_25"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 25: over every finite field of order 25, there exists a C_8-free (p_1, l_1)-only BGamma_4."
+    - name: "exists_c8_free_plOnly_27"
+      informal: "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 27: over every finite field of order 27, there exists a C_8-free (p_1, l_1)-only BGamma_4."
