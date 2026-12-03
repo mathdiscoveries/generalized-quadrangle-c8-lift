@@ -22,9 +22,9 @@
       "path": "GeneralizedQuadrangleC8Lift/receipt.json",
       "source_sha256": "face8a967d04bfc3e6f2b9b2998b2da3cf59024dd50719644c31b2d1cb2be528",
       "source_lines": 1713,
-      "reader_sha256": "547d3afa06b0ba596e26aa2ae3a61d5dad8433afda23f489a1be586052732552",
-      "reader_lines": 1704,
-      "summary": "9 internal workflow fields removed"
+      "reader_sha256": "0f1bce43d29b8239e0abe2445a12fa7caae5d1c3d8d8130972723f372dfc2bff",
+      "reader_lines": 1702,
+      "summary": "11 internal workflow fields removed"
     },
     {
       "path": "README.md",

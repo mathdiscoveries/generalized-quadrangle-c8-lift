@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "pure_init_fast_path": false,
   "verify_file": "GeneralizedQuadrangleC8Lift/Verify.lean",
   "declarations_verified": 69,
   "axioms_stdout_sha256": "2faa4ceb3452e19d39daa166b10823c61bf2344d8738899af99bc2633f4d8fc7",
@@ -937,7 +936,6 @@
         "statement": "GeneralizedQuadrangleC8Lift.q4Form GeneralizedQuadrangleC8Lift.u13 GeneralizedQuadrangleC8Lift.v13 0 1 2 3 = 11"
       }
     ],
-    "bridges": [],
     "cited_hypotheses": [
       "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
     ],
