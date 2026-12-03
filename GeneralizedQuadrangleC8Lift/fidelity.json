@@ -2,27 +2,13 @@
   "schema_version": 2,
   "target": "GeneralizedQuadrangleC8Lift",
   "spec_module": "Challenge",
-  "source_doc": "claims.md",
   "sources_sha256": "76aaa1d36aa752c6a15fafd9de591c8ed8cce9b552f755918b074fab1b2680ab",
-  "packet_sha256": "d496925cabb9ccd922394cb40ee33c261766865f286aa0f413613c1c249f927f",
-  "backtranslation_sha256": "546802d0c1e0fe82979a07deb15cda485048ddf1bf372429b0e8d7c8a9e27ef3",
-  "first_reading_sha256": "546802d0c1e0fe82979a07deb15cda485048ddf1bf372429b0e8d7c8a9e27ef3",
-  "claims_md_sha256": "a29156bde98b8c1fced9a2a3248f02ea8c3bc9056a9dc8968d8f44d730f21508",
   "axioms_stdout_sha256": "2faa4ceb3452e19d39daa166b10823c61bf2344d8738899af99bc2633f4d8fc7",
-  "spec_author": {
-    "model": "gemini-4-neon-xhigh",
-    "family": "google"
-  },
   "auditors": [
     {
-      "seat": "lean-auditor-blind",
-      "model": "gpt-6.2-astra",
-      "family": "openai",
-      "harness": "codex",
       "verdict": "PASS",
       "blocking_reds": 0,
-      "locked_sandbox": true,
-      "first_reading_sha256": "546802d0c1e0fe82979a07deb15cda485048ddf1bf372429b0e8d7c8a9e27ef3"
+      "locked_sandbox": true
     }
   ],
   "scope": "18 compared theorems cover the prime-field lift obstruction, transposed biaffine isomorphism, planar classification and both lifts at 5, holonomy and structured containment, twin blow-up exclusion, and six C₈-free field orders (13, 17, 19, 23, 25, 27). The Pass-1 receipt covers 69 declarations across 11 library/audit files, with 13 Lean files total including Challenge and Solution. 16 theorems are unconditional with respect to external results. The two general-prime lift theorems take PlanarFunctionsQuadratic p, proved unconditionally at p = 5.",
@@ -55,7 +41,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
       "informal_statement": "For every prime $p$, every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, and every pair $b \\neq b'$ in $\\mathbb{F}_p$, if the column difference $a \\mapsto g(a, b) - g(a, b')$ is not planar, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -72,7 +57,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
       "informal_statement": "For every prime $p \\ge 5$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, if every column difference $a \\mapsto g(a, b) - g(a, b')$ ($b \\neq b'$) is quadratic, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -91,7 +75,6 @@
       ],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited",
       "informal_statement": "For every prime $p \\ge 5$ satisfying `PlanarFunctionsQuadratic p` and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -108,7 +91,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
       "informal_statement": "For every $p \\in \\mathbb{N}$ and every $g : (\\mathbb{Z}/p\\mathbb{Z})^2 \\to \\mathbb{Z}/p\\mathbb{Z}$, $B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_2, g(p_1, l_1)) \\cong B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_1^2, g(l_1, p_1))$.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -127,7 +109,6 @@
       ],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
       "informal_statement": "For every prime $p \\ge 5$ satisfying `PlanarFunctionsQuadratic p` and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -144,7 +125,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
       "informal_statement": "Every planar function $\\mathbb{F}_5 \\to \\mathbb{F}_5$ is quadratic (`PlanarFunctionsQuadratic 5`, unconditional).",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -161,7 +141,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
       "informal_statement": "At $p = 5$, unconditionally, for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -178,7 +157,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
       "informal_statement": "At $p = 5$, unconditionally, for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -195,7 +173,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
       "informal_statement": "Over any commutative ring $F$ and functions $G_2, G_3, G_4 : F^2 \\to F$, if there exist $a_0, a_1, a_2, a_3, b_0, b_1, b_2, b_3 \\in F$ with vanishing holonomy $\\mathrm{hol}_4(G_k; a_0, a_1, a_2, a_3, b_0, b_1, b_2, b_3) = 0$ ($k = 2, 3, 4$), distinct consecutive point and line first coordinates ($a_i \\neq a_{i+1}$, $b_i \\neq b_{i+1}$ mod $4$), and each diagonal pair separated either by its first coordinate or by a nonzero displacement in at least one of $G_2, G_3, G_4$ ($a_0 \\neq a_2$ or $d_P(G_k; a_0, a_1, a_2, b_0, b_1) \\neq 0$; $a_1 \\neq a_3$ or $d_P(G_k; a_1, a_2, a_3, b_1, b_2) \\neq 0$; $b_0 \\neq b_2$ or $d_L(G_k; a_1, a_2, b_0, b_1, b_2) \\neq 0$; $b_1 \\neq b_3$ or $d_L(G_k; a_2, a_3, b_1, b_2, b_3) \\neq 0$), then the graph $B\\Gamma_4(F; G_2(p_1, l_1), G_3(p_1, l_1), G_4(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -212,7 +189,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
       "informal_statement": "For every finite field $F$ of characteristic $2$ with $|F| \\ge 4$ and every $f_2, f_3, f_4 : F^2 \\to F$, the $(p_1, l_1)$-only graph $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -229,7 +205,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
       "informal_statement": "For every finite field $F$ with $|F| \\ge 4$ and every $g_2, g_3, g_4 : F \\to F$, the generalized Wenger graph $B\\Gamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1)$ contains an $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -246,7 +221,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
       "informal_statement": "For every field $F$ with $2 \\neq 0$, every $m \\in \\mathbb{N}$, class map $c : F \\to \\mathrm{Fin}\\, m$ with fibre size at most $3$ (witnessed by $\\mathrm{pos} : F \\to \\mathrm{Fin}\\, 3$ with $b \\mapsto (c(b), \\mathrm{pos}(b))$ injective), and maps $u, v : \\mathrm{Fin}\\, m \\to F$ such that $u$ is strictly pairwise distinct, no three points $(u_i, v_i)$ are collinear ($\\det_3(u, v; i, j, k) \\neq 0$ for $i < j < k$), and $q_4(u, v)$ is nonzero on all three cyclic orders $(a, b, c, d)$, $(a, b, d, c)$, $(a, c, b, d)$ for every $a < b < c < d$, the graph $B\\Gamma_4(F; p_1 u(c(l_1)), p_1 v(c(l_1)), p_1^2 u(c(l_1)))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -263,7 +237,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
       "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{13}^2 \\to \\mathbb{F}_{13}$ such that $B\\Gamma_4(\\mathbb{F}_{13}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -280,7 +253,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
       "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{17}^2 \\to \\mathbb{F}_{17}$ such that $B\\Gamma_4(\\mathbb{F}_{17}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -297,7 +269,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
       "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{19}^2 \\to \\mathbb{F}_{19}$ such that $B\\Gamma_4(\\mathbb{F}_{19}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -314,7 +285,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
       "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{23}^2 \\to \\mathbb{F}_{23}$ such that $B\\Gamma_4(\\mathbb{F}_{23}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -331,7 +301,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
       "informal_statement": "Over every finite field $F$ with $|F| = 25$, there exist $f_2, f_3, f_4 : F^2 \\to F$ such that $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -348,7 +317,6 @@
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
       "informal_statement": "Over every finite field $F$ with $|F| = 27$, there exist $f_2, f_3, f_4 : F^2 \\to F$ such that $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
-      "source_doc": "claims.md",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     }

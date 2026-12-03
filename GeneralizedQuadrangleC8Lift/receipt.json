@@ -1,6 +1,5 @@
 {
   "status": "PASS",
-  "mode": "full_kernel_build",
   "pure_init_fast_path": false,
   "verify_file": "GeneralizedQuadrangleC8Lift/Verify.lean",
   "declarations_verified": 69,
@@ -67,11 +66,9 @@
       "different": 0,
       "unformalized": 0
     },
-    "g11_summary": "18 of 18 claims exact in Lean",
     "auditors_count": 1,
     "errors": []
   },
-  "fidelity_evidence_sha256": "43925a45ddd54916bfb361f19d9550da1e8aeae487d9e23731b875084480590d",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -179,8 +176,7 @@
     ],
     "custom_definition_count": 30,
     "spec_comparator_checked": 30,
-    "spec_mismatches": [],
-    "stderr_tail": ""
+    "spec_mismatches": []
   },
   "kernel_fidelity": {
     "ok": true,
@@ -942,7 +938,6 @@
       }
     ],
     "bridges": [],
-    "packet_sha256": "d496925cabb9ccd922394cb40ee33c261766865f286aa0f413613c1c249f927f",
     "cited_hypotheses": [
       "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic"
     ],
@@ -957,9 +952,7 @@
   },
   "target": "GeneralizedQuadrangleC8Lift",
   "spec_file": "Challenge.lean",
-  "blind_spec_file": null,
   "sanity_file": "GeneralizedQuadrangleC8Lift/Sanity.lean",
-  "source_doc": "/work/build/generalized-quadrangle-c8-lift/lean/sources/claims.md",
   "source_files": 11,
   "sources_sha256": "76aaa1d36aa752c6a15fafd9de591c8ed8cce9b552f755918b074fab1b2680ab",
   "per_file_sha256": {
@@ -1650,8 +1643,7 @@
   "fidelity_mode": true,
   "fidelity_graded": true,
   "audit": {
-    "ok": true,
-    "file": "audit.md"
+    "ok": true
   },
   "sanity": {
     "ok": true,
@@ -1708,6 +1700,5 @@
     "positive_tests": 15,
     "negative_tests": 14,
     "errors": []
-  },
-  "blind_spec": null
+  }
 }

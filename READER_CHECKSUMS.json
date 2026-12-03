@@ -1,0 +1,46 @@
+{
+  "schema": "reader-checksums-v1",
+  "note": "Digests printed in the paper or companion dossier identify the audited source files prior to reader export. Each entry maps a modified reader file to its source digest and exact shipped bytes.",
+  "files": [
+    {
+      "path": "GeneralizedQuadrangleC8Lift/fidelity-packet.json",
+      "source_sha256": "af779840df9c1bb14bd65d0d1a598543f1dc93a1ff666a8d65c9ebee478a9d30",
+      "source_lines": 172,
+      "reader_sha256": "92086acf3e438d93556258c2c39a19079518c1a1f62caac82e166a51c61b600c",
+      "reader_lines": 172,
+      "summary": "1 internal workflow field removed"
+    },
+    {
+      "path": "GeneralizedQuadrangleC8Lift/fidelity.json",
+      "source_sha256": "d2229ad82bb54e356585fcfb5644634a7cd1f910f558dc2308be975191164c21",
+      "source_lines": 407,
+      "reader_sha256": "d2f809aec2ec6a63dc2690cb9a085d09b62c1f170e9c6117c152aca7e48c3a5a",
+      "reader_lines": 375,
+      "summary": "12 internal workflow fields removed"
+    },
+    {
+      "path": "GeneralizedQuadrangleC8Lift/receipt.json",
+      "source_sha256": "face8a967d04bfc3e6f2b9b2998b2da3cf59024dd50719644c31b2d1cb2be528",
+      "source_lines": 1713,
+      "reader_sha256": "547d3afa06b0ba596e26aa2ae3a61d5dad8433afda23f489a1be586052732552",
+      "reader_lines": 1704,
+      "summary": "9 internal workflow fields removed"
+    },
+    {
+      "path": "README.md",
+      "source_sha256": "99e2f9c6dc45a3ad3371603aac4765d3f0769bc60c37177cef6aabdc717a5862",
+      "source_lines": 18,
+      "reader_sha256": "8333acec970b8874cc3835e47b52f2eff7cf363a65b75ae21f32dd4d8f26546f",
+      "reader_lines": 20,
+      "summary": "reader checksum note added"
+    },
+    {
+      "path": "lake-manifest.json",
+      "source_sha256": "4a579f5914002956f73293894a2f07bd6440a8329913f52a08b854121d836d6c",
+      "source_lines": 117,
+      "reader_sha256": "3425008f3e4da02b108ea1c33a282f7ebd22ee453247f7098bb15e43072114bc",
+      "reader_lines": 117,
+      "summary": "1 internal workflow field removed"
+    }
+  ]
+}
