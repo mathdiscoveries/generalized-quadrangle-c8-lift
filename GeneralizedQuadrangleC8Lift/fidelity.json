@@ -7,8 +7,7 @@
   "auditors": [
     {
       "verdict": "PASS",
-      "blocking_reds": 0,
-      "locked_sandbox": true
+      "blocking_reds": 0
     }
   ],
   "scope": "18 compared theorems cover the prime-field lift obstruction, transposed biaffine isomorphism, planar classification and both lifts at 5, holonomy and structured containment, twin blow-up exclusion, and six C₈-free field orders (13, 17, 19, 23, 25, 27). The Pass-1 receipt covers 69 declarations across 11 library/audit files, with 13 Lean files total including Challenge and Solution. 16 theorems are unconditional with respect to external results. The two general-prime lift theorems take PlanarFunctionsQuadratic p, proved unconditionally at p = 5.",
@@ -40,7 +39,7 @@
       "justification": "At any prime p, one ordered pair of distinct columns with nonplanar difference suffices for C₈ in the ordinary lift.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
-      "informal_statement": "For every prime $p$, every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, and every pair $b \\neq b'$ in $\\mathbb{F}_p$, if the column difference $a \\mapsto g(a, b) - g(a, b')$ is not planar, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Step 1. If a column difference a -> g(a, b) - g(a, b') with b != b' is not planar over F_p, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -56,7 +55,7 @@
       "justification": "For prime p≥5, quadratic differences for every ordered pair of distinct columns imply C₈ in the ordinary lift. Coefficients may depend on the pair.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
-      "informal_statement": "For every prime $p \\ge 5$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, if every column difference $a \\mapsto g(a, b) - g(a, b')$ ($b \\neq b'$) is quadratic, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Step 3. For prime p >= 5, if every column difference a -> g(a, b) - g(a, b') (b != b') is a quadratic function, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -90,7 +89,7 @@
       "justification": "For every natural p and every g, the biaffine lift of g is isomorphic to the ordinary lift of (a,b) ↦ g(b,a). The transpose is on the target.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
-      "informal_statement": "For every $p \\in \\mathbb{N}$ and every $g : (\\mathbb{Z}/p\\mathbb{Z})^2 \\to \\mathbb{Z}/p\\mathbb{Z}$, $B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_2, g(p_1, l_1)) \\cong B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_1^2, g(l_1, p_1))$.",
+      "informal_statement": "For every p in N and g : (Z/pZ)^2 -> Z/pZ, BGamma_4(Z/pZ; p_1 l_1, p_1 l_2, g(p_1, l_1)) is isomorphic to BGamma_4(Z/pZ; p_1 l_1, p_1 l_1^2, g(l_1, p_1)).",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -140,7 +139,7 @@
       "justification": "For every binary g over F₅, the ordinary lift contains C₈ without an external premise.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
-      "informal_statement": "At $p = 5$, unconditionally, for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Prime-field quadrangle-lift obstruction at p = 5, unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -156,7 +155,7 @@
       "justification": "For every binary g over F₅, the biaffine lift contains C₈ without an external premise.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
-      "informal_statement": "At $p = 5$, unconditionally, for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Prime-field quadrangle-lift obstruction for W(5), unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_2, g(p_1, l_1)) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -172,7 +171,7 @@
       "justification": "Over a commutative ring, three zero holonomies, cyclic neighbor inequalities on both sides, and four diagonal separations imply C₈. For each diagonal independently, unequal first coordinates or a nonzero corresponding dP or dL in any coordinate suffices.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
-      "informal_statement": "Over any commutative ring $F$ and functions $G_2, G_3, G_4 : F^2 \\to F$, if there exist $a_0, a_1, a_2, a_3, b_0, b_1, b_2, b_3 \\in F$ with vanishing holonomy $\\mathrm{hol}_4(G_k; a_0, a_1, a_2, a_3, b_0, b_1, b_2, b_3) = 0$ ($k = 2, 3, 4$), distinct consecutive point and line first coordinates ($a_i \\neq a_{i+1}$, $b_i \\neq b_{i+1}$ mod $4$), and each diagonal pair separated either by its first coordinate or by a nonzero displacement in at least one of $G_2, G_3, G_4$ ($a_0 \\neq a_2$ or $d_P(G_k; a_0, a_1, a_2, b_0, b_1) \\neq 0$; $a_1 \\neq a_3$ or $d_P(G_k; a_1, a_2, a_3, b_1, b_2) \\neq 0$; $b_0 \\neq b_2$ or $d_L(G_k; a_1, a_2, b_0, b_1, b_2) \\neq 0$; $b_1 \\neq b_3$ or $d_L(G_k; a_2, a_3, b_1, b_2, b_3) \\neq 0$), then the graph $B\\Gamma_4(F; G_2(p_1, l_1), G_3(p_1, l_1), G_4(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Closed-walk holonomy C_8-containment criterion: over any commutative ring F, if coordinates a_0, ..., a_3, b_0, ..., b_3 satisfy vanishing holonomy in all three coordinates, distinct consecutive point and line first coordinates, and diagonal-pair separation by first coordinate or nonzero dP/dL displacement in at least one of G_2, G_3, G_4, then BGamma_4(F; G_2(p_1, l_1), G_3(p_1, l_1), G_4(p_1, l_1)) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -188,7 +187,7 @@
       "justification": "In characteristic two, over every finite field of size at least four, every triple of binary first-coordinate functions gives C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
-      "informal_statement": "For every finite field $F$ of characteristic $2$ with $|F| \\ge 4$ and every $f_2, f_3, f_4 : F^2 \\to F$, the $(p_1, l_1)$-only graph $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains an $8$-cycle.",
+      "informal_statement": "Characteristic-2 (p_1, l_1)-only C_8-containment: over any finite field F of characteristic 2 with |F| >= 4, every (p_1, l_1)-only BGamma_4(F; f_2, f_3, f_4) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -204,7 +203,7 @@
       "justification": "Over every finite field of size at least four, in any characteristic, all triples gᵢ(a)b built from unary functions give C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
-      "informal_statement": "For every finite field $F$ with $|F| \\ge 4$ and every $g_2, g_3, g_4 : F \\to F$, the generalized Wenger graph $B\\Gamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1)$ contains an $8$-cycle.",
+      "informal_statement": "Generalized Wenger C_8-containment: over any finite field F with |F| >= 4, every generalized Wenger graph BGamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1) contains an 8-cycle.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -220,7 +219,7 @@
       "justification": "Over a field with (2 : F) ≠ 0, joint injectivity of (c,pos) with pos in Fin 3 bounds each fibre. Distinct u, nonzero ordered triangle determinants, and nonzero q4Form on the orders 0123, 0132, 0213 for every increasing quadruple exclude C₈ for the triple (a·u(c(b)), a·v(c(b)), a²·u(c(b))).",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
-      "informal_statement": "For every field $F$ with $2 \\neq 0$, every $m \\in \\mathbb{N}$, class map $c : F \\to \\mathrm{Fin}\\, m$ with fibre size at most $3$ (witnessed by $\\mathrm{pos} : F \\to \\mathrm{Fin}\\, 3$ with $b \\mapsto (c(b), \\mathrm{pos}(b))$ injective), and maps $u, v : \\mathrm{Fin}\\, m \\to F$ such that $u$ is strictly pairwise distinct, no three points $(u_i, v_i)$ are collinear ($\\det_3(u, v; i, j, k) \\neq 0$ for $i < j < k$), and $q_4(u, v)$ is nonzero on all three cyclic orders $(a, b, c, d)$, $(a, b, d, c)$, $(a, c, b, d)$ for every $a < b < c < d$, the graph $B\\Gamma_4(F; p_1 u(c(l_1)), p_1 v(c(l_1)), p_1^2 u(c(l_1)))$ contains no $8$-cycle.",
+      "informal_statement": "Twin blow-up C_8-freeness criterion: over any field F with char(F) != 2, if a class map c : F -> Fin m has fibres of size at most 3 and (u, v) : Fin m -> F^2 satisfies u injective, no three points collinear (det3 != 0), and q4Form != 0 on all distinct quadruples in all three cyclic orders, then BGamma_4(F; p_1 u(c l_1), p_1 v(c l_1), p_1^2 u(c l_1)) is C_8-free.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -236,7 +235,7 @@
       "justification": "On ZMod 13 there exist three binary first-coordinate functions whose graph excludes C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
-      "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{13}^2 \\to \\mathbb{F}_{13}$ such that $B\\Gamma_4(\\mathbb{F}_{13}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 13: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_13.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -252,7 +251,7 @@
       "justification": "On ZMod 17 there exist three binary first-coordinate functions whose graph excludes C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
-      "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{17}^2 \\to \\mathbb{F}_{17}$ such that $B\\Gamma_4(\\mathbb{F}_{17}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 17: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_17.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -268,7 +267,7 @@
       "justification": "On ZMod 19 there exist three binary first-coordinate functions whose graph excludes C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
-      "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{19}^2 \\to \\mathbb{F}_{19}$ such that $B\\Gamma_4(\\mathbb{F}_{19}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 19: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_19.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -284,7 +283,7 @@
       "justification": "On ZMod 23 there exist three binary first-coordinate functions whose graph excludes C₈.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "",
-      "informal_statement": "There exist $f_2, f_3, f_4 : \\mathbb{F}_{23}^2 \\to \\mathbb{F}_{23}$ such that $B\\Gamma_4(\\mathbb{F}_{23}; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 23: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_23.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -300,7 +299,7 @@
       "justification": "For every finite field of cardinality 25, three binary first-coordinate functions exist whose graph excludes C₈. Witnesses may depend on the field.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
-      "informal_statement": "Over every finite field $F$ with $|F| = 25$, there exist $f_2, f_3, f_4 : F^2 \\to F$ such that $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 25: over every finite field of order 25, there exists a C_8-free (p_1, l_1)-only BGamma_4.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     },
@@ -316,7 +315,7 @@
       "justification": "For every finite field of cardinality 27, three binary first-coordinate functions exist whose graph excludes C₈. Witnesses may depend on the field.",
       "cited_external_hypotheses": [],
       "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
-      "informal_statement": "Over every finite field $F$ with $|F| = 27$, there exist $f_2, f_3, f_4 : F^2 \\to F$ such that $B\\Gamma_4(F; f_2(p_1, l_1), f_3(p_1, l_1), f_4(p_1, l_1))$ contains no $8$-cycle.",
+      "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 27: over every finite field of order 27, there exists a C_8-free (p_1, l_1)-only BGamma_4.",
       "counts_as_lean": true,
       "outside_lean_barrier": ""
     }

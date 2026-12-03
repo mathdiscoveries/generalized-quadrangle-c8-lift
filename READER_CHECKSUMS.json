@@ -14,9 +14,9 @@
       "path": "GeneralizedQuadrangleC8Lift/fidelity.json",
       "source_sha256": "d2229ad82bb54e356585fcfb5644634a7cd1f910f558dc2308be975191164c21",
       "source_lines": 407,
-      "reader_sha256": "d2f809aec2ec6a63dc2690cb9a085d09b62c1f170e9c6117c152aca7e48c3a5a",
-      "reader_lines": 375,
-      "summary": "12 internal workflow fields removed"
+      "reader_sha256": "d9f7ac466b57e1b3d98b999adf9488ffb8ff96b703c5618fffaccd9915abfefc",
+      "reader_lines": 374,
+      "summary": "13 internal workflow fields removed; 1 text field normalized"
     },
     {
       "path": "GeneralizedQuadrangleC8Lift/receipt.json",
