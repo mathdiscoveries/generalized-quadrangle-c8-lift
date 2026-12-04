@@ -13,6 +13,13 @@ Lean 4 + Mathlib formalization (18 compared theorems; 16 unconditional in the Le
 lake build
 ```
 
+## Prior Work and Antecedents
+
+- **Felix Lazebnik and Ye Wang**, *"Some families of graphs, hypergraphs and digraphs defined by triangular systems of polynomial equations"* (`doi:10.37236/14054`) — Poses Problem 11 on C_8-free algebraically defined graphs BGamma_4(F_q; f_2, f_3, f_4) and records the biaffine generalized quadrangle isomorphism.
+- **David Gluck**, *"A note on permutation polynomials and finite geometries"* (`doi:10.1016/0012-365X(90)90299-W`) — Classifies planar functions over prime fields F_p (p odd prime) as quadratic polynomials, entering as the explicit atomic hypothesis PlanarFunctionsQuadratic p.
+- **Yutaka Hiramine**, *"A conjecture on affine planes of prime order"* (`doi:10.1016/0097-3165(89)90060-5`) — Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, supplying the external theorem parameterized as PlanarFunctionsQuadratic p.
+- **Lajos Rónyai and Tamás Szőnyi**, *"Planar functions over finite fields"* (`doi:10.1007/BF02125898`) — Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, supplying the external theorem parameterized as PlanarFunctionsQuadratic p.
+
 ## Provenance and Review Status
 
 Generated and checked by AI systems. No human mathematician has yet refereed the proof. Independent mechanical Lean checking and automated editorial review will be performed through the Palomar submission pipeline once submitted (submission pending).
