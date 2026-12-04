@@ -28,12 +28,11 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "99e2f9c6dc45a3ad3371603aac4765d3f0769bc60c37177cef6aabdc717a5862",
+      "source_sha256": "1bd64888bbdf5ef5bf53cca30bdaa202dbf727a267dc59f0faa29774977564c2",
       "source_lines": 18,
-      "reader_sha256": "8333acec970b8874cc3835e47b52f2eff7cf363a65b75ae21f32dd4d8f26546f",
+      "reader_sha256": "01ea342874ddd2dfe37d584b21fdc41cc4441d0196515cb8a060ae7fdd10eb32",
       "reader_lines": 20,
-      "summary": "reader checksum note added",
-      "shipped_sha256": "01ea342874ddd2dfe37d584b21fdc41cc4441d0196515cb8a060ae7fdd10eb32"
+      "summary": "reader checksum note added"
     },
     {
       "path": "lake-manifest.json",
