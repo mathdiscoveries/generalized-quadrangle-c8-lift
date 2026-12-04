@@ -3,8 +3,8 @@
 Lean 4 + Mathlib formalization (18 compared theorems; 16 unconditional in the Lean 4 kernel and 2 general-prime theorems parameterized over the single atomic published classification `PlanarFunctionsQuadratic p`) packaged locally for the Palomar Registry (submission pending).
 
 - **Author / Maintainer:** Tyler B. Hughes
-- **Planned companion page (not yet published):** https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift
-- **Planned repository (not yet published):** https://github.com/mathdiscoveries/generalized-quadrangle-c8-lift
+- **Companion page:** https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift
+- **Repository:** https://github.com/mathdiscoveries/generalized-quadrangle-c8-lift
 - **License:** Apache-2.0
 
 ## Build and Check

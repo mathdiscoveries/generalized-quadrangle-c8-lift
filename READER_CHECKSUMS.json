@@ -32,7 +32,8 @@
       "source_lines": 18,
       "reader_sha256": "8333acec970b8874cc3835e47b52f2eff7cf363a65b75ae21f32dd4d8f26546f",
       "reader_lines": 20,
-      "summary": "reader checksum note added"
+      "summary": "reader checksum note added",
+      "shipped_sha256": "01ea342874ddd2dfe37d584b21fdc41cc4441d0196515cb8a060ae7fdd10eb32"
     },
     {
       "path": "lake-manifest.json",

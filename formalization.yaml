@@ -32,11 +32,11 @@ sources:
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24745964"
-    type: other
+    type: paper
     location: "https://doi.org/10.5281/zenodo.24745964"
     relationship: formalizes
     author_endorsement: participated
-    note: "Companion claim ledger (lean/sources/claims.md) and planned catalog page / verification archive (not yet published; no companion manuscript yet). Generated and checked by AI systems. No human mathematician has yet refereed the proof. Companion page: https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift."
+    note: "Companion preprint (https://mathdiscoveries.org/results/generalized-quadrangle-c8-lift). It states and proves in writing the compared statements formalized in this Lean 4 + Mathlib package. Generated and checked by AI systems. No human mathematician has yet refereed the proof."
   - title: "Some families of graphs, hypergraphs and digraphs defined by triangular systems of polynomial equations"
     authors:
       - "Felix Lazebnik"
