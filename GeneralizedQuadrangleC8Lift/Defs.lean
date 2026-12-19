@@ -21,8 +21,9 @@ declarations.
   `p₄ + l₄ = f₄(p₁, l₁, p₂, l₂, p₃, l₃)`.
 * `bg4Graph f₂ f₃ f₄`: the bipartite graph on points `⊕` lines (both copies of `F⁴`).
 * `quadrangleLift p g`: `BΓ₄(F_p; p₁l₁, p₁l₁², g(p₁, l₁))`.
-* `biaffineQuadrangleLift p g`: `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`, the lift of the
-  biaffine generalized quadrangle `W(p) = BΓ₃(F_p; p₁l₁, p₁l₂)` by `p₄ + l₄ = g(p₁, l₁)`.
+* `biaffineQuadrangleLift p g`: `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`, the lift of
+  `BΓ₃(F_p; p₁l₁, p₁l₂)` (the biaffine part of `W(p)`, with `p³` points and `p³` lines)
+  by `p₄ + l₄ = g(p₁, l₁)`.
 * `IsPlanar f`: `x ↦ f (x + s) - f x` is a bijection for every `s ≠ 0`.
 * `IsQuadraticFunction f`: `f x = α x² + β x + γ` for some `α ≠ 0`.
 * `PlanarFunctionsQuadratic p`: every planar function `F_p → F_p` is quadratic (the
@@ -64,8 +65,9 @@ def quadrangleLift (p : ℕ) (g : ZMod p → ZMod p → ZMod p) :
   bg4Graph (fun p₁ l₁ => p₁ * l₁) (fun p₁ l₁ _ _ => p₁ * l₁ ^ 2)
     (fun p₁ l₁ _ _ _ _ => g p₁ l₁)
 
-/-- `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`: the lift of the biaffine generalized quadrangle
-`W(p) = BΓ₃(F_p; p₁l₁, p₁l₂)` by a fourth equation `p₄ + l₄ = g(p₁, l₁)`. -/
+/-- `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`: the lift of `BΓ₃(F_p; p₁l₁, p₁l₂)`, the biaffine
+part of the generalized quadrangle `W(p)` (with `p³` points and `p³` lines), by a fourth
+equation `p₄ + l₄ = g(p₁, l₁)`. -/
 def biaffineQuadrangleLift (p : ℕ) (g : ZMod p → ZMod p → ZMod p) :
     SimpleGraph ((ZMod p × ZMod p × ZMod p × ZMod p) ⊕ (ZMod p × ZMod p × ZMod p × ZMod p)) :=
   bg4Graph (fun p₁ l₁ => p₁ * l₁) (fun p₁ _ _ l₂ => p₁ * l₂)

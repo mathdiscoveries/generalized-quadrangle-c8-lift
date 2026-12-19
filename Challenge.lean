@@ -10,9 +10,9 @@ public import Mathlib
 set_option autoImplicit false
 
 /-!
-# Palomar Challenge: No C8-Free (p1, l1)-Lift of W(p) for Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}
+# Palomar Challenge: No C8-Free (p1, l1)-Lift of the Biaffine Part of W(p) for Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}
 
-Frozen definitions and 18 compared theorems for `generalized-quadrangle-c8-lift`.
+Frozen definitions and 21 compared theorems for `generalized-quadrangle-c8-lift`.
 Generated and checked by AI systems.
 -/
 
@@ -45,8 +45,9 @@ def quadrangleLift (p : ℕ) (g : ZMod p → ZMod p → ZMod p) :
   bg4Graph (fun p₁ l₁ => p₁ * l₁) (fun p₁ l₁ _ _ => p₁ * l₁ ^ 2)
     (fun p₁ l₁ _ _ _ _ => g p₁ l₁)
 
-/-- `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`: the lift of the biaffine generalized quadrangle
-`W(p) = BΓ₃(F_p; p₁l₁, p₁l₂)` by a fourth equation `p₄ + l₄ = g(p₁, l₁)`. -/
+/-- `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁))`: the lift of `BΓ₃(F_p; p₁l₁, p₁l₂)`, the biaffine
+part of the generalized quadrangle `W(p)` (with `p³` points and `p³` lines), by a fourth
+equation `p₄ + l₄ = g(p₁, l₁)`. -/
 def biaffineQuadrangleLift (p : ℕ) (g : ZMod p → ZMod p → ZMod p) :
     SimpleGraph ((ZMod p × ZMod p × ZMod p × ZMod p) ⊕ (ZMod p × ZMod p × ZMod p × ZMod p)) :=
   bg4Graph (fun p₁ l₁ => p₁ * l₁) (fun p₁ _ _ l₂ => p₁ * l₂)
@@ -122,8 +123,8 @@ theorem biaffineQuadrangleLift_iso (p : ℕ) (g : ZMod p → ZMod p → ZMod p) 
     Nonempty (SimpleGraph.Iso (biaffineQuadrangleLift p g)
       (quadrangleLift p fun x y => g y x)) := by sorry
 
-/-- Prime-field quadrangle-lift obstruction for the lift of `W(p) = BΓ₃(F_p; p₁l₁, p₁l₂)`
-itself. -/
+/-- Prime-field quadrangle-lift obstruction for the lift of the biaffine part
+`BΓ₃(F_p; p₁l₁, p₁l₂)` of `W(p)`. -/
 theorem biaffineQuadrangleLift_contains_C8 (p : ℕ) (hp : p.Prime) (h5 : 5 ≤ p)
     (hGH : PlanarFunctionsQuadratic p) (g : ZMod p → ZMod p → ZMod p) :
     (SimpleGraph.cycleGraph 8).IsContained (biaffineQuadrangleLift p g) := by sorry
@@ -135,7 +136,8 @@ theorem planarFunctionsQuadratic_five : PlanarFunctionsQuadratic 5 := by sorry
 theorem quadrangleLift_five_contains_C8 (g : ZMod 5 → ZMod 5 → ZMod 5) :
     (SimpleGraph.cycleGraph 8).IsContained (quadrangleLift 5 g) := by sorry
 
-/-- Prime-field quadrangle-lift obstruction for the lift of `W(5)` itself, unconditionally. -/
+/-- Prime-field quadrangle-lift obstruction for the lift of the biaffine part of `W(5)`,
+unconditionally. -/
 theorem biaffineQuadrangleLift_five_contains_C8 (g : ZMod 5 → ZMod 5 → ZMod 5) :
     (SimpleGraph.cycleGraph 8).IsContained (biaffineQuadrangleLift 5 g) := by sorry
 
@@ -236,5 +238,23 @@ theorem exists_c8_free_plOnly_27 (F : Type) [Field F] [Fintype F] (hcard : Finty
     ∃ f₂ f₃ f₄ : F → F → F,
       ¬ (SimpleGraph.cycleGraph 8).IsContained
         (bg4Graph f₂ (fun p₁ l₁ _ _ => f₃ p₁ l₁) (fun p₁ l₁ _ _ _ _ => f₄ p₁ l₁)) := by sorry
+
+/-- The planar-function theorem over every odd prime field `F_p` (`p ≥ 3` prime):
+every planar function `F_p → F_p` is a quadratic polynomial `x ↦ α x² + β x + γ` with `α ≠ 0`. -/
+theorem planarFunctionsQuadratic_all_odd_prime (p : ℕ) (hp : p.Prime) (h3 : 3 ≤ p) :
+    PlanarFunctionsQuadratic p := by sorry
+
+/-- Prime-field quadrangle-lift obstruction, unconditionally for every prime `p ≥ 5`:
+for every `g : F_p² → F_p`, the graph `BΓ₄(F_p; p₁l₁, p₁l₁², g(p₁, l₁))` contains an
+`8`-cycle. -/
+theorem quadrangleLift_contains_C8_unconditional (p : ℕ) (hp : p.Prime) (h5 : 5 ≤ p)
+    (g : ZMod p → ZMod p → ZMod p) :
+    (SimpleGraph.cycleGraph 8).IsContained (quadrangleLift p g) := by sorry
+
+/-- Prime-field quadrangle-lift obstruction for the lift of the biaffine part
+`BΓ₃(F_p; p₁l₁, p₁l₂)` of `W(p)`, unconditionally for every prime `p ≥ 5`. -/
+theorem biaffineQuadrangleLift_contains_C8_unconditional (p : ℕ) (hp : p.Prime) (h5 : 5 ≤ p)
+    (g : ZMod p → ZMod p → ZMod p) :
+    (SimpleGraph.cycleGraph 8).IsContained (biaffineQuadrangleLift p g) := by sorry
 
 end GeneralizedQuadrangleC8Lift

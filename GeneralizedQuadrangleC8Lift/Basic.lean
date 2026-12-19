@@ -6,6 +6,7 @@ Authors: Tyler B. Hughes
 module
 
 public import GeneralizedQuadrangleC8Lift.PlanarFive
+public import GeneralizedQuadrangleC8Lift.PlanarPrime
 public import GeneralizedQuadrangleC8Lift.PlOnly
 public import GeneralizedQuadrangleC8Lift.Witnesses
 
@@ -23,6 +24,11 @@ modules imported here:
   `biaffineQuadrangleLift_iso`, `biaffineQuadrangleLift_contains_C8`.
 * `PlanarFive`: `planarFunctionsQuadratic_five`, `quadrangleLift_five_contains_C8`,
   `biaffineQuadrangleLift_five_contains_C8`.
+* `PlanarPrime`: `planarFunctionsQuadratic_all_odd_prime` (unconditional proof of
+  `PlanarFunctionsQuadratic p` for every odd prime `p ≥ 3` via elementary arithmetic in
+  `ℤ[X] / (Φ_p(X))`, inspired by the degree bound of Beierle and Beyne, `arXiv:2407.04570`),
+  `quadrangleLift_contains_C8_unconditional`, and
+  `biaffineQuadrangleLift_contains_C8_unconditional`.
 * `PlOnly`: `c8_of_closed_walk_sep`, `plOnly_contains_C8_of_ringChar_two`, and
   `wengerType_contains_C8` (closed-walk holonomy lifting and structured `(p₁, l₁)`-only
   `BΓ₄` families that always contain `C₈`).
@@ -30,10 +36,10 @@ modules imported here:
   `(p₁, l₁)`-only `BΓ₄` graphs at `q ∈ {13, 17, 19, 23, 25, 27}` (`exists_c8_free_plOnly_13`
   through `exists_c8_free_plOnly_27`).
 
-The one external input is the planar-function theorem `PlanarFunctionsQuadratic p` of
-Gluck (1990), Rónyai–Szőnyi (1989) and Hiramine (1989), which is not in Mathlib; it enters
-as an explicit hypothesis of `quadrangleLift_contains_C8` and
-`biaffineQuadrangleLift_contains_C8`, and is proved here for `p = 5`.
+All 21 compared theorems are proved in pure-kernel Lean 4 with zero remaining external
+hypotheses: `PlanarFunctionsQuadratic p` is proved unconditionally for every odd prime
+`p ≥ 3` in `PlanarPrime`, discharging the sole hypothesis of the backward-compatible
+parameterized theorems `quadrangleLift_contains_C8` and `biaffineQuadrangleLift_contains_C8`.
 
 Generated and checked by AI systems.
 -/

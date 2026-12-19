@@ -19,7 +19,10 @@
     "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
     "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
     "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
-    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27"
+    "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+    "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
+    "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
+    "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional"
   ],
   "definition_names": [],
   "permitted_axioms": [

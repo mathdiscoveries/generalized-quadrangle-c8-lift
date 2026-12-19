@@ -15,8 +15,8 @@ Kernel-checked named theorems, with no `sorry` and no `native_decide`:
 * definition tests: for each definition of `Challenge.lean`, an affirmative instance and a
   rejected one;
 * witness tests: concrete checks on the `C₈`-free twin blow-up models (`q = 13`, `F25`, `F27`);
-* non-vacuity: for each frozen theorem `∀ b₁ … bₙ, C`, a theorem `∃ b₁, …, ∃ bₙ, True` over
-  every binder, hypotheses included (plus cited-hypothesis variants for `PlanarFunctionsQuadratic`).
+* hypothesis-satisfiability witnesses: for each frozen theorem `∀ b₁ … bₙ, C`, a theorem `∃ b₁, …, ∃ bₙ, True` over
+  every binder, hypotheses included (plus parameterized-hypothesis variants for `PlanarFunctionsQuadratic`).
 
 Generated and checked by AI systems.
 -/
@@ -79,7 +79,7 @@ theorem biaffineQuadrangleLift_adj_example :
       (Sum.inr (2, 0, 2, 2)) :=
   (bg4Graph_adj_inl_inr _ _).mpr ⟨by decide, by decide, by decide⟩
 
-/-- `(1, 2, 3, 0)` is not on `[2, 0, 1, 2]` in the lift of `W(5)` (the third equation
+/-- `(1, 2, 3, 0)` is not on `[2, 0, 1, 2]` in the lift of the biaffine part of `W(5)` (the third equation
 `p₃ + l₃ = p₁l₂` fails), although it is in `quadrangleLift` with the same `g`. -/
 theorem biaffineQuadrangleLift_not_adj_example :
     ¬ (biaffineQuadrangleLift 5 fun a b => a * b).Adj (Sum.inl (1, 2, 3, 0))
@@ -183,7 +183,7 @@ theorem q4Form_example : q4Form u13 v13 0 1 2 3 = 11 := by
 theorem q4Form_ne_example : q4Form u13 v13 0 1 2 3 ≠ 0 := by
   decide
 
-/-! ### Non-vacuity witnesses -/
+/-! ### Hypothesis-satisfiability witnesses -/
 
 theorem quadrangleLift_contains_C8_of_not_planar_nonvacuous :
     ∃ p : ℕ, ∃ _ : p.Prime, ∃ g : ZMod p → ZMod p → ZMod p, ∃ b : ZMod p, ∃ b' : ZMod p,
@@ -301,5 +301,17 @@ theorem exists_c8_free_plOnly_25_nonvacuous :
 theorem exists_c8_free_plOnly_27_nonvacuous :
     ∃ F : Type, ∃ _ : Field F, ∃ _ : Fintype F, ∃ _ : Fintype.card F = 27, True :=
   ⟨F27, inferInstance, inferInstance, F27.card_eq, trivial⟩
+
+theorem planarFunctionsQuadratic_all_odd_prime_nonvacuous :
+    ∃ p : ℕ, ∃ _ : p.Prime, ∃ _ : 3 ≤ p, ∃ f : ZMod p → ZMod p, ∃ _ : IsPlanar f, True :=
+  ⟨5, Nat.prime_five, by decide, fun x => x ^ 2, isPlanar_sq_five, trivial⟩
+
+theorem quadrangleLift_contains_C8_unconditional_nonvacuous :
+    ∃ p : ℕ, ∃ _ : p.Prime, ∃ _ : 5 ≤ p, ∃ _ : ZMod p → ZMod p → ZMod p, True :=
+  ⟨5, Nat.prime_five, le_rfl, fun _ _ => 0, trivial⟩
+
+theorem biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous :
+    ∃ p : ℕ, ∃ _ : p.Prime, ∃ _ : 5 ≤ p, ∃ _ : ZMod p → ZMod p → ZMod p, True :=
+  ⟨5, Nat.prime_five, le_rfl, fun _ _ => 0, trivial⟩
 
 end GeneralizedQuadrangleC8Lift.Sanity

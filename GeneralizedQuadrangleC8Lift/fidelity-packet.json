@@ -84,6 +84,11 @@
       "statement_sha256": "ed0293529c82f3b0781c0f81bd01c4db06f7dc973b9fd0da9f620530af5005d9"
     },
     {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift p g)",
+      "statement_sha256": "2e08d4f73396019907bc440c50ceb8cc23b25dd81e678c82544e168db2961067"
+    },
+    {
       "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
       "statement": "∀ (g : ZMod 5 → ZMod 5 → ZMod 5), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift 5 g)",
       "statement_sha256": "524793e0ac46535c5de3ad4aea0afac777aeab44e410b539d2c33e80ef9462ea"
@@ -134,6 +139,11 @@
       "statement_sha256": "c72214dea4302766a21d3c204f125b1ca309a1db8f04e4909f567f0eaa22ab33"
     },
     {
+      "name": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 3 ≤ p → GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic p",
+      "statement_sha256": "bc8f914e5e2bf36fc000893aeb22296df2c95ad063daed40dbc8b3f46b6e21b0"
+    },
+    {
       "name": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
       "statement": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic 5",
       "statement_sha256": "af01aec0584d789634af22572f043b07f16ed55a5bf875aa581a86caab87979c"
@@ -152,6 +162,11 @@
       "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
       "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → ∀ (g : ZMod p → ZMod p → ZMod p), (∀ (b b' : ZMod p), b ≠ b' → GeneralizedQuadrangleC8Lift.IsQuadraticFunction fun (a : ZMod p) => g a b - g a b') → (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
       "statement_sha256": "600ba0eb8d389d6c5de88b6bc14c0feaaa42de03898feba1542ef168e6a57e8d"
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
+      "statement": "∀ (p : ℕ), Nat.Prime p → 5 ≤ p → ∀ (g : ZMod p → ZMod p → ZMod p), (SimpleGraph.cycleGraph 8).IsContained (GeneralizedQuadrangleC8Lift.quadrangleLift p g)",
+      "statement_sha256": "7af9763afc84707a04191bf08d159cac3cc437e0d0b4751f852a04510ed87d05"
     },
     {
       "name": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",

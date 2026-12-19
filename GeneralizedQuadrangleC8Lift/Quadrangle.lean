@@ -8,10 +8,13 @@ module
 public import GeneralizedQuadrangleC8Lift.Cycle
 
 /-!
-# Prime-field quadrangle-lift obstruction: every `(p₁, l₁)`-lift of `W(p)` contains an `8`-cycle
+# Prime-field quadrangle-lift obstruction: every `(p₁, l₁)`-lift of the biaffine part of `W(p)` contains an `8`-cycle
 
 For a prime `p ≥ 5` and `g : F_p² → F_p`, `quadrangleLift p g` is
-`BΓ₄(F_p; p₁l₁, p₁l₁², g(p₁, l₁))`. The proof has three steps, each formalized here.
+`BΓ₄(F_p; p₁l₁, p₁l₁², g(p₁, l₁))`. The proof has three steps: Steps 1 and 3 and the
+application of Step 2 are formalized here, while Step 2 itself enters as the explicit
+external hypothesis `PlanarFunctionsQuadratic p` for general primes (and is proved
+unconditionally in Lean at `p = 5` in `PlanarFive.lean`).
 
 * Step 1, `quadrangleLift_contains_C8_of_not_planar`: if some column difference
   `κ(a) = g(a, b) - g(a, b')`, `b ≠ b'`, is not planar, a parallelogram walk
@@ -26,7 +29,8 @@ For a prime `p ≥ 5` and `g : F_p² → F_p`, `quadrangleLift p g` is
 
 `quadrangleLift_contains_C8` combines the three steps; `biaffineQuadrangleLift_iso` gives
 the isomorphism `BΓ₄(F_p; p₁l₁, p₁l₂, g) ≅ BΓ₄(F_p; p₁l₁, p₁l₁², ḡ)` with
-`ḡ(x, y) = g(y, x)`, which transfers the result to the lift of `W(p)` itself.
+`ḡ(x, y) = g(y, x)`, which transfers the result to the lift of the biaffine part
+`BΓ₃(F_p; p₁l₁, p₁l₂)` of `W(p)`.
 
 Generated and checked by AI systems.
 -/
@@ -319,7 +323,7 @@ theorem quadrangleLift_contains_C8 (p : ℕ) (hp : p.Prime) (h5 : 5 ≤ p)
     obtain ⟨b, b', hbb, hnp⟩ := hplan
     exact quadrangleLift_contains_C8_of_not_planar p hp g b b' hbb hnp
 
-/-! ## The lift of `W(p)` itself -/
+/-! ## The lift of the biaffine part of `W(p)` -/
 
 /-- The isomorphism `BΓ₄(F_p; p₁l₁, p₁l₂, g(p₁, l₁)) ≅ BΓ₄(F_p; p₁l₁, p₁l₁², g(l₁, p₁))`:
 the point `(a, p₂, p₃, p₄)` goes to the line `[a, p₂, p₃ + a p₂, p₄]` and the line
@@ -366,8 +370,8 @@ theorem biaffineQuadrangleLift_iso (p : ℕ) (g : ZMod p → ZMod p → ZMod p) 
   · simp only [biaffineIsoEquiv, Equiv.coe_fn_mk, quadrangleLift, biaffineQuadrangleLift]
     exact iff_of_false (bg4Graph_not_adj_inl_inl _ _) (bg4Graph_not_adj_inr_inr _ _)
 
-/-- Prime-field quadrangle-lift obstruction for the lift of `W(p) = BΓ₃(F_p; p₁l₁, p₁l₂)`
-itself. -/
+/-- Prime-field quadrangle-lift obstruction for the lift of the biaffine part
+`BΓ₃(F_p; p₁l₁, p₁l₂)` of `W(p)`. -/
 theorem biaffineQuadrangleLift_contains_C8 (p : ℕ) (hp : p.Prime) (h5 : 5 ≤ p)
     (hGH : PlanarFunctionsQuadratic p) (g : ZMod p → ZMod p → ZMod p) :
     (SimpleGraph.cycleGraph 8).IsContained (biaffineQuadrangleLift p g) := by

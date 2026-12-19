@@ -79,7 +79,8 @@ theorem quadrangleLift_five_contains_C8 (g : ZMod 5 → ZMod 5 → ZMod 5) :
     (SimpleGraph.cycleGraph 8).IsContained (quadrangleLift 5 g) :=
   quadrangleLift_contains_C8 5 Nat.prime_five le_rfl planarFunctionsQuadratic_five g
 
-/-- Prime-field quadrangle-lift obstruction for the lift of `W(5)` itself, unconditionally. -/
+/-- Prime-field quadrangle-lift obstruction for the lift of the biaffine part of `W(5)`,
+unconditionally. -/
 theorem biaffineQuadrangleLift_five_contains_C8 (g : ZMod 5 → ZMod 5 → ZMod 5) :
     (SimpleGraph.cycleGraph 8).IsContained (biaffineQuadrangleLift 5 g) :=
   biaffineQuadrangleLift_contains_C8 5 Nat.prime_five le_rfl planarFunctionsQuadratic_five g
