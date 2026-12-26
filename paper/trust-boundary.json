@@ -1,0 +1,1311 @@
+{
+  "schema_version": 2,
+  "paper_title": "Eight-Cycles in (p_1, l_1)-Lifts of W(p) for Primes p >= 5 and C_8-Free BGamma_4 Graphs up to q = 27",
+  "human_referee_status": "pending",
+  "lean": {
+    "enabled": true,
+    "leandir": "lean",
+    "target": "GeneralizedQuadrangleC8Lift",
+    "root_module": "GeneralizedQuadrangleC8Lift",
+    "verify_file": "GeneralizedQuadrangleC8Lift/Verify.lean",
+    "axioms_out": "GeneralizedQuadrangleC8Lift/axioms.out",
+    "receipt_json": "GeneralizedQuadrangleC8Lift/receipt.json",
+    "allow_native_decide": false,
+    "allow_partial_in_helpers": false,
+    "require_full_verify_coverage": false,
+    "closure_hashes": {
+      "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
+      "GeneralizedQuadrangleC8Lift/Basic.lean": "adf6ad2c63815dc984597cbc30f39e053736da5e7414f4139819afc32c2cd9d6",
+      "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
+      "GeneralizedQuadrangleC8Lift/Defs.lean": "56b846ea201237490443ad430510f8f147e1ede6d8c737ae82d4cbe8c49dcb14",
+      "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
+      "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
+      "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "8266c563901642222b5175cbcb2abc822f58ccc9b83c4d03f3deea9c09273733",
+      "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
+      "GeneralizedQuadrangleC8Lift/Sanity.lean": "6243d9b509dc77348e284aceca13ec3ed4886332d4fcc8db9e4a0f9c46c38349",
+      "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
+      "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682"
+    },
+    "config_hashes": {
+      "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+      "lake-manifest.json": "4a579f5914002956f73293894a2f07bd6440a8329913f52a08b854121d836d6c",
+      "lakefile_stanzas": "42fc9a015838d6523b31efc76a71d237783079b81132fd4b0e560a9007f09287"
+    },
+    "closure_code_signatures": {
+      "GeneralizedQuadrangleC8Lift.lean": {
+        "code_sha256": "8bf5c220051d9e8f9fcd71d4ed22ae05dde38fbe74992f02f2a8cbf2468bc14c",
+        "code_lines": 3,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Basic.lean": {
+        "code_sha256": "6ea3677d571c3c9ca9c39d6e846f49d8e0a47b028be0a8ace849a7ea697fa7a0",
+        "code_lines": 5,
+        "doc_slots": [
+          [
+            5,
+            false,
+            "mod_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Cycle.lean": {
+        "code_sha256": "6f11e2b30dd6ac00051f0880810f3e36791f9ab9de021804ee2072e75045fa39",
+        "code_lines": 149,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            77,
+            false,
+            "decl_doc"
+          ],
+          [
+            82,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Defs.lean": {
+        "code_sha256": "f8bd88cb61cb044909efc7943362619d25e94a3ea1728011170422343d364075",
+        "code_lines": 43,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            4,
+            false,
+            "decl_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            14,
+            false,
+            "decl_doc"
+          ],
+          [
+            18,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            28,
+            false,
+            "decl_doc"
+          ],
+          [
+            30,
+            false,
+            "decl_doc"
+          ],
+          [
+            32,
+            false,
+            "decl_doc"
+          ],
+          [
+            34,
+            false,
+            "decl_doc"
+          ],
+          [
+            36,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/PlOnly.lean": {
+        "code_sha256": "d0902d86dd4c2ec990c68ae6ca2fff6e828e7137569b5f83b038d9fba02c210c",
+        "code_lines": 226,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            85,
+            false,
+            "decl_doc"
+          ],
+          [
+            102,
+            false,
+            "decl_doc"
+          ],
+          [
+            111,
+            false,
+            "decl_doc"
+          ],
+          [
+            148,
+            false,
+            "decl_doc"
+          ],
+          [
+            164,
+            false,
+            "decl_doc"
+          ],
+          [
+            201,
+            false,
+            "decl_doc"
+          ],
+          [
+            208,
+            false,
+            "decl_doc"
+          ],
+          [
+            218,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/PlanarFive.lean": {
+        "code_sha256": "07be36a56ca6a5b167b107e2a5d8ac068c6cb27030b225919785906168ab21c2",
+        "code_lines": 51,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            19,
+            false,
+            "decl_doc"
+          ],
+          [
+            44,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": {
+        "code_sha256": "73a90008c7ca603a4afadb2f05ab353da66aafc55b0146218a1937a24497aa84",
+        "code_lines": 1234,
+        "doc_slots": [
+          [
+            3,
+            false,
+            "mod_doc"
+          ],
+          [
+            1065,
+            false,
+            "decl_doc"
+          ],
+          [
+            1222,
+            false,
+            "decl_doc"
+          ],
+          [
+            1227,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Quadrangle.lean": {
+        "code_sha256": "34bc2549b40f4fbf7ad021ee95b7c40ed22fc20e6a91af68753ee924e6a70fda",
+        "code_lines": 293,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            16,
+            false,
+            "decl_doc"
+          ],
+          [
+            24,
+            false,
+            "mod_doc"
+          ],
+          [
+            24,
+            false,
+            "decl_doc"
+          ],
+          [
+            65,
+            false,
+            "mod_doc"
+          ],
+          [
+            65,
+            false,
+            "decl_doc"
+          ],
+          [
+            66,
+            false,
+            "decl_doc"
+          ],
+          [
+            67,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            95,
+            false,
+            "decl_doc"
+          ],
+          [
+            117,
+            false,
+            "decl_doc"
+          ],
+          [
+            238,
+            false,
+            "mod_doc"
+          ],
+          [
+            238,
+            false,
+            "decl_doc"
+          ],
+          [
+            247,
+            false,
+            "mod_doc"
+          ],
+          [
+            247,
+            false,
+            "decl_doc"
+          ],
+          [
+            287,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Sanity.lean": {
+        "code_sha256": "b8c2959399aeec4ac84a41c845d4f0783b9172b897b4ca4f338dc1ecfd18116a",
+        "code_lines": 212,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            9,
+            false,
+            "decl_doc"
+          ],
+          [
+            22,
+            false,
+            "decl_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "decl_doc"
+          ],
+          [
+            41,
+            false,
+            "decl_doc"
+          ],
+          [
+            50,
+            false,
+            "decl_doc"
+          ],
+          [
+            53,
+            false,
+            "decl_doc"
+          ],
+          [
+            58,
+            false,
+            "decl_doc"
+          ],
+          [
+            63,
+            false,
+            "decl_doc"
+          ],
+          [
+            68,
+            false,
+            "decl_doc"
+          ],
+          [
+            74,
+            false,
+            "decl_doc"
+          ],
+          [
+            82,
+            false,
+            "decl_doc"
+          ],
+          [
+            84,
+            false,
+            "decl_doc"
+          ],
+          [
+            86,
+            false,
+            "decl_doc"
+          ],
+          [
+            88,
+            false,
+            "decl_doc"
+          ],
+          [
+            90,
+            false,
+            "decl_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            94,
+            false,
+            "decl_doc"
+          ],
+          [
+            96,
+            false,
+            "decl_doc"
+          ],
+          [
+            98,
+            false,
+            "decl_doc"
+          ],
+          [
+            100,
+            false,
+            "decl_doc"
+          ],
+          [
+            102,
+            false,
+            "mod_doc"
+          ],
+          [
+            165,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": {
+        "code_sha256": "918fa9f57b6794b14e5910d45767764dad0370dd63e3fc5a5e0477bb759584e4",
+        "code_lines": 462,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            76,
+            false,
+            "decl_doc"
+          ],
+          [
+            88,
+            false,
+            "decl_doc"
+          ],
+          [
+            105,
+            false,
+            "mod_doc"
+          ],
+          [
+            111,
+            false,
+            "decl_doc"
+          ],
+          [
+            137,
+            false,
+            "decl_doc"
+          ],
+          [
+            183,
+            false,
+            "mod_doc"
+          ],
+          [
+            379,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      },
+      "GeneralizedQuadrangleC8Lift/Witnesses.lean": {
+        "code_sha256": "744422361bab816654516bb000f12c05f2c8aa416c75bdbe6c753a4a7c62f84f",
+        "code_lines": 334,
+        "doc_slots": [
+          [
+            2,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "mod_doc"
+          ],
+          [
+            5,
+            false,
+            "decl_doc"
+          ],
+          [
+            7,
+            false,
+            "decl_doc"
+          ],
+          [
+            15,
+            false,
+            "mod_doc"
+          ],
+          [
+            26,
+            false,
+            "decl_doc"
+          ],
+          [
+            37,
+            false,
+            "mod_doc"
+          ],
+          [
+            48,
+            false,
+            "decl_doc"
+          ],
+          [
+            59,
+            false,
+            "mod_doc"
+          ],
+          [
+            70,
+            false,
+            "decl_doc"
+          ],
+          [
+            81,
+            false,
+            "mod_doc"
+          ],
+          [
+            92,
+            false,
+            "decl_doc"
+          ],
+          [
+            103,
+            false,
+            "mod_doc"
+          ],
+          [
+            103,
+            false,
+            "decl_doc"
+          ],
+          [
+            126,
+            false,
+            "decl_doc"
+          ],
+          [
+            200,
+            false,
+            "decl_doc"
+          ],
+          [
+            210,
+            false,
+            "mod_doc"
+          ],
+          [
+            210,
+            false,
+            "decl_doc"
+          ],
+          [
+            245,
+            false,
+            "decl_doc"
+          ],
+          [
+            323,
+            false,
+            "decl_doc"
+          ]
+        ],
+        "has_guard_msgs": false,
+        "unclosed_comment": false,
+        "unclosed_string": false
+      }
+    }
+  },
+  "core_definitions": [
+    {
+      "name": "GeneralizedQuadrangleC8Lift.bg4Incident",
+      "role": "core",
+      "prose_ref": "Section 2 (Definition 1)",
+      "note": "Triangular incidence equations for $B\\Gamma_4(F; f_2, f_3, f_4)$ pairing point $(p_1, p_2, p_3, p_4)$ with line $[l_1, l_2, l_3, l_4]$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.bg4Graph",
+      "role": "core",
+      "prose_ref": "Section 2 (Definition 1)",
+      "note": "Simple bipartite graph on $F^4 \\sqcup F^4$ whose point-line edges are given by bg4Incident."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift",
+      "role": "core",
+      "prose_ref": "Section 1 (Theorem 1)",
+      "note": "$B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ lifting the monomial generalized quadrangle form."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift",
+      "role": "core",
+      "prose_ref": "Section 1 (Corollary 2)",
+      "note": "$B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ lifting the biaffine part of the generalized quadrangle $W(p)$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.IsPlanar",
+      "role": "core",
+      "prose_ref": "Section 2 (Definition 2)",
+      "note": "Difference map $x \\mapsto f(x + s) - f(x)$ is bijective for every $s \\neq 0$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction",
+      "role": "core",
+      "prose_ref": "Section 2 (Definition 2)",
+      "note": "Exists $\\alpha, \\beta, \\gamma$ with $\\alpha \\neq 0$ and $f(x) = \\alpha x^2 + \\beta x + \\gamma$ for all $x$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic",
+      "role": "core",
+      "prose_ref": "Section 1 (Theorem 3)",
+      "note": "Every planar map $\\mathbb{Z}/p\\mathbb{Z} \\to \\mathbb{Z}/p\\mathbb{Z}$ is quadratic; proved unconditionally for all odd primes $p \\ge 3$ in PlanarPrime.lean."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.hol4",
+      "role": "core",
+      "prose_ref": "Section 2 (Definition 2)",
+      "note": "Four-step closed-walk holonomy $\\sum_j (G(a_{j+1}, b_j) - G(a_j, b_j))$ in $F$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.dP",
+      "role": "core",
+      "prose_ref": "Section 2 (Lemma 4)",
+      "note": "Two-step displacement between opposite points $P_i$ and $P_{i+2}$ along a walk."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.dL",
+      "role": "core",
+      "prose_ref": "Section 2 (Lemma 4)",
+      "note": "Two-step displacement between opposite lines $L_i$ and $L_{i+2}$ along a walk."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.det3",
+      "role": "core",
+      "prose_ref": "Section 5 (Proposition 15)",
+      "note": "Twice the signed triangle area $(u_j - u_i)(v_k - v_i) - (u_k - u_i)(v_j - v_i)$ on the class arc $T_q$."
+    },
+    {
+      "name": "GeneralizedQuadrangleC8Lift.q4Form",
+      "role": "core",
+      "prose_ref": "Section 5 (Proposition 15)",
+      "note": "Four-class quadratic form evaluated on the Cramer kernel vector of $[1; u; v]$."
+    }
+  ],
+  "sanity_witnesses": [],
+  "theorem_signatures": [
+    {
+      "claim_id": "thm_main_uncond",
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, 5 <= p, arbitrary g : ZMod p -> ZMod p -> ZMod p; unconditional in pure-kernel Lean 4.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_biaffine_uncond",
+      "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, 5 <= p, arbitrary g : ZMod p -> ZMod p -> ZMod p; unconditional in pure-kernel Lean 4.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_planar_all",
+      "decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, 3 <= p; unconditional pure-kernel cyclotomic proof in Z[X]/(Phi_p(X)).",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_walk_lift",
+      "decl": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+      "applicability": "instantiable",
+      "assumptions_plain": "Commutative ring F, binary G2, G3, G4, and a0..a3, b0..b3 with three vanishing holonomies, distinct cyclic neighbors, and each opposite pair separated in first coordinate or dP/dL for some coordinate.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_iso",
+      "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+      "applicability": "instantiable",
+      "assumptions_plain": "Arbitrary p in N and g : (Z/pZ)^2 -> Z/pZ; explicit vertex bijection.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_step1",
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, g : ZMod p -> ZMod p -> ZMod p, b != b' in ZMod p such that a -> g a b - g a b' is not planar.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_planar5",
+      "decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+      "applicability": "instantiable",
+      "assumptions_plain": "Closed statement PlanarFunctionsQuadratic 5 (no extra hypotheses; 125-triple kernel check).",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "lem_step3",
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime with 5 <= p, every column difference b != b' is quadratic on ZMod p.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_main_gq",
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, 5 <= p, explicit premise PlanarFunctionsQuadratic p, arbitrary g : ZMod p -> ZMod p -> ZMod p.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_biaffine_gq",
+      "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "p prime, 5 <= p, explicit premise PlanarFunctionsQuadratic p, arbitrary g : ZMod p -> ZMod p -> ZMod p.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_gq_five",
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "Arbitrary g : ZMod 5 -> ZMod 5 -> ZMod 5; unconditional in kernel via 125-triple PlanarFunctionsQuadratic 5 enumeration.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "cor_biaffine_five",
+      "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "Arbitrary g : ZMod 5 -> ZMod 5 -> ZMod 5; unconditional in kernel via biaffine isomorphism and p = 5 planar check.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_char2",
+      "decl": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+      "applicability": "instantiable",
+      "assumptions_plain": "Finite field F with ringChar F = 2 and |F| >= 4; arbitrary f2, f3, f4 : F -> F -> F.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_wenger",
+      "decl": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "Finite field F with |F| >= 4; arbitrary g2, g3, g4 : F -> F.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "prop_twin",
+      "decl": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+      "applicability": "instantiable",
+      "assumptions_plain": "Field F with char != 2, class map with fibres <= 3, distinct u_i, nonvanishing det_3 and q4Form.",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q13",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+      "applicability": "unconditional",
+      "assumptions_plain": "Closed existential statement over ZMod 13; explicit 5-class witness.",
+      "witness_status": "not_applicable",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q17",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+      "applicability": "unconditional",
+      "assumptions_plain": "Closed existential statement over ZMod 17; explicit 6-class witness.",
+      "witness_status": "not_applicable",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q19",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+      "applicability": "unconditional",
+      "assumptions_plain": "Closed existential statement over ZMod 19; explicit 7-class witness.",
+      "witness_status": "not_applicable",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q23",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+      "applicability": "unconditional",
+      "assumptions_plain": "Closed existential statement over ZMod 23; explicit 8-class witness.",
+      "witness_status": "not_applicable",
+      "witness_decl": "",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q25",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any finite field F with |F| = 25; proved via F_5[t]/(t^2 + t + 1).",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    },
+    {
+      "claim_id": "thm_q27",
+      "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+      "applicability": "instantiable",
+      "assumptions_plain": "Any finite field F with |F| = 27; proved via F_3[t]/(t^3 + 2t^2 + 1).",
+      "witness_status": "pending_replay",
+      "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
+      "carrier_status": "n/a",
+      "carrier_witness_decl": ""
+    }
+  ],
+  "type_trap_audit": [
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "trap": "nat_sub",
+      "operand_key": "- g",
+      "guarded_obligation": "g : ZMod p -> ZMod p -> ZMod p lives in the ring ZMod p; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: subtraction occurs inside the ring ZMod p rather than Nat, so truncating subtraction never occurs; 0 kernel footguns remain."
+    },
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "trap": "nat_sub",
+      "operand_key": "- g",
+      "guarded_obligation": "g : ZMod p -> ZMod p -> ZMod p lives in the ring ZMod p; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: both operands of g a b - g a b' belong to ZMod p; the natural-number bound 5 <= p involves no subtraction."
+    },
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.det3",
+      "trap": "nat_sub",
+      "operand_key": "- u",
+      "guarded_obligation": "u : Fin m -> F has codomain in a CommRing F; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: u j - u i is ring subtraction inside the CommRing F, never truncating Nat subtraction."
+    },
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.det3",
+      "trap": "nat_sub",
+      "operand_key": "- v",
+      "guarded_obligation": "v : Fin m -> F has codomain in a CommRing F; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: v k - v i and v j - v i are ring subtractions inside the CommRing F, never Nat subtraction."
+    },
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.det3",
+      "trap": "nat_sub",
+      "operand_key": "- (u k - u i)",
+      "guarded_obligation": "Both products live in CommRing F; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: all terms in det3 belong to the CommRing F; no Nat subtraction occurs."
+    },
+    {
+      "decl": "GeneralizedQuadrangleC8Lift.q4Form",
+      "trap": "nat_sub",
+      "operand_key": "- u",
+      "guarded_obligation": "u : Fin m -> F lives in CommRing F; false positive from static scanner.",
+      "category": "intended_convention",
+      "guard_decl": "",
+      "disposition": "Lexical false positive from static scanner: u i_r - u i_{r+1} is exact ring subtraction inside the CommRing F, never truncating Nat subtraction."
+    }
+  ],
+  "external_artifacts": [],
+  "claims": [
+    {
+      "id": "thm_main_uncond",
+      "tex_label": "thm:main-uncond",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime $p \\ge 5$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_biaffine_uncond",
+      "tex_label": "cor:biaffine-uncond",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every prime $p \\ge 5$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, the biaffine quadrangle lift $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_planar_all",
+      "tex_label": "thm:planar-all",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "For every odd prime $p \\ge 3$, every planar function $f : \\mathbb{F}_p \\to \\mathbb{F}_p$ is quadratic",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally via cyclotomic quotient arithmetic in Z[X]/(Phi_p(X)); axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_walk_lift",
+      "tex_label": "lem:walk-lift",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Given first coordinates over a commutative ring satisfying the three vanishing holonomies, distinct cyclic neighbors, and diagonal separation in first coordinate or $d_P$/$d_L$, the $(p_1, l_1)$-only $B\\Gamma_4$ graph contains a $C_8$",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_iso",
+      "tex_label": "lem:biaffine-iso",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "For every $p \\in \\mathbb{N}$ and $g : (\\mathbb{Z}/p\\mathbb{Z})^2 \\to \\mathbb{Z}/p\\mathbb{Z}$, $B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_2, g(p_1, l_1))$ is isomorphic to $B\\Gamma_4(\\mathbb{Z}/p\\mathbb{Z}; p_1 l_1, p_1 l_1^2, g(l_1, p_1))$",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_step1",
+      "tex_label": "lem:step1",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "If some column difference $a \\mapsto g(a, b) - g(a, b')$ with $b \\neq b'$ is not planar over $\\mathbb{F}_p$, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_planar5",
+      "tex_label": "lem:planar5",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Every planar function $\\mathbb{F}_5 \\to \\mathbb{F}_5$ is quadratic",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; 125-triple kernel enumeration.",
+      "artifact_ids": []
+    },
+    {
+      "id": "lem_step3",
+      "tex_label": "lem:step3",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For prime $p \\ge 5$, if every column difference $a \\mapsto g(a, b) - g(a, b')$ ($b \\neq b'$) is quadratic, then $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_main_gq",
+      "tex_label": "thm:main-gq",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every prime $p \\ge 5$ satisfying PlanarFunctionsQuadratic $p$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Preserved backward-compatible parameterized API taking PlanarFunctionsQuadratic p, now proved unconditionally for all odd primes p >= 3 by planarFunctionsQuadratic_all_odd_prime.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_biaffine_gq",
+      "tex_label": "cor:biaffine-gq",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "For every prime $p \\ge 5$ satisfying PlanarFunctionsQuadratic $p$ and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, the biaffine quadrangle lift $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Preserved backward-compatible parameterized API taking PlanarFunctionsQuadratic p, now proved unconditionally for all odd primes p >= 3 by planarFunctionsQuadratic_all_odd_prime.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_gq_five",
+      "tex_label": "thm:gq-five",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Over $\\mathbb{F}_5$, unconditionally for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "cor_biaffine_five",
+      "tex_label": "cor:biaffine-five",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Over $\\mathbb{F}_5$, unconditionally for every $g : \\mathbb{F}_5^2 \\to \\mathbb{F}_5$, $B\\Gamma_4(\\mathbb{F}_5; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_char2",
+      "tex_label": "thm:char2",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Over every finite field $F$ of characteristic $2$ with $|F| \\ge 4$, every $(p_1, l_1)$-only $B\\Gamma_4$ graph contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_wenger",
+      "tex_label": "thm:wenger",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Over every finite field $F$ with $|F| \\ge 4$, every generalized Wenger graph $B\\Gamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1)$ contains an $8$-cycle",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "prop_twin",
+      "tex_label": "prop:twin",
+      "in_main": false,
+      "in_abstract": false,
+      "paper_claim": "Every twin blow-up $B\\Gamma_4(F; p_1 u(c(l_1)), p_1 v(c(l_1)), p_1^2 u(c(l_1)))$ over a field $F$ with $\\operatorname{char}(F) \\neq 2$, fibres of size at most $3$, distinct $u_i$, nonvanishing $\\det_3$, and nonvanishing $q_4$ is $C_8$-free",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q13",
+      "tex_label": "thm:q13",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over $\\mathbb{F}_{13}$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q17",
+      "tex_label": "thm:q17",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over $\\mathbb{F}_{17}$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q19",
+      "tex_label": "thm:q19",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over $\\mathbb{F}_{19}$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q23",
+      "tex_label": "thm:q23",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over $\\mathbb{F}_{23}$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q25",
+      "tex_label": "thm:q25",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over every finite field of order $25$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "thm_q27",
+      "tex_label": "thm:q27",
+      "in_main": true,
+      "in_abstract": true,
+      "paper_claim": "Over every finite field of order $27$, there exists a $C_8$-free $(p_1, l_1)$-only $B\\Gamma_4$ graph",
+      "tier": "lean_kernel",
+      "lean_decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+      "partial_lean_decl": "",
+      "assumptions": "Lean 4 kernel unconditionally; axioms propext, Classical.choice, Quot.sound.",
+      "artifact_ids": []
+    },
+    {
+      "id": "open_ds28_p11",
+      "tex_label": "conj:p11",
+      "in_main": false,
+      "in_abstract": true,
+      "paper_claim": "Existence of $C_8$-free $B\\Gamma_4(\\mathbb{F}_q; f_2, f_3, f_4)$ for infinitely many $q$ (Lazebnik--Wang Problem 11), which would realize $\\operatorname{ex}(N, C_8) = \\Theta(N^{5/4})$ along $N = 2q^4$, and odd-characteristic prime-power lifts of $W(q)$ ($q = p^e$, $e \\ge 2$), remain open",
+      "tier": "open",
+      "lean_decl": "",
+      "partial_lean_decl": "",
+      "assumptions": "Open problem.",
+      "artifact_ids": []
+    }
+  ]
+}

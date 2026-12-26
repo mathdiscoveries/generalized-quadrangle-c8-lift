@@ -1,0 +1,221 @@
+'GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.wengerType_contains_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.c8_of_closed_walk' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.quadrangleLift_c8_of_reordered' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.nf5_check' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.c8_of_constant_columns' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4Graph_iso_of_addEquiv' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.hol4_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.dP_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.dL_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.det3_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.q4Form_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous' depends on axioms: [propext,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.add_c0' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.add_c1' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.cls_pos_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.code_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.code_lt' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.det3_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.inv_zero' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.mul_c0' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.mul_c1' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.mul_inv_cancel_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.neg_c0' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.neg_c1' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.not_c8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.one_c0' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.one_c1' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.q4Form_25' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.u25_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.zero_c0' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F25.zero_c1' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.add_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.add_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.add_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.card_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.cls_pos_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.code_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.code_lt' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.det3_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.inv_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.mul_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.mul_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.mul_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.mul_inv_cancel' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.mul_inv_cancel_aux' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.neg_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.neg_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.neg_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.not_c8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.one_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.one_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.one_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.q4Form_27' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.two_ne_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.u27_inj' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.zero_c0' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.zero_c1' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.F27.zero_c2' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4Graph_adj_inl_inr' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4Graph_adj_inr_inl' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4Graph_not_adj_inl_inl' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4Graph_not_adj_inr_inr' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4_c8_of_points_lines' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.bg4_points_lines_of_c8' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.cycleGraph_eight_isContained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_13' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_17' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_19' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_23' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_ne_zero_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_rot' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.det3_swap12' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.exists_four_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.incident_pl' does not depend on any axioms
+'GeneralizedQuadrangleC8Lift.linear_sep' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.natCast_ne_zero_of_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.nf5_vals' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_two_eq_zero' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_13' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_17' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_19' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_23' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_ne_zero_of_distinct' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_rev' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.q4Form_rot' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.quad_coeff_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.sep_of_column_ne' depends on axioms: [propext]
+'GeneralizedQuadrangleC8Lift.three_ne_zero_of_five_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.two_ne_zero_of_five_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.u13_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.u17_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.u19_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.u23_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.wengerType_contains_C8_of_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'GeneralizedQuadrangleC8Lift.zmodClass_pos_inj' depends on axioms: [propext, Quot.sound]
+'GeneralizedQuadrangleC8Lift.zmod_five_cases' depends on axioms: [propext, Classical.choice, Quot.sound]
