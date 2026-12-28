@@ -38,6 +38,12 @@ lake build
 - **Zhang, X. Cheng, Y. Tang, and M. Xu**, *"On the algebraic bipartite graphs D(4s,q)"* (`https://arxiv.org/abs/2611.16470`, 2026) — Abstract and arXiv record screened (full text unread). Background girth-cycle characterization for `D(4s, q)`.
 - **S. Adriaensen, J. Bamberg, and J. Williford**, *"On configurations that are nearly generalised polygons"* (`https://arxiv.org/abs/2611.17855`, 2026) — Abstract and arXiv record screened (full text unread). Background nearly generalized polygons.
 - **G. Exoo, J. Goedgebeur, J. Jooken, S. Stubbe, and J. Van den Eede**, *"New small regular graphs of given girth: the cage problem and beyond"* (`doi:10.37236/14834`, *Electron. J. Combin.* 2026) — Abstract/record screened (full text unread). Background small-degree cage bounds.
+- David Conlon, "Extremal numbers of cycles revisited" ([arXiv:2011.11064](https://arxiv.org/abs/2011.11064)).
+- Fuyuan Yang, Qiang Sun, Chao Zhang, "The edge-girth-regularity of Wenger graphs" ([arXiv:2311.04401](https://arxiv.org/abs/2311.04401)).
+- Lujia Wang, Xiaowei Yu, "Balanced even cycles in signed graphs:Turán bounds, double covers, and parity obstructions" ([arXiv:2609.10975](https://arxiv.org/abs/2609.10975)).
+- **Felix Lazebnik, Vasiliy A. Ustimenko, Andrew J. Woldar**, *"Polarities and 2k-cycle-free graphs"* ([doi:10.1016/s0012-365x(99)90107-3](https://doi.org/10.1016/s0012-365x(99)90107-3))
+- Fuyuan Yang, Hongyan Cai, Chao Zhang, Qiang Sun, "Counting Girth Cycles in the Graphs D(4, q)" ([doi:10.3390/axioms15080626](https://doi.org/10.3390/axioms15080626)).
+- Alex M. Kodess, Brian G. Kronenthal, Tony W.H. Wong, "On the Girth of Three-Dimensional Algebraically Defined Graphs with Multiplicatively Separable Functions" ([doi:10.37236/9749](https://doi.org/10.37236/9749)).
 
 ## Provenance and Review Status
 

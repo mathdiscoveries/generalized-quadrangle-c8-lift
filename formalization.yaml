@@ -278,6 +278,70 @@ sources:
     relationship: background
     author_endorsement: not-contacted
     note: "Abstract and zbMATH record screened during literature search (full text unread). Background small-degree cage upper bounds."
+  - title: "Extremal numbers of cycles revisited"
+    authors:
+      - "David Conlon"
+    id: "arXiv:2011.11064"
+    type: paper
+    location: "https://arxiv.org/abs/2011.11064"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "The edge-girth-regularity of Wenger graphs"
+    authors:
+      - "Fuyuan Yang"
+      - "Qiang Sun"
+      - "Chao Zhang"
+    id: "arXiv:2311.04401"
+    type: paper
+    location: "https://arxiv.org/abs/2311.04401"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Balanced even cycles in signed graphs:Turán bounds, double covers, and parity obstructions"
+    authors:
+      - "Lujia Wang"
+      - "Xiaowei Yu"
+    id: "arXiv:2609.10975"
+    type: paper
+    location: "https://arxiv.org/abs/2609.10975"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Polarities and 2k-cycle-free graphs"
+    authors:
+      - "Felix Lazebnik"
+      - "Vasiliy A. Ustimenko"
+      - "Andrew J. Woldar"
+    id: "doi:10.1016/s0012-365x(99)90107-3"
+    type: paper
+    location: "https://doi.org/10.1016/s0012-365x(99)90107-3"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "Counting Girth Cycles in the Graphs D(4, q)"
+    authors:
+      - "Fuyuan Yang"
+      - "Hongyan Cai"
+      - "Chao Zhang"
+      - "Qiang Sun"
+    id: "doi:10.3390/axioms15080626"
+    type: paper
+    location: "https://doi.org/10.3390/axioms15080626"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
+  - title: "On the Girth of Three-Dimensional Algebraically Defined Graphs with Multiplicatively Separable Functions"
+    authors:
+      - "Alex M. Kodess"
+      - "Brian G. Kronenthal"
+      - "Tony W.H. Wong"
+    id: "doi:10.37236/9749"
+    type: paper
+    location: "https://doi.org/10.37236/9749"
+    relationship: background
+    author_endorsement: not-contacted
+    note: "Background prior-work reference surfaced in litsearch."
 
 related_formalizations: []
 
