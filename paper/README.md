@@ -16,14 +16,14 @@ The paper's list of its claims ties no statement to a program.
 Go to the folder of a program and start it there with `python3`. The programs with a time were run so, in a fresh copy without their recorded output. They ended without an error and gave the recorded text files here again byte for byte.
 They need Python 3 and no other package.
 
-These files belong to the edition 2026-12-13-v8 of the paper.
+These files belong to the edition 2026-12-27-v9 of the paper.
 
 ## Checksums
 
 `SHA256SUMS` lists every file here; check with `shasum -a 256 -c SHA256SUMS`. These files are copies that differ from the originals the paper was built with:
 
-- `inputs/lean/receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `b9655dd2c323eb909f6494e208988fcedbcdfe9e18ee48f32120d7bb9911bc99`; of this copy: `86a918c3336763c6d6482136f121abb8bb662d48f3f9930868120866f316deca`.
+- `inputs/lean/receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `364ce9e237f53b37609e022a883958166d60955acde930be03bfbaa62a77ece4`; of this copy: `86a918c3336763c6d6482136f121abb8bb662d48f3f9930868120866f316deca`.
 - `numbers.json`: the name of the file format is neutral and notes of the build are left out. SHA-256 of the original: `c1c9841e9d0e7f0b57f53974d33117bc3fbed760689eb28ac9a887a0be64c203`; of this copy: `4a95323f37c98ed5c1f40a98a06fcb8fb9b592c9d797f9cd65ac85b753a1c70a`.
 - `ouropen_emit.py`: internal names in comments and messages are neutral, and the output always goes beside the script. SHA-256 of the original: `f5a947a8a647e84e2a21dee47c8337de977d36fbbb3e87255c241f7c8753f99d`; of this copy: `941c61859267edf4387ad4a1dba83687dce4241a965b7f071ce4a191ed51f254`.
-- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `a5b2f4371118ea92e5e42049d13cd5f58998c376bac4b9c4796453593c5bef2c`; of this copy: `86a918c3336763c6d6482136f121abb8bb662d48f3f9930868120866f316deca`.
-- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `c901ba1d3a471affc1e92f26764e17d184ba43e98dbfa3d46b10f4c7072c01be`; of this copy: `0ecc77f35f29ea796914a8ea7e4c6d337ce563852a82a93e7ad296e0e5aec2f9`.
+- `receipt.json`: the record as the Lean package here holds it. SHA-256 of the original: `e2a46e1e855f48e01d52dd3dabcf46ce7ee43c048200b83453404e3cb9f6a54d`; of this copy: `86a918c3336763c6d6482136f121abb8bb662d48f3f9930868120866f316deca`.
+- `trust-boundary.json`: internal keys are left out and files are named as they lie in this folder; the checksums inside it are those of the originals. SHA-256 of the original: `02b0757fcac9e8c57876045e2b4eb449cb836ad656c9ef4c3a65cb905b2b115f`; of this copy: `1752f59a0f3c1cfbd340e8ec002d6fd464cc2da486085516931e906f2ca73f27`.

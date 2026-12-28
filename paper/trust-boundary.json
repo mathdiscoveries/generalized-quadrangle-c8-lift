@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Eight-Cycles in (p_1, l_1)-Lifts of W(p) for Primes p >= 5 and C_8-Free BGamma_4 Graphs up to q = 27",
+  "paper_title": "Eight-Cycles in $(p_1, l_1)$-Lifts of $W(p)$ for Primes $p \\ge 5$ and $C_8$-Free $B\\Gamma_4$ Graphs up to $q = 27$",
   "human_referee_status": "pending",
   "lean": {
     "enabled": true,
@@ -20,7 +20,7 @@
       "GeneralizedQuadrangleC8Lift/Defs.lean": "56b846ea201237490443ad430510f8f147e1ede6d8c737ae82d4cbe8c49dcb14",
       "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
       "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
-      "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "8266c563901642222b5175cbcb2abc822f58ccc9b83c4d03f3deea9c09273733",
+      "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
       "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
       "GeneralizedQuadrangleC8Lift/Sanity.lean": "6243d9b509dc77348e284aceca13ec3ed4886332d4fcc8db9e4a0f9c46c38349",
       "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
