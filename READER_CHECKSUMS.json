@@ -1,14 +1,22 @@
 {
   "schema": "reader-checksums-v1",
-  "note": "Digests printed in the paper or companion dossier identify the audited source files as of that document's build. Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`; `dossier_sha256`, when present, is the digest the dossier printed for a Lean file whose comments changed afterwards with its code unchanged. `dossier_code_sha256` uses the same normalized Lean code SHA-256 as `receipt.json` `per_file_code_signatures[path].code_sha256`: strip `--` line comments and nested `/- ... -/` block comments (replacing same-line block comments with spaces to preserve column layout, while keeping strings, raw/interpolated strings, char literals, and guillemet identifiers verbatim), strip trailing ASCII spaces and `\\r` from each line, drop empty lines, join the remaining lines with `\\n`, and take UTF-8 SHA-256 (files containing `#guard_msgs` or isolated `\\r` are hashed byte-exact). `dossier_doc_slots`, when present, records the same doc-comment slot list (`[code_line_index, line_has_code, \"mod_doc\" | \"decl_doc\"]`) as `per_file_code_signatures[path].doc_slots`. When only comments changed, `dossier_code_sha256` equals the normalized Lean code SHA-256 of the shipped file under the rule above, and matches `receipt.json` `per_file_code_signatures[path].code_sha256` for audited proof-library files listed in that map (specification files such as `Challenge.lean` are not listed in `per_file_code_signatures` and are verified directly by normalizing the shipped file). In verification receipts and fidelity manifests, `sources_sha256` hashes the shipped `.lean` source files, whereas `source_doc_sha256` (when present) hashes the shipped `source_doc` file itself.",
+  "note": "Each entry maps a shipped file to its pre-export `source_sha256` and exact shipped `reader_sha256`. `dossier_sha256`, when present, is the digest that an earlier audit recorded for a Lean file whose comments changed afterwards with its code unchanged; `dossier_code_sha256` and `dossier_doc_slots` record its Lean code as `per_file_code_signatures` in `receipt.json` does. The two digests of such a file belong to two stages. Audited: `dossier_sha256` is the digest at an earlier audit, before the comments were edited. Shipped: `reader_sha256` is the digest in the commit that holds this list, and `per_file_sha256` in `receipt.json`, which was issued again after those edits, gives the same one for each file it lists. The signature of the Lean code, `dossier_code_sha256`, is the same at both stages. `per_file_sha256` in `receipt.json` lists only Lean files; for the other files named here, this list is the source.",
   "files": [
+    {
+      "path": ".zenodo.json",
+      "source_sha256": "bee8420feb7c30573d6694b566b48782132322c7acf3c123701bcf5d24bdd432",
+      "source_lines": 111,
+      "reader_sha256": "3bead020d659996153aaae7e67201cc535039ea6d5a355b986a2ae8ab7df3da8",
+      "reader_lines": 131,
+      "summary": "standalone reader metadata export"
+    },
     {
       "path": "GeneralizedQuadrangleC8Lift/PlanarFive.lean",
       "source_sha256": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
       "source_lines": 88,
       "reader_sha256": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
       "reader_lines": 88,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "71d538d6ac29c8e055123e48799c38a24846da1afcf8f17ffc77a25bfd89e794",
       "dossier_code_sha256": "07be36a56ca6a5b167b107e2a5d8ac068c6cb27030b225919785906168ab21c2",
       "dossier_doc_slots": [
@@ -50,7 +58,7 @@
       "source_lines": 1370,
       "reader_sha256": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
       "reader_lines": 1370,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "8266c563901642222b5175cbcb2abc822f58ccc9b83c4d03f3deea9c09273733",
       "dossier_code_sha256": "73a90008c7ca603a4afadb2f05ab353da66aafc55b0146218a1937a24497aa84",
       "dossier_doc_slots": [
@@ -82,7 +90,7 @@
       "source_lines": 381,
       "reader_sha256": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
       "reader_lines": 381,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "162bb1de9de8c902bb16acbe48cbd48369b8db5eb17b5603b17ceb0e1d32384e",
       "dossier_code_sha256": "34bc2549b40f4fbf7ad021ee95b7c40ed22fc20e6a91af68753ee924e6a70fda",
       "dossier_doc_slots": [
@@ -179,7 +187,7 @@
       "source_lines": 466,
       "reader_sha256": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682",
       "reader_lines": 466,
-      "summary": "Comments edited after the companion dossier was built; Lean code unchanged.",
+      "summary": "Comments edited after the audit; Lean code unchanged.",
       "dossier_sha256": "a146fd5e3710da2dc8959385ef9f3ccd87a11f7e2135ae4b6454c4b1692ea1fc",
       "dossier_code_sha256": "744422361bab816654516bb000f12c05f2c8aa416c75bdbe6c753a4a7c62f84f",
       "dossier_doc_slots": [
@@ -303,17 +311,17 @@
     },
     {
       "path": "README.md",
-      "source_sha256": "61822d20077b68b218b1f731c537be2e7fe74d4ef8397f1c59f4d9d0a872d300",
-      "source_lines": 44,
-      "reader_sha256": "e0de6a7df37b2d0da678d1534485ed7b4de8dd43771e9d22b2f8a20284dbb131",
+      "source_sha256": "88632c557d1e01668980e16f6e8133af0d5dc9d364b1d079320a752d13ecc6fc",
+      "source_lines": 50,
+      "reader_sha256": "655ad9396ef1da7765cf68ba068aedeebb3fb2c5c63e6110cdc046d4fc0d3cd5",
       "reader_lines": 52,
       "summary": "reader checksum note added"
     },
     {
       "path": "formalization.yaml",
-      "source_sha256": "b372106e0dfb0166ca096e609fa1295bfdaf1096299f999e063c2ac5d5f2e220",
-      "source_lines": 357,
-      "reader_sha256": "cdcc9349934f0b3afad6b830197e4f8a9be643d0129510deadbd380c8ae6e3e3",
+      "source_sha256": "e03e2211abb595488f4e35fe9959fa3c1911c70acf7ba29e4fcdd16a5961e35a",
+      "source_lines": 421,
+      "reader_sha256": "6aae0ebd09ea060ef943fcbb724552f998d9690f5b7735399c41ed1c16db090e",
       "reader_lines": 421,
       "summary": "standalone reader metadata export"
     },
