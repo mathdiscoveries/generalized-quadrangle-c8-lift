@@ -5,7 +5,10 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Mathlib
+public import Mathlib.Algebra.Field.Defs
+public import Mathlib.Combinatorics.SimpleGraph.Copy
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+public import Mathlib.Data.ZMod.Basic
 
 set_option autoImplicit false
 

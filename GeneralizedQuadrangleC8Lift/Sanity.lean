@@ -14,7 +14,8 @@ Kernel-checked named theorems, with no `sorry` and no `native_decide`:
 
 * definition tests: for each definition of `Challenge.lean`, an affirmative instance and a
   rejected one;
-* witness tests: concrete checks on the `C₈`-free twin blow-up models (`q = 13`, `F25`, `F27`);
+* The witness tests check incidence and nonincidence in the `q = 13` twin blow-up and use
+  `F25` and `F27` to witness the field orders `25` and `27`, respectively.
 * hypothesis-satisfiability witnesses: for each frozen theorem `∀ b₁ … bₙ, C`, a theorem `∃ b₁, …, ∃ bₙ, True` over
   every binder, hypotheses included (plus parameterized-hypothesis variants for `PlanarFunctionsQuadratic`).
 
@@ -121,7 +122,8 @@ theorem not_planarFunctionsQuadratic_one : ¬ PlanarFunctionsQuadratic 1 := by
   obtain ⟨α, -, -, hα, -⟩ := h (fun x => x) (fun s hs => absurd (hz s) hs)
   exact hα (hz α)
 
-/-- In the `q = 13` witness graph (`u(6) = 9, v(6) = 4`), `(2, 1, 0, 3)` lies on `[6, 4, 8, 7]`. -/
+/-- In the `q = 13` witness graph, `(2, 1, 0, 3)` lies on `[6, 4, 8, 7]`. The first line
+coordinate `6` gives class `2`, where `u13 2 = 9` and `v13 2 = 4`. -/
 theorem witness13_adj_example :
     (bg4Graph (fun p₁ l₁ : ZMod 13 => p₁ * u13 (zmodClass 13 5 (by decide) l₁))
       (fun p₁ l₁ _ _ => p₁ * v13 (zmodClass 13 5 (by decide) l₁))

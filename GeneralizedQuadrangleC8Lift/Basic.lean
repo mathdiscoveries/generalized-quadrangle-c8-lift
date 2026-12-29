@@ -17,8 +17,10 @@ Every theorem frozen in `Challenge.lean` is proved, under the same name and stat
 modules imported here:
 
 * `Defs`: the definitions (identical to `Challenge.lean`).
-* `Cycle`: adjacency in `BΓ₄`, and the lifting of closed walks with vanishing holonomy to
-  `8`-cycles (`c8_of_closed_walk`).
+* `Cycle` proves adjacency facts for `BΓ₄` and the lifting criterion `c8_of_closed_walk`.
+  For functions of `p₁, l₁` alone over a commutative ring, the walk lifts to an `8`-cycle
+  if all three holonomies vanish, consecutive point first coordinates and consecutive line
+  first coordinates differ cyclically, and each diagonal pair differs in coordinate one or two.
 * `Quadrangle`: `quadrangleLift_contains_C8_of_not_planar`,
   `quadrangleLift_contains_C8_of_quadratic`, `quadrangleLift_contains_C8`,
   `biaffineQuadrangleLift_iso`, `biaffineQuadrangleLift_contains_C8`.
@@ -37,9 +39,9 @@ modules imported here:
   through `exists_c8_free_plOnly_27`).
 
 All 21 compared theorems are proved in pure-kernel Lean 4 with zero remaining external
-hypotheses: `PlanarFunctionsQuadratic p` is proved unconditionally for every odd prime
-`p ≥ 3` in `PlanarPrime`, discharging the sole hypothesis of the backward-compatible
-parameterized theorems `quadrangleLift_contains_C8` and `biaffineQuadrangleLift_contains_C8`.
+hypotheses: `PlanarPrime` proves `PlanarFunctionsQuadratic p` for every odd prime `p ≥ 3`. This supplies
+the classification premise of `quadrangleLift_contains_C8` and `biaffineQuadrangleLift_contains_C8`,
+which apply to every prime `p ≥ 5` and every `g : F_p² → F_p`.
 
 Generated and checked by AI systems.
 -/

@@ -5,7 +5,26 @@ Authors: Tyler B. Hughes
 -/
 module
 
-public import Mathlib
+public import Mathlib.Algebra.BigOperators.Intervals
+public import Mathlib.Algebra.Field.MinimalAxioms
+public import Mathlib.Combinatorics.SimpleGraph.Copy
+public import Mathlib.Combinatorics.SimpleGraph.CycleGraph
+public import Mathlib.Data.Nat.Choose.Dvd
+public import Mathlib.Data.ZMod.Basic
+public import Mathlib.FieldTheory.Finite.GaloisField
+public import Mathlib.GroupTheory.SpecificGroups.Cyclic.Subgroup
+public import Mathlib.NumberTheory.Wilson
+public import Mathlib.RingTheory.Polynomial.Cyclotomic.Roots
+public import Mathlib.Tactic.Choose
+public import Mathlib.Tactic.DefEqTransformations
+public import Mathlib.Tactic.FinCases
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.LinearCombination
+public import Mathlib.Tactic.NormNum.Prime
+public import Mathlib.Tactic.Push
+public import Mathlib.Tactic.Ring
+public import Mathlib.Tactic.SimpRw
+public import Mathlib.Tactic.Zify
 
 /-!
 # Definitions for `generalized-quadrangle-c8-lift`

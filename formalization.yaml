@@ -28,7 +28,7 @@ classification:
   msc2020: ["05C35", "05C38", "51E12", "11T06"]
 
 sources:
-  - title: "No C8-Free (p_1, l_1)-Lift of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}"
+  - title: 'Eight-Cycles in $(p_1, l_1)$-Lifts of $W(p)$ for Primes $p \ge 5$ and $C_8$-Free $B\Gamma_4$ Graphs up to $q = 27$'
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24745964"
@@ -84,7 +84,7 @@ sources:
     location: "Combinatorial Theory (2025), arXiv:2407.04570v2"
     relationship: adapts
     author_endorsement: not-contacted
-    note: "Primary PDF Sections 1-4 read. Algebraic degree bound for planar functions over finite fields whose prime-field specialization is adapted via elementary arithmetic in Z[X]/(Phi_p(X)) in GeneralizedQuadrangleC8Lift/PlanarPrime.lean."
+    note: "Primary PDF Sections 1-4 read. In GeneralizedQuadrangleC8Lift/PlanarPrime.lean, planar_pow_coeff_eq_zero adapts the prime-field specialization of the algebraic degree bound via elementary arithmetic in Z[X]/(Phi_p(X)). The classification theorem planarFunctionsQuadratic_all_odd_prime uses this coefficient bound."
   - title: "Properties of certain families of 2k-cycle-free graphs"
     authors:
       - "F. Lazebnik"
@@ -346,7 +346,7 @@ sources:
 related_formalizations: []
 
 status:
-  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only; 21 compared theorems; zero remaining external hypotheses). 19 of 21 compared theorems are unconditionally stated and proved in the Lean 4 kernel, including the complete odd-prime planar-function classification (planarFunctionsQuadratic_all_odd_prime), both unconditional all-prime lift-obstruction theorems (quadrangleLift_contains_C8_unconditional and biaffineQuadrangleLift_contains_C8_unconditional), Steps 1 and 3 of the prime-field lift obstruction, the transposed biaffine quadrangle isomorphism, the p = 5 prime-field theorems, the general closed-walk holonomy C_8-containment criterion, the finite-field (|F| >= 4) characteristic-2 (p_1, l_1)-only and generalized Wenger BGamma_4 theorems, the general twin blow-up C_8-freeness criterion, and all six explicit C_8-free (p_1, l_1)-only BGamma_4 witnesses at q in {13, 17, 19, 23, 25, 27}. The 2 legacy parameterized theorems quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8 are preserved verbatim for backward compatibility; their sole parameter PlanarFunctionsQuadratic p is now proved unconditionally for all odd primes p >= 3 by planarFunctionsQuadratic_all_odd_prime."
+  scope: "Lean 4 + Mathlib formalization (zero sorry, zero native_decide, standard axioms only; 21 compared theorems; zero remaining external hypotheses). 19 of 21 compared theorems are unconditionally stated and proved in the Lean 4 kernel, including the complete odd-prime planar-function classification (planarFunctionsQuadratic_all_odd_prime), both unconditional lift-obstruction theorems for primes p >= 5 and every g : F_p^2 -> F_p (quadrangleLift_contains_C8_unconditional and biaffineQuadrangleLift_contains_C8_unconditional), Steps 1 and 3 of the prime-field lift obstruction, the transposed biaffine quadrangle isomorphism, the p = 5 prime-field theorems, the general closed-walk holonomy C_8-containment criterion, the finite-field (|F| >= 4) characteristic-2 (p_1, l_1)-only and generalized Wenger BGamma_4 theorems, the general twin blow-up C_8-freeness criterion, and all six explicit C_8-free (p_1, l_1)-only BGamma_4 witnesses at q in {13, 17, 19, 23, 25, 27}. The 2 legacy parameterized theorems quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8 are preserved verbatim for backward compatibility; their classification premise PlanarFunctionsQuadratic p is now proved unconditionally for all odd primes p >= 3 by planarFunctionsQuadratic_all_odd_prime."
   sorry_count: 0
   sorry_in_definitions: 0
   axioms: ["propext", "Quot.sound", "Classical.choice"]
@@ -366,7 +366,7 @@ automation:
   notes: "Generated and checked by AI systems. Role split: the human author defined the problem scope, operated the automated workflow, and curated the release without manually authoring or refereeing the proofs; automated AI systems handled mathematical discovery, Lean 4 formalization, and statement-fidelity checks, while the Lean 4 kernel (archived lake build and Verify.lean axiom checks on the implementation library) performed mechanical proof checking (Challenge.lean holds Palomar Comparator sorry placeholders; verification/Comparator checking of Solution.lean against Challenge.lean runs in the Palomar submission pipeline after submission). Specific AI model names, versions, and prompt transcripts are not included in this archive (models: []). No human mathematician has yet refereed the proof."
 
 fidelity:
-  divergences: "No statement-level divergences and zero remaining external hypotheses across all 21 compared theorems. PlanarFunctionsQuadratic p is proved unconditionally in the Lean 4 kernel for every odd prime p >= 3 by planarFunctionsQuadratic_all_odd_prime, discharging the sole hypothesis of the 2 backward-compatible parameterized theorems (quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8) to yield quadrangleLift_contains_C8_unconditional and biaffineQuadrangleLift_contains_C8_unconditional."
+  divergences: "No statement-level divergences and zero remaining external hypotheses across all 21 compared theorems. PlanarFunctionsQuadratic p is proved unconditionally in the Lean 4 kernel for every odd prime p >= 3 by planarFunctionsQuadratic_all_odd_prime, supplying the classification premise for the two backward-compatible lift theorems for primes p >= 5 (quadrangleLift_contains_C8 and biaffineQuadrangleLift_contains_C8) to yield quadrangleLift_contains_C8_unconditional and biaffineQuadrangleLift_contains_C8_unconditional."
 
 review:
   status: agent-reviewed

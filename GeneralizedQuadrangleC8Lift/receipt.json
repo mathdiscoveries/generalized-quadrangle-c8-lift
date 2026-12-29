@@ -1,12 +1,13 @@
 {
   "status": "PASS",
   "verify_file": "GeneralizedQuadrangleC8Lift/Verify.lean",
-  "print_axioms_statements": 162,
+  "declarations_verified": 162,
+  "axioms_stdout_sha256": "2809435f0f29f786c1d9bbf15fac3ba3f8adf0f8d0d9c2f768913445fe124122",
   "kernel_bound": true,
   "spec_footguns": [
     {
       "file": "Challenge.lean",
-      "line": 89,
+      "line": 92,
       "kind": "nat_truncating_sub",
       "declaration": "GeneralizedQuadrangleC8Lift.det3",
       "snippet": "(u j - u i) * (v k - v i) - (u k - u i) * (v j - v i)",
@@ -17,7 +18,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 97,
+      "line": 100,
       "kind": "nat_truncating_sub",
       "declaration": "GeneralizedQuadrangleC8Lift.q4Form",
       "snippet": "w₀ * w₀ * (u i₀ - u i₁) + (w₀ + w₁) * (w₀ + w₁) * (u i₁ - u i₂) +",
@@ -28,7 +29,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 104,
+      "line": 107,
       "kind": "nat_truncating_sub",
       "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
       "snippet": "(hnp : ¬ IsPlanar fun a => g a b - g a b') :",
@@ -39,7 +40,7 @@
     },
     {
       "file": "Challenge.lean",
-      "line": 111,
+      "line": 114,
       "kind": "nat_truncating_sub",
       "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
       "snippet": "(hq : ∀ b b' : ZMod p, b ≠ b' → IsQuadraticFunction fun a => g a b - g a b') :",
@@ -66,791 +67,6 @@
     },
     "errors": []
   },
-  "target": "GeneralizedQuadrangleC8Lift",
-  "spec_file": "Challenge.lean",
-  "sanity_file": "GeneralizedQuadrangleC8Lift/Sanity.lean",
-  "source_files": 12,
-  "sources_sha256": "0914a5f5bd5b19c9faf06fe219a04a7eb210698f979a6eb3fc7c580bbf51ccbb",
-  "per_file_sha256": {
-    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
-    "GeneralizedQuadrangleC8Lift/Basic.lean": "adf6ad2c63815dc984597cbc30f39e053736da5e7414f4139819afc32c2cd9d6",
-    "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
-    "GeneralizedQuadrangleC8Lift/Defs.lean": "56b846ea201237490443ad430510f8f147e1ede6d8c737ae82d4cbe8c49dcb14",
-    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
-    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
-    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
-    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
-    "GeneralizedQuadrangleC8Lift/Sanity.lean": "6243d9b509dc77348e284aceca13ec3ed4886332d4fcc8db9e4a0f9c46c38349",
-    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
-    "GeneralizedQuadrangleC8Lift/Verify.lean": "c588b073ecbf305c89501e7c00fe1014c01e3d715a8aab10596f61fcd8f11318",
-    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682"
-  },
-  "inputs_sha256": {
-    "GeneralizedQuadrangleC8Lift/Verify.lean": "c588b073ecbf305c89501e7c00fe1014c01e3d715a8aab10596f61fcd8f11318",
-    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
-    "GeneralizedQuadrangleC8Lift/Basic.lean": "adf6ad2c63815dc984597cbc30f39e053736da5e7414f4139819afc32c2cd9d6",
-    "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
-    "GeneralizedQuadrangleC8Lift/Defs.lean": "56b846ea201237490443ad430510f8f147e1ede6d8c737ae82d4cbe8c49dcb14",
-    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
-    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
-    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
-    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
-    "GeneralizedQuadrangleC8Lift/Sanity.lean": "6243d9b509dc77348e284aceca13ec3ed4886332d4fcc8db9e4a0f9c46c38349",
-    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
-    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682",
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "3425008f3e4da02b108ea1c33a282f7ebd22ee453247f7098bb15e43072114bc"
-  },
-  "per_file_code_signatures": {
-    "GeneralizedQuadrangleC8Lift.lean": {
-      "code_sha256": "8bf5c220051d9e8f9fcd71d4ed22ae05dde38fbe74992f02f2a8cbf2468bc14c",
-      "code_lines": 3,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Basic.lean": {
-      "code_sha256": "6ea3677d571c3c9ca9c39d6e846f49d8e0a47b028be0a8ace849a7ea697fa7a0",
-      "code_lines": 5,
-      "doc_slots": [
-        [
-          5,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Cycle.lean": {
-      "code_sha256": "6f11e2b30dd6ac00051f0880810f3e36791f9ab9de021804ee2072e75045fa39",
-      "code_lines": 149,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          77,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Defs.lean": {
-      "code_sha256": "f8bd88cb61cb044909efc7943362619d25e94a3ea1728011170422343d364075",
-      "code_lines": 43,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          4,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          14,
-          false,
-          "decl_doc"
-        ],
-        [
-          18,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          28,
-          false,
-          "decl_doc"
-        ],
-        [
-          30,
-          false,
-          "decl_doc"
-        ],
-        [
-          32,
-          false,
-          "decl_doc"
-        ],
-        [
-          34,
-          false,
-          "decl_doc"
-        ],
-        [
-          36,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/PlOnly.lean": {
-      "code_sha256": "d0902d86dd4c2ec990c68ae6ca2fff6e828e7137569b5f83b038d9fba02c210c",
-      "code_lines": 226,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          85,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "decl_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ],
-        [
-          148,
-          false,
-          "decl_doc"
-        ],
-        [
-          164,
-          false,
-          "decl_doc"
-        ],
-        [
-          201,
-          false,
-          "decl_doc"
-        ],
-        [
-          208,
-          false,
-          "decl_doc"
-        ],
-        [
-          218,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": {
-      "code_sha256": "07be36a56ca6a5b167b107e2a5d8ac068c6cb27030b225919785906168ab21c2",
-      "code_lines": 51,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          19,
-          false,
-          "decl_doc"
-        ],
-        [
-          44,
-          false,
-          "decl_doc"
-        ],
-        [
-          47,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": {
-      "code_sha256": "73a90008c7ca603a4afadb2f05ab353da66aafc55b0146218a1937a24497aa84",
-      "code_lines": 1234,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ],
-        [
-          1065,
-          false,
-          "decl_doc"
-        ],
-        [
-          1222,
-          false,
-          "decl_doc"
-        ],
-        [
-          1227,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": {
-      "code_sha256": "34bc2549b40f4fbf7ad021ee95b7c40ed22fc20e6a91af68753ee924e6a70fda",
-      "code_lines": 293,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          16,
-          false,
-          "decl_doc"
-        ],
-        [
-          24,
-          false,
-          "mod_doc"
-        ],
-        [
-          24,
-          false,
-          "decl_doc"
-        ],
-        [
-          65,
-          false,
-          "mod_doc"
-        ],
-        [
-          65,
-          false,
-          "decl_doc"
-        ],
-        [
-          66,
-          false,
-          "decl_doc"
-        ],
-        [
-          67,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          95,
-          false,
-          "decl_doc"
-        ],
-        [
-          117,
-          false,
-          "decl_doc"
-        ],
-        [
-          238,
-          false,
-          "mod_doc"
-        ],
-        [
-          238,
-          false,
-          "decl_doc"
-        ],
-        [
-          247,
-          false,
-          "mod_doc"
-        ],
-        [
-          247,
-          false,
-          "decl_doc"
-        ],
-        [
-          287,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Sanity.lean": {
-      "code_sha256": "b8c2959399aeec4ac84a41c845d4f0783b9172b897b4ca4f338dc1ecfd18116a",
-      "code_lines": 212,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          9,
-          false,
-          "decl_doc"
-        ],
-        [
-          22,
-          false,
-          "decl_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "decl_doc"
-        ],
-        [
-          41,
-          false,
-          "decl_doc"
-        ],
-        [
-          50,
-          false,
-          "decl_doc"
-        ],
-        [
-          53,
-          false,
-          "decl_doc"
-        ],
-        [
-          58,
-          false,
-          "decl_doc"
-        ],
-        [
-          63,
-          false,
-          "decl_doc"
-        ],
-        [
-          68,
-          false,
-          "decl_doc"
-        ],
-        [
-          74,
-          false,
-          "decl_doc"
-        ],
-        [
-          82,
-          false,
-          "decl_doc"
-        ],
-        [
-          84,
-          false,
-          "decl_doc"
-        ],
-        [
-          86,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          90,
-          false,
-          "decl_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          94,
-          false,
-          "decl_doc"
-        ],
-        [
-          96,
-          false,
-          "decl_doc"
-        ],
-        [
-          98,
-          false,
-          "decl_doc"
-        ],
-        [
-          100,
-          false,
-          "decl_doc"
-        ],
-        [
-          102,
-          false,
-          "mod_doc"
-        ],
-        [
-          165,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": {
-      "code_sha256": "918fa9f57b6794b14e5910d45767764dad0370dd63e3fc5a5e0477bb759584e4",
-      "code_lines": 462,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          76,
-          false,
-          "decl_doc"
-        ],
-        [
-          88,
-          false,
-          "decl_doc"
-        ],
-        [
-          105,
-          false,
-          "mod_doc"
-        ],
-        [
-          111,
-          false,
-          "decl_doc"
-        ],
-        [
-          137,
-          false,
-          "decl_doc"
-        ],
-        [
-          183,
-          false,
-          "mod_doc"
-        ],
-        [
-          379,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Verify.lean": {
-      "code_sha256": "d7308e33c5e015fe0c0fc93cb01693edcd5265d5b1e6cbcd61e9e9ee2dd61945",
-      "code_lines": 165,
-      "doc_slots": [
-        [
-          3,
-          false,
-          "mod_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    },
-    "GeneralizedQuadrangleC8Lift/Witnesses.lean": {
-      "code_sha256": "744422361bab816654516bb000f12c05f2c8aa416c75bdbe6c753a4a7c62f84f",
-      "code_lines": 334,
-      "doc_slots": [
-        [
-          2,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "mod_doc"
-        ],
-        [
-          5,
-          false,
-          "decl_doc"
-        ],
-        [
-          7,
-          false,
-          "decl_doc"
-        ],
-        [
-          15,
-          false,
-          "mod_doc"
-        ],
-        [
-          26,
-          false,
-          "decl_doc"
-        ],
-        [
-          37,
-          false,
-          "mod_doc"
-        ],
-        [
-          48,
-          false,
-          "decl_doc"
-        ],
-        [
-          59,
-          false,
-          "mod_doc"
-        ],
-        [
-          70,
-          false,
-          "decl_doc"
-        ],
-        [
-          81,
-          false,
-          "mod_doc"
-        ],
-        [
-          92,
-          false,
-          "decl_doc"
-        ],
-        [
-          103,
-          false,
-          "mod_doc"
-        ],
-        [
-          103,
-          false,
-          "decl_doc"
-        ],
-        [
-          126,
-          false,
-          "decl_doc"
-        ],
-        [
-          200,
-          false,
-          "decl_doc"
-        ],
-        [
-          210,
-          false,
-          "mod_doc"
-        ],
-        [
-          210,
-          false,
-          "decl_doc"
-        ],
-        [
-          245,
-          false,
-          "decl_doc"
-        ],
-        [
-          323,
-          false,
-          "decl_doc"
-        ]
-      ],
-      "has_guard_msgs": false,
-      "unclosed_comment": false,
-      "unclosed_string": false
-    }
-  },
-  "config_sha256": {
-    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
-    "lake-manifest.json": "3425008f3e4da02b108ea1c33a282f7ebd22ee453247f7098bb15e43072114bc",
-    "lakefile.toml": "67c8b1580dbd060b9e51f917a97fbb8fcd93fbd1051ad81eac2f5302e605ab1c"
-  },
-  "allow_native_decide": false,
-  "audit": {
-    "ok": true
-  },
-  "sanity": {
-    "ok": true,
-    "file": "Sanity.lean",
-    "spec_file": "Challenge.lean",
-    "theorems": [
-      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
-      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8",
-      "GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8",
-      "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.dL_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points",
-      "GeneralizedQuadrangleC8Lift.Sanity.det3_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.dP_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine",
-      "GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited",
-      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five",
-      "GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one",
-      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.hol4_example",
-      "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
-      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_example"
-    ],
-    "nonvacuous_witnesses": 16,
-    "positive_tests": 15,
-    "negative_tests": 14,
-    "errors": []
-  },
-  "declarations_verified": 162,
-  "axioms_stdout_sha256": "2809435f0f29f786c1d9bbf15fac3ba3f8adf0f8d0d9c2f768913445fe124122",
   "kernel_audit": {
     "ok": true,
     "theorem_types": {
@@ -1017,6 +233,7 @@
       "GeneralizedQuadrangleC8Lift.zmodClass_pos_inj": "∀ (q m : Nat) [inst : NeZero q] (hq : instLENat.le q (instHMul.hMul 3 m)) (b b' : ZMod q),   Eq (GeneralizedQuadrangleC8Lift.zmodClass q m hq b) (GeneralizedQuadrangleC8Lift.zmodClass q m hq b') →     Eq (GeneralizedQuadrangleC8Lift.zmodPos q b) (GeneralizedQuadrangleC8Lift.zmodPos q b') → Eq b b'",
       "GeneralizedQuadrangleC8Lift.zmod_five_cases": "∀ (x : ZMod 5), Or (Eq x 0) (Or (Eq x 1) (Or (Eq x 2) (Or (Eq x 3) (Eq x 4))))"
     },
+    "verify_axiom_queries_count": 162,
     "trusted_definition_surface": [
       "GeneralizedQuadrangleC8Lift.F25 (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F25.c0 (GeneralizedQuadrangleC8Lift.Witnesses)",
@@ -1076,8 +293,6 @@
       "GeneralizedQuadrangleC8Lift.F27.instInv (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F27.instMul (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F27.instNeg (GeneralizedQuadrangleC8Lift.Witnesses)",
-      "GeneralizedQuadrangleC8Lift.F27.instNeg._proof_1 (GeneralizedQuadrangleC8Lift.Witnesses)",
-      "GeneralizedQuadrangleC8Lift.F27.instNeg._proof_2 (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F27.instOne (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F27.instZero (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.F27.inv (GeneralizedQuadrangleC8Lift.Witnesses)",
@@ -1140,8 +355,11 @@
       "GeneralizedQuadrangleC8Lift.zmodPos (GeneralizedQuadrangleC8Lift.Witnesses)",
       "GeneralizedQuadrangleC8Lift.zmodPos._proof_2 (GeneralizedQuadrangleC8Lift.Witnesses)"
     ],
-    "custom_definition_count": 121,
+    "custom_definition_count": 119,
     "spec_comparator_checked": 33,
+    "spec_comparator_theorems_checked": 21,
+    "spec_comparator_definitions_checked": 12,
+    "spec_helpers_compared": [],
     "spec_mismatches": []
   },
   "kernel_fidelity": {
@@ -2032,6 +1250,789 @@
         "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example"
       ]
     }
+  },
+  "target": "GeneralizedQuadrangleC8Lift",
+  "spec_file": "Challenge.lean",
+  "sanity_file": "GeneralizedQuadrangleC8Lift/Sanity.lean",
+  "source_files": 12,
+  "sources_sha256": "5e2f86e3af9f5373eb5001fa390f4ee9f9861bd7d59a5ff08af8225e357600bf",
+  "per_file_sha256": {
+    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
+    "GeneralizedQuadrangleC8Lift/Basic.lean": "cda2e6e3b33acd128f3506f318af3fc3a06cad5bf1fe771c237ccb451d1f1fd6",
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": "868b9f8037047a5f4cc6116f01ae8d83434d041cdebd0917ffb7c2c2571f745d",
+    "GeneralizedQuadrangleC8Lift/Defs.lean": "abc428e422f91174c5a1b56e2aa7049a14002722881b9988c9ff2e3f0a01bf38",
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "228ac5096c8cc18bd39dd577e858a91fc67b9b3a0a335a7963d81ce39eef60a5",
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
+    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "8833fd0ab322c9df9b3f6a665afed5daa07c272e56ca8d9c036d4caea5cd0bab",
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": "579787946c166ea3c3c5f57884c6c445abfefb475d8254a3f1aae3c624373e88",
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
+    "GeneralizedQuadrangleC8Lift/Verify.lean": "c588b073ecbf305c89501e7c00fe1014c01e3d715a8aab10596f61fcd8f11318",
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "4e0c67314d9f2a46bd50cee4aaec9a47179ccaa7d140062a5412d0242449e4ce"
+  },
+  "inputs_sha256": {
+    "GeneralizedQuadrangleC8Lift/Verify.lean": "c588b073ecbf305c89501e7c00fe1014c01e3d715a8aab10596f61fcd8f11318",
+    "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
+    "GeneralizedQuadrangleC8Lift/Basic.lean": "cda2e6e3b33acd128f3506f318af3fc3a06cad5bf1fe771c237ccb451d1f1fd6",
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": "868b9f8037047a5f4cc6116f01ae8d83434d041cdebd0917ffb7c2c2571f745d",
+    "GeneralizedQuadrangleC8Lift/Defs.lean": "abc428e422f91174c5a1b56e2aa7049a14002722881b9988c9ff2e3f0a01bf38",
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": "228ac5096c8cc18bd39dd577e858a91fc67b9b3a0a335a7963d81ce39eef60a5",
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
+    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "8833fd0ab322c9df9b3f6a665afed5daa07c272e56ca8d9c036d4caea5cd0bab",
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": "579787946c166ea3c3c5f57884c6c445abfefb475d8254a3f1aae3c624373e88",
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": "4e0c67314d9f2a46bd50cee4aaec9a47179ccaa7d140062a5412d0242449e4ce",
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3425008f3e4da02b108ea1c33a282f7ebd22ee453247f7098bb15e43072114bc"
+  },
+  "per_file_code_signatures": {
+    "GeneralizedQuadrangleC8Lift.lean": {
+      "code_sha256": "8bf5c220051d9e8f9fcd71d4ed22ae05dde38fbe74992f02f2a8cbf2468bc14c",
+      "code_lines": 3,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Basic.lean": {
+      "code_sha256": "6ea3677d571c3c9ca9c39d6e846f49d8e0a47b028be0a8ace849a7ea697fa7a0",
+      "code_lines": 5,
+      "doc_slots": [
+        [
+          5,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Cycle.lean": {
+      "code_sha256": "6f11e2b30dd6ac00051f0880810f3e36791f9ab9de021804ee2072e75045fa39",
+      "code_lines": 149,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          32,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          77,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Defs.lean": {
+      "code_sha256": "dcb098ba09f85a1dc1d4cecf59676e2667e3dbd3a31e3bf1f90af5cc7d7e14d9",
+      "code_lines": 62,
+      "doc_slots": [
+        [
+          21,
+          false,
+          "mod_doc"
+        ],
+        [
+          23,
+          false,
+          "decl_doc"
+        ],
+        [
+          28,
+          false,
+          "decl_doc"
+        ],
+        [
+          33,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          43,
+          false,
+          "decl_doc"
+        ],
+        [
+          45,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ],
+        [
+          49,
+          false,
+          "decl_doc"
+        ],
+        [
+          51,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          55,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/PlOnly.lean": {
+      "code_sha256": "d0902d86dd4c2ec990c68ae6ca2fff6e828e7137569b5f83b038d9fba02c210c",
+      "code_lines": 226,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          85,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "decl_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          148,
+          false,
+          "decl_doc"
+        ],
+        [
+          164,
+          false,
+          "decl_doc"
+        ],
+        [
+          201,
+          false,
+          "decl_doc"
+        ],
+        [
+          208,
+          false,
+          "decl_doc"
+        ],
+        [
+          218,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/PlanarFive.lean": {
+      "code_sha256": "07be36a56ca6a5b167b107e2a5d8ac068c6cb27030b225919785906168ab21c2",
+      "code_lines": 51,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          19,
+          false,
+          "decl_doc"
+        ],
+        [
+          44,
+          false,
+          "decl_doc"
+        ],
+        [
+          47,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": {
+      "code_sha256": "73a90008c7ca603a4afadb2f05ab353da66aafc55b0146218a1937a24497aa84",
+      "code_lines": 1234,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ],
+        [
+          1065,
+          false,
+          "decl_doc"
+        ],
+        [
+          1222,
+          false,
+          "decl_doc"
+        ],
+        [
+          1227,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Quadrangle.lean": {
+      "code_sha256": "34bc2549b40f4fbf7ad021ee95b7c40ed22fc20e6a91af68753ee924e6a70fda",
+      "code_lines": 293,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          16,
+          false,
+          "decl_doc"
+        ],
+        [
+          24,
+          false,
+          "mod_doc"
+        ],
+        [
+          24,
+          false,
+          "decl_doc"
+        ],
+        [
+          65,
+          false,
+          "mod_doc"
+        ],
+        [
+          65,
+          false,
+          "decl_doc"
+        ],
+        [
+          66,
+          false,
+          "decl_doc"
+        ],
+        [
+          67,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          95,
+          false,
+          "decl_doc"
+        ],
+        [
+          117,
+          false,
+          "decl_doc"
+        ],
+        [
+          238,
+          false,
+          "mod_doc"
+        ],
+        [
+          238,
+          false,
+          "decl_doc"
+        ],
+        [
+          247,
+          false,
+          "mod_doc"
+        ],
+        [
+          247,
+          false,
+          "decl_doc"
+        ],
+        [
+          287,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Sanity.lean": {
+      "code_sha256": "b8c2959399aeec4ac84a41c845d4f0783b9172b897b4ca4f338dc1ecfd18116a",
+      "code_lines": 212,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          9,
+          false,
+          "decl_doc"
+        ],
+        [
+          22,
+          false,
+          "decl_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "decl_doc"
+        ],
+        [
+          41,
+          false,
+          "decl_doc"
+        ],
+        [
+          50,
+          false,
+          "decl_doc"
+        ],
+        [
+          53,
+          false,
+          "decl_doc"
+        ],
+        [
+          58,
+          false,
+          "decl_doc"
+        ],
+        [
+          63,
+          false,
+          "decl_doc"
+        ],
+        [
+          68,
+          false,
+          "decl_doc"
+        ],
+        [
+          74,
+          false,
+          "decl_doc"
+        ],
+        [
+          82,
+          false,
+          "decl_doc"
+        ],
+        [
+          84,
+          false,
+          "decl_doc"
+        ],
+        [
+          86,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          90,
+          false,
+          "decl_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          94,
+          false,
+          "decl_doc"
+        ],
+        [
+          96,
+          false,
+          "decl_doc"
+        ],
+        [
+          98,
+          false,
+          "decl_doc"
+        ],
+        [
+          100,
+          false,
+          "decl_doc"
+        ],
+        [
+          102,
+          false,
+          "mod_doc"
+        ],
+        [
+          165,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": {
+      "code_sha256": "918fa9f57b6794b14e5910d45767764dad0370dd63e3fc5a5e0477bb759584e4",
+      "code_lines": 462,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          76,
+          false,
+          "decl_doc"
+        ],
+        [
+          88,
+          false,
+          "decl_doc"
+        ],
+        [
+          105,
+          false,
+          "mod_doc"
+        ],
+        [
+          111,
+          false,
+          "decl_doc"
+        ],
+        [
+          137,
+          false,
+          "decl_doc"
+        ],
+        [
+          183,
+          false,
+          "mod_doc"
+        ],
+        [
+          379,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Verify.lean": {
+      "code_sha256": "d7308e33c5e015fe0c0fc93cb01693edcd5265d5b1e6cbcd61e9e9ee2dd61945",
+      "code_lines": 165,
+      "doc_slots": [
+        [
+          3,
+          false,
+          "mod_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    },
+    "GeneralizedQuadrangleC8Lift/Witnesses.lean": {
+      "code_sha256": "744422361bab816654516bb000f12c05f2c8aa416c75bdbe6c753a4a7c62f84f",
+      "code_lines": 334,
+      "doc_slots": [
+        [
+          2,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "mod_doc"
+        ],
+        [
+          5,
+          false,
+          "decl_doc"
+        ],
+        [
+          7,
+          false,
+          "decl_doc"
+        ],
+        [
+          15,
+          false,
+          "mod_doc"
+        ],
+        [
+          26,
+          false,
+          "decl_doc"
+        ],
+        [
+          37,
+          false,
+          "mod_doc"
+        ],
+        [
+          48,
+          false,
+          "decl_doc"
+        ],
+        [
+          59,
+          false,
+          "mod_doc"
+        ],
+        [
+          70,
+          false,
+          "decl_doc"
+        ],
+        [
+          81,
+          false,
+          "mod_doc"
+        ],
+        [
+          92,
+          false,
+          "decl_doc"
+        ],
+        [
+          103,
+          false,
+          "mod_doc"
+        ],
+        [
+          103,
+          false,
+          "decl_doc"
+        ],
+        [
+          126,
+          false,
+          "decl_doc"
+        ],
+        [
+          200,
+          false,
+          "decl_doc"
+        ],
+        [
+          210,
+          false,
+          "mod_doc"
+        ],
+        [
+          210,
+          false,
+          "decl_doc"
+        ],
+        [
+          245,
+          false,
+          "decl_doc"
+        ],
+        [
+          323,
+          false,
+          "decl_doc"
+        ]
+      ],
+      "has_guard_msgs": false,
+      "unclosed_comment": false,
+      "unclosed_string": false
+    }
+  },
+  "config_sha256": {
+    "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
+    "lake-manifest.json": "3425008f3e4da02b108ea1c33a282f7ebd22ee453247f7098bb15e43072114bc",
+    "lakefile.toml": "67c8b1580dbd060b9e51f917a97fbb8fcd93fbd1051ad81eac2f5302e605ab1c"
+  },
+  "allow_native_decide": false,
+  "audit": {
+    "ok": true
+  },
+  "sanity": {
+    "ok": true,
+    "file": "Sanity.lean",
+    "spec_file": "Challenge.lean",
+    "theorems": [
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_test",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Incident_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous_cited",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.isQuadraticFunction_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_zero_contains_C8",
+      "GeneralizedQuadrangleC8Lift.Sanity.isPlanar_sq_five",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_zero_contains_C8",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dL_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_bg4Incident_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_not_adj_points",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.bg4Graph_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.witness13_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isQuadraticFunction_affine",
+      "GeneralizedQuadrangleC8Lift.Sanity.det3_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.dP_ne_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_not_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous_cited",
+      "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_isPlanar_id_five",
+      "GeneralizedQuadrangleC8Lift.Sanity.not_planarFunctionsQuadratic_one",
+      "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_adj_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.hol4_example",
+      "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
+      "GeneralizedQuadrangleC8Lift.Sanity.q4Form_example"
+    ],
+    "nonvacuous_witnesses": 16,
+    "positive_tests": 15,
+    "negative_tests": 14,
+    "errors": []
   },
   "reader_copy_rewrites": {
     "lake-manifest.json": {

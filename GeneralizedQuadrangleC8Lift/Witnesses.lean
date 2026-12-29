@@ -200,7 +200,7 @@ instance : Mul F25 :=
 @[simp] theorem mul_c1 (x y : F25) :
     (x * y).c1 = x.c0 * y.c1 + x.c1 * y.c0 - x.c1 * y.c1 := rfl
 
-/-- Frobenius power `x²³ = x⁻¹` on `F₂₅` (with `0²³ = 0`). -/
+/-- Inversion by `x²³` on nonzero elements of `F₂₅`, extended by `0²³ = 0`. -/
 def inv (x : F25) : F25 :=
   let x2 := x * x
   let x4 := x2 * x2
@@ -351,7 +351,7 @@ instance : Mul F27 :=
     (x * y).c2 = x.c0 * y.c2 + x.c1 * y.c1 + x.c2 * y.c0 +
       (x.c1 * y.c2 + x.c2 * y.c1) + x.c2 * y.c2 := rfl
 
-/-- Frobenius power `x²⁵ = x⁻¹` on `F₂₇` (with `0²⁵ = 0`). -/
+/-- Inversion by `x²⁵` on nonzero elements of `F₂₇`, extended by `0²⁵ = 0`. -/
 def inv (x : F27) : F27 :=
   let x2 := x * x
   let x4 := x2 * x2

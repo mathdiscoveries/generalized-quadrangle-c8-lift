@@ -12,8 +12,9 @@ public import GeneralizedQuadrangleC8Lift.Cycle
 
 For `BΓ₄(F; f₂, f₃, f₄)` whose three functions depend on `p₁, l₁` only:
 
-* `c8_of_closed_walk_sep`: general closed-walk holonomy lifting criterion to an `8`-cycle
-  when the diagonal point and line pairs are separated by their first or any lifted coordinate.
+* Over a commutative ring, `c8_of_closed_walk_sep` gives an `8`-cycle if all three holonomies
+  vanish, `aᵢ ≠ aᵢ₊₁` and `bᵢ ≠ bᵢ₊₁` hold cyclically for the point and line first coordinates,
+  and each diagonal pair differs in its first coordinate or one of the three lifted coordinates.
 * `plOnly_contains_C8_of_ringChar_two`: over a finite field of characteristic `2` with at
   least four elements the graph always contains an `8`-cycle. If some column difference
   `x ↦ f(x, b) - f(x, b')` takes two values at `a, a'`, the walk `a, a', a, a'` on the lines
@@ -142,8 +143,8 @@ theorem c8_of_constant_columns (G₂ G₃ G₄ : F → F → F)
     (hol G₄ hc₄) h01 h12 h23 h03.symm h01 h12 h23 h03.symm (Or.inl h02) (Or.inl h13)
     (Or.inl h02) (Or.inl h13)
 
-/-- A column difference taking two values at `a, a'` separates both diagonal pairs of the
-walk `a, a', a, a'` on the lines `b, b', b, b'`. -/
+/-- A column difference taking distinct values at `a, a'` separates all four diagonal pairs
+of the walk `a, a', a, a'` on the lines `b, b', b, b'`. -/
 theorem sep_of_column_ne (G : F → F → F) {a a' b b' : F}
     (h : G a b - G a b' ≠ G a' b - G a' b') :
     dP G a a' a b b' ≠ 0 ∧ dP G a' a a' b' b ≠ 0 ∧ dL G a' a b b' b ≠ 0 ∧
@@ -197,9 +198,10 @@ section Field
 
 variable {F : Type*} [Field F]
 
-/-- A function `g` with `g a ≠ g a'` separates both diagonal pairs of the walk
-`a, a', a, a'` on the lines `0, 1, 0, -1` for the coordinate `g(p₁) l₁`; for the pair of
-lines `1, -1` this needs `1 ≠ -1` or, in characteristic `2`, the coordinate. -/
+/-- When `g a ≠ g a'`, all four diagonal separation tests hold for the walk
+`a, a', a, a'` on the lines `0, 1, 0, -1`. The lifted coordinate `g(p₁) l₁` separates both
+point pairs and the lines with first coordinate `0`. The other lines differ in their first
+coordinates `1, -1` or, in characteristic `2`, in the lifted coordinate. -/
 theorem linear_sep (g : F → F) {a a' : F} (h : g a ≠ g a') :
     dP (fun x l => g x * l) a a' a 0 1 ≠ 0 ∧ dP (fun x l => g x * l) a' a a' 1 0 ≠ 0 ∧
       dL (fun x l => g x * l) a' a 0 1 0 ≠ 0 ∧

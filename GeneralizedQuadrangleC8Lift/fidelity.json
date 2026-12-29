@@ -1,346 +1,305 @@
 {
   "schema_version": 2,
-  "target": "GeneralizedQuadrangleC8Lift",
-  "spec_module": "Challenge",
-  "spec_sha256": "caa1de71da791c80e5720703ae8a0a15c0c4c0ef9a5069b10868a286cc34346d",
-  "sources_sha256": "0914a5f5bd5b19c9faf06fe219a04a7eb210698f979a6eb3fc7c580bbf51ccbb",
-  "external_hypotheses": [],
-  "open_problems": [],
-  "footgun_signoffs": [
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "GeneralizedQuadrangleC8Lift.det3",
-      "line": 89,
-      "justification": "Every subtraction in (u j - u i) * (v k - v i) - (u k - u i) * (v j - v i) acts on values of u v : Fin m -> F with [CommRing F], so it is ring subtraction in F. The Fin m indices are only arguments and are never subtracted. There is no Nat subtraction.",
-      "disposition": "false_positive"
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "GeneralizedQuadrangleC8Lift.q4Form",
-      "line": 97,
-      "justification": "The terms (u i0 - u i1), (u i1 - u i2) and (u i2 - u i3), and the negations -(det3 ...) defining w1 and w3, are ring operations in the commutative ring F. No Nat term is subtracted.",
-      "disposition": "false_positive"
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
-      "line": 104,
-      "justification": "g a b - g a b' is subtraction in ZMod p, which has Mathlib's CommRing instance for every p : Nat (ZMod 0 = Int). The kernel type shows instHSub.hSub at ZMod p, inside IsPlanar [Ring R] with R = ZMod p.",
-      "disposition": "false_positive"
-    },
-    {
-      "kind": "nat_truncating_sub",
-      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
-      "line": 111,
-      "justification": "g a b - g a b' is subtraction in ZMod p, a commutative ring for every p. It appears inside IsQuadraticFunction [Ring R] with R = ZMod p, and the kernel type shows instHSub.hSub at ZMod p.",
-      "disposition": "false_positive"
-    }
-  ],
-  "definitions_audited": [
-    {
-      "name": "GeneralizedQuadrangleC8Lift.bg4Incident",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.bg4Graph",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.quadrangleLift",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.IsPlanar",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.IsQuadraticFunction",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.PlanarFunctionsQuadratic",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.hol4",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.dP",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.dL",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.det3",
-      "fidelity": "exact"
-    },
-    {
-      "name": "GeneralizedQuadrangleC8Lift.q4Form",
-      "fidelity": "exact"
-    }
-  ],
+  "discipline": "pure-math",
+  "sources_sha256": "5e2f86e3af9f5373eb5001fa390f4ee9f9861bd7d59a5ff08af8225e357600bf",
+  "scope": {
+    "axiom_reports": 162,
+    "compared_theorems": 21,
+    "supporting": 141,
+    "note": "GeneralizedQuadrangleC8Lift/Verify.lean runs #print axioms on 162 declarations: the 21 library theorems that prove the statements compared in Challenge.lean and 141 other declarations. Verify.lean queries no other declaration, and a program wrote these counts from Lean's own list after the audit."
+  },
   "claims": [
     {
       "claim_id": "C1.step1",
+      "id": "C1.step1",
+      "is_main": false,
       "informal_statement": "Step 1. If a column difference a -> g(a, b) - g(a, b') with b != b' is not planar over F_p, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "lean_statement_sha256": "4261da9b916d8197682ee2e78fc8c5d5e2a63f59321aec1ed4dbc9e19824d4d4",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "4261da9b916d8197682ee2e78fc8c5d5e2a63f59321aec1ed4dbc9e19824d4d4",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
+      "justification": "The only numerical hypothesis is primality, so 2 and 3 are included. For any distinct columns Lean negates IsPlanar on their ordered difference. A collision for a nonzero shift gives an injective cycle in quadrangleLift p g with third equation p₁l₁²."
     },
     {
       "claim_id": "C1.step3",
+      "id": "C1.step3",
+      "is_main": false,
       "informal_statement": "Step 3. For prime p >= 5, if every column difference a -> g(a, b) - g(a, b') (b != b') is a quadratic function, then BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "lean_statement_sha256": "600ba0eb8d389d6c5de88b6bc14c0feaaa42de03898feba1542ef168e6a57e8d",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "600ba0eb8d389d6c5de88b6bc14c0feaaa42de03898feba1542ef168e6a57e8d",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
+      "justification": "For prime p ≥ 5 the quantifier over distinct columns encloses IsQuadraticFunction, allowing a different coefficient triple for each pair with nonzero leading coefficient. The resulting copy is in the specified lift for arbitrary g."
     },
     {
       "claim_id": "C1.main",
-      "informal_statement": "For every prime $p \\ge 5$ satisfying `PlanarFunctionsQuadratic p` and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "id": "C1.main",
+      "is_main": true,
+      "informal_statement": "For every prime $p \\ge 5$\n  satisfying `PlanarFunctionsQuadratic p` and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$,\n  $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1))$ contains an $8$-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
+      "lean_statement_sha256": "61d0b47f75fe78637de8d553e0f46694278040f5613a79f0a20371aec8175ad8",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "61d0b47f75fe78637de8d553e0f46694278040f5613a79f0a20371aec8175ad8",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
+      "justification": "Lean proves this conditional statement only under PlanarFunctionsQuadratic p, the planar-function theorem of Gluck, Hiramine and Rónyai–Szőnyi. For prime p ≥ 5 it splits on planarity of all column differences and obtains a cycle for every g. The separate theorem planarFunctionsQuadratic_all_odd_prime supplies the premise."
     },
     {
       "claim_id": "C1.iso",
+      "id": "C1.iso",
+      "is_main": false,
       "informal_statement": "For every p in N and g : (Z/pZ)^2 -> Z/pZ, BGamma_4(Z/pZ; p_1 l_1, p_1 l_2, g(p_1, l_1)) is isomorphic to BGamma_4(Z/pZ; p_1 l_1, p_1 l_1^2, g(l_1, p_1)).",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
+      "lean_statement_sha256": "4365ca5ae9db358128a3e55c3cf8c50ce59df7c5158dbb2cdbe6d6ca2e5eec50",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "4365ca5ae9db358128a3e55c3cf8c50ce59df7c5158dbb2cdbe6d6ca2e5eec50",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "Nonempty (SimpleGraph.Iso …) asserts existence of the graph isomorphism for every natural modulus, including zero. The equivalence swaps parts and adjusts the third coordinate by p₁p₂, giving the squared line term and the transposed g in the target."
     },
     {
       "claim_id": "C1.biaffine",
-      "informal_statement": "For every prime $p \\ge 5$ satisfying `PlanarFunctionsQuadratic p` and every $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$, $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle.",
+      "id": "C1.biaffine",
+      "is_main": true,
+      "informal_statement": "For every prime\n  $p \\ge 5$ satisfying `PlanarFunctionsQuadratic p` and every\n  $g : \\mathbb{F}_p^2 \\to \\mathbb{F}_p$,\n  $B\\Gamma_4(\\mathbb{F}_p; p_1 l_1, p_1 l_2, g(p_1, l_1))$ contains an $8$-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
+      "lean_statement_sha256": "ed0293529c82f3b0781c0f81bd01c4db06f7dc973b9fd0da9f620530af5005d9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "ed0293529c82f3b0781c0f81bd01c4db06f7dc973b9fd0da9f620530af5005d9",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
+      "justification": "Lean proves this conditional statement only under PlanarFunctionsQuadratic p, the planar-function theorem of Gluck, Hiramine and Rónyai–Szőnyi. For prime p ≥ 5 the inverse isomorphism transfers a copy for the transposed function to the graph with third equation p₁l₂. The classification is proved separately by planarFunctionsQuadratic_all_odd_prime."
     },
     {
       "claim_id": "C1.planar5",
-      "informal_statement": "Every planar function $\\mathbb{F}_5 \\to \\mathbb{F}_5$ is quadratic (`PlanarFunctionsQuadratic 5`, unconditional).",
+      "id": "C1.planar5",
+      "is_main": false,
+      "informal_statement": "Every planar function\n  $\\mathbb{F}_5 \\to \\mathbb{F}_5$ is quadratic (`PlanarFunctionsQuadratic 5`, unconditional).",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
+      "lean_statement_sha256": "af01aec0584d789634af22572f043b07f16ed55a5bf875aa581a86caab87979c",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "af01aec0584d789634af22572f043b07f16ed55a5bf875aa581a86caab87979c",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
+      "justification": "Unfolding PlanarFunctionsQuadratic 5 quantifies over all self-maps of ZMod 5 and every nonzero shift in IsPlanar. Normalizing at 0 and 1 and applying nf5_check yields a quadratic representation with nonzero leading coefficient without a classification hypothesis."
     },
     {
       "claim_id": "C1.p5",
+      "id": "C1.p5",
+      "is_main": true,
       "informal_statement": "Prime-field quadrangle-lift obstruction at p = 5, unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
+      "lean_statement_sha256": "f31dcdf3eaa2a332e0ba819dd95071efe8175fd03dda806ea65b1b92086d00d9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "f31dcdf3eaa2a332e0ba819dd95071efe8175fd03dda806ea65b1b92086d00d9",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "The sole input is an arbitrary binary function on ZMod 5. Lean supplies primality, the inclusive bound and planarFunctionsQuadratic_five internally to obtain a copy in the p₁l₁² model."
     },
     {
       "claim_id": "C1.biaffine5",
+      "id": "C1.biaffine5",
+      "is_main": true,
       "informal_statement": "Prime-field quadrangle-lift obstruction for the biaffine part of W(5), unconditionally: for every g : F_5^2 -> F_5, BGamma_4(F_5; p_1 l_1, p_1 l_2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
+      "lean_statement_sha256": "524793e0ac46535c5de3ad4aea0afac777aeab44e410b539d2c33e80ef9462ea",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "524793e0ac46535c5de3ad4aea0afac777aeab44e410b539d2c33e80ef9462ea",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "At modulus five the proof supplies planarFunctionsQuadratic_five to the biaffine result. Every binary g is allowed and the third equation still uses the second line coordinate."
     },
     {
       "claim_id": "C1.planar_all",
-      "informal_statement": "For every odd prime $p \\ge 3$, every planar function $\\mathbb{F}_p \\to \\mathbb{F}_p$ is quadratic (`PlanarFunctionsQuadratic p`, unconditional).",
+      "id": "C1.planar_all",
+      "is_main": true,
+      "informal_statement": "For every odd\n  prime $p \\ge 3$, every planar function $\\mathbb{F}_p \\to \\mathbb{F}_p$ is quadratic\n  (`PlanarFunctionsQuadratic p`, unconditional).",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
+      "lean_statement_sha256": "bc8f914e5e2bf36fc000893aeb22296df2c95ad063daed40dbc8b3f46b6e21b0",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "bc8f914e5e2bf36fc000893aeb22296df2c95ad063daed40dbc8b3f46b6e21b0",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous",
+      "justification": "Primality and 3 ≤ p describe exactly the odd primes. The proof interpolates an arbitrary planar map, forces degree two and takes its coefficients with a nonzero leading term. The argument includes p = 3 and assumes no classification result."
     },
     {
       "claim_id": "C1.main_uncond",
+      "id": "C1.main_uncond",
+      "is_main": true,
       "informal_statement": "Prime-field quadrangle-lift obstruction, unconditionally for every prime p >= 5: for every g : F_p^2 -> F_p, BGamma_4(F_p; p_1 l_1, p_1 l_1^2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
+      "lean_statement_sha256": "7af9763afc84707a04191bf08d159cac3cc437e0d0b4751f852a04510ed87d05",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "7af9763afc84707a04191bf08d159cac3cc437e0d0b4751f852a04510ed87d05",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous",
+      "justification": "For every prime p ≥ 5 Lean obtains PlanarFunctionsQuadratic p from planarFunctionsQuadratic_all_odd_prime at that p. Only primality and the size bound constrain p, and the p₁l₁² graph contains a copy for every g."
     },
     {
       "claim_id": "C1.biaffine_uncond",
+      "id": "C1.biaffine_uncond",
+      "is_main": true,
       "informal_statement": "Prime-field quadrangle-lift obstruction for the biaffine part of W(p), unconditionally for every prime p >= 5: for every g : F_p^2 -> F_p, BGamma_4(F_p; p_1 l_1, p_1 l_2, g(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional",
+      "lean_statement_sha256": "2e08d4f73396019907bc440c50ceb8cc23b25dd81e678c82544e168db2961067",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "2e08d4f73396019907bc440c50ceb8cc23b25dd81e678c82544e168db2961067",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous",
+      "justification": "The proof applies biaffineQuadrangleLift_contains_C8 with planarFunctionsQuadratic_all_odd_prime supplied internally. Its statement covers every prime p ≥ 5 and every binary g in the p₁l₂ model without a classification premise."
     },
     {
       "claim_id": "C2.lift",
+      "id": "C2.lift",
+      "is_main": false,
       "informal_statement": "Closed-walk holonomy C_8-containment criterion: over any commutative ring F, if coordinates a_0, ..., a_3, b_0, ..., b_3 satisfy vanishing holonomy in all three coordinates, distinct consecutive point and line first coordinates, and diagonal-pair separation by first coordinate or nonzero dP/dL displacement in at least one of G_2, G_3, G_4, then BGamma_4(F; G_2(p_1, l_1), G_3(p_1, l_1), G_4(p_1, l_1)) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
+      "lean_statement_sha256": "b740239a375dfbe7ba4836c1ca430bcb2b7b257552f88955a5817a9ab5cc34e4",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "b740239a375dfbe7ba4836c1ca430bcb2b7b257552f88955a5817a9ab5cc34e4",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
+      "justification": "Supplying the eight coordinates and their hypotheses is equivalent to eliminating the stated existential because the graph in the result is independent of them. Lean checks all three holonomies, cyclic consecutive inequalities and four separate disjunctions. Each diagonal may use any of the three displacements of the appropriate type over a commutative ring."
     },
     {
       "claim_id": "C2.char2",
+      "id": "C2.char2",
+      "is_main": false,
       "informal_statement": "Characteristic-2 (p_1, l_1)-only C_8-containment: over any finite field F of characteristic 2 with |F| >= 4, every (p_1, l_1)-only BGamma_4(F; f_2, f_3, f_4) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
+      "lean_statement_sha256": "c72214dea4302766a21d3c204f125b1ca309a1db8f04e4909f567f0eaa22ab33",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "c72214dea4302766a21d3c204f125b1ca309a1db8f04e4909f567f0eaa22ab33",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
+      "justification": "Field, Fintype, ringChar F = 2 and 4 ≤ Fintype.card F impose exactly the stated field conditions. The three arbitrary binary maps ignore later coordinates and Lean proves containment, including at order four."
     },
     {
       "claim_id": "C2.wenger",
+      "id": "C2.wenger",
+      "is_main": false,
       "informal_statement": "Generalized Wenger C_8-containment: over any finite field F with |F| >= 4, every generalized Wenger graph BGamma_4(F; g_2(p_1) l_1, g_3(p_1) l_1, g_4(p_1) l_1) contains an 8-cycle.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
+      "lean_statement_sha256": "600bd93d161182bb7d98cc351e3a878a64bdfd4640b41227c6452309d0114b33",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "600bd93d161182bb7d98cc351e3a878a64bdfd4640b41227c6452309d0114b33",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
+      "justification": "Every finite field of size at least four is allowed, with no characteristic condition. Each right-hand side multiplies the corresponding arbitrary unary function of the first point coordinate by the first line coordinate."
     },
     {
       "claim_id": "C3.blowup",
+      "id": "C3.blowup",
+      "is_main": false,
       "informal_statement": "Twin blow-up C_8-freeness criterion: over any field F with char(F) != 2, if a class map c : F -> Fin m has fibres of size at most 3 and (u, v) : Fin m -> F^2 satisfies u injective, no three points collinear (det3 != 0), and q4Form != 0 on all distinct quadruples in all three cyclic orders, then BGamma_4(F; p_1 u(c l_1), p_1 v(c l_1), p_1^2 u(c l_1)) is C_8-free.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
+      "lean_statement_sha256": "4d7f640f72bb082a367bec98bf1a965662482cc2c52312682a581625b34c03bc",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": false,
-      "role": "auxiliary",
-      "lean_statement_sha256": "4d7f640f72bb082a367bec98bf1a965662482cc2c52312682a581625b34c03bc",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
+      "justification": "The typed hypothesis (2 : F) ≠ 0 excludes characteristic two. The implication hfib is joint injectivity of class and slot. Ordered pairs enforce distinct u values, sorted triples test det3, and sorted quadruples test q4Form in exactly the three stated orders. Lean negates containment for the displayed u, v and square-weighted u equations."
     },
     {
       "claim_id": "C3.q13",
+      "id": "C3.q13",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 13: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_13.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_13",
+      "lean_statement_sha256": "fe26d525658dc1e55def7763858edfb8f8579439a8919a49c7bc1ee976802423",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "fe26d525658dc1e55def7763858edfb8f8579439a8919a49c7bc1ee976802423",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "The proof takes the functions from u13 and v13 on five classes of ZMod 13. The joint slot injection and the verified table conditions give absence of a copy for this triple of binary functions."
     },
     {
       "claim_id": "C3.q17",
+      "id": "C3.q17",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 17: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_17.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_17",
+      "lean_statement_sha256": "5071eed4ed5187606a6fc46e0f95b116c1bfffba0a8e921661b61e3cac4bd3a5",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "5071eed4ed5187606a6fc46e0f95b116c1bfffba0a8e921661b61e3cac4bd3a5",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "For ZMod 17 the six-class u17 and v17 tables yield three binary maps. The proof applies the twin blow-up criterion with the verified conditions at 17 to exclude every copy."
     },
     {
       "claim_id": "C3.q19",
+      "id": "C3.q19",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 19: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_19.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_19",
+      "lean_statement_sha256": "dd740ad88059c40bfc8ea601217ee4ada2be860d79f6fbc91655153729bfdac8",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "dd740ad88059c40bfc8ea601217ee4ada2be860d79f6fbc91655153729bfdac8",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "Lean exhibits the maps from u19 and v19 with seven classes of residues modulo 19. The first and last maps use the same u19 value with factors p₁ and p₁², and the resulting graph has no copy."
     },
     {
       "claim_id": "C3.q23",
+      "id": "C3.q23",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 23: there exists a C_8-free (p_1, l_1)-only BGamma_4 over F_23.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_23",
+      "lean_statement_sha256": "cd72c288da478d95dc6f1353f8c2b702379543f25bebb13b48a10e7f170c30d9",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "cd72c288da478d95dc6f1353f8c2b702379543f25bebb13b48a10e7f170c30d9",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": null
+      "witness_coverage": "inapplicable",
+      "justification": "The eight-class construction on ZMod 23 uses u23 and v23 and the checked three orders in q4Form_23. The result asserts existence of three first-coordinate maps whose graph excludes a copy."
     },
     {
       "claim_id": "C3.q25",
+      "id": "C3.q25",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 25: over every finite field of order 25, there exists a C_8-free (p_1, l_1)-only BGamma_4.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
+      "lean_statement_sha256": "0961c88106fe39f2af270d99a66dc08589b984983ffb143f069fd9a8f833dbaf",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "0961c88106fe39f2af270d99a66dc08589b984983ffb143f069fd9a8f833dbaf",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
+      "justification": "The quantifier over fields of cardinality 25 precedes the three existential maps. Lean transports the nine-class F25 construction by a field equivalence and pulls any putative cycle back to contradict F25.not_c8."
     },
     {
       "claim_id": "C3.q27",
+      "id": "C3.q27",
+      "is_main": true,
       "informal_statement": "Explicit C_8-free (p_1, l_1)-only BGamma_4 witness at q = 27: over every finite field of order 27, there exists a C_8-free (p_1, l_1)-only BGamma_4.",
       "lean_theorem": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
+      "lean_statement_sha256": "7fae1ff134f88d3506578ad7571889fe0a0ba34054d6d01462339b1891139625",
       "fidelity": "exact",
       "counts_as_lean": true,
-      "is_main": true,
-      "role": "main",
-      "lean_statement_sha256": "7fae1ff134f88d3506578ad7571889fe0a0ba34054d6d01462339b1891139625",
-      "cited_external_hypotheses": [],
-      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous"
+      "witness_coverage": "required",
+      "nonvacuous_witness": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
+      "justification": "For each finite field of cardinality 27 the proof transports the three binary maps from the nine-class F27 model. The induced graph isomorphism would carry a copy back to the model, contradicting F27.not_c8."
+    }
+  ],
+  "footgun_signoffs": [
+    {
+      "declaration": "GeneralizedQuadrangleC8Lift.det3",
+      "kind": "nat_truncating_sub",
+      "justification": "The indices belong to Fin m. Both coordinate differences and the subtraction of products are in the commutative ring F, where subtraction uses additive inverses."
+    },
+    {
+      "declaration": "GeneralizedQuadrangleC8Lift.q4Form",
+      "kind": "nat_truncating_sub",
+      "justification": "The terms u i₀, u i₁, u i₂ and u i₃ all lie in F. Their successive differences and the signed determinant weights use ring operations, with no subtraction of natural indices."
+    },
+    {
+      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
+      "kind": "nat_truncating_sub",
+      "justification": "The codomain of g is ZMod p, so the difference at the supplied column pair is a residue class computed by ring subtraction. There is no truncation at zero."
+    },
+    {
+      "declaration": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
+      "kind": "nat_truncating_sub",
+      "justification": "For every distinct pair the expression inside IsQuadraticFunction subtracts two values of g in ZMod p. The natural modulus p indexes the ring and is never an operand of this difference."
     }
   ],
   "verdict": "PASS",
   "blocking_reds": 0,
-  "shipped_source_files": 12
+  "external_hypotheses": [],
+  "open_problems": []
 }

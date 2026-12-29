@@ -16,10 +16,9 @@ public import GeneralizedQuadrangleC8Lift.Defs
   to `v (i + 1)` (indices mod `8`) give a copy of `C₈`.
 * `bg4_c8_of_points_lines`: four distinct points and four distinct lines, alternately
   incident, give a copy of `C₈` in `BΓ₄`.
-* `c8_of_closed_walk`: for a `BΓ₄` whose three functions depend on `p₁, l₁` only, a closed
-  walk with point first coordinates `a₀, …, a₃` and line first coordinates `b₀, …, b₃`
-  whose holonomy `hol4` vanishes in all three coordinates lifts to an `8`-cycle, as soon
-  as the eight lifted vertices are distinct (sufficient conditions are hypotheses).
+* For functions of `p₁, l₁` alone over a commutative ring, `c8_of_closed_walk` gives an
+  `8`-cycle if all three holonomies vanish, `aᵢ ≠ aᵢ₊₁` and `bᵢ ≠ bᵢ₊₁` hold cyclically for
+  the point and line first coordinates, and each diagonal pair differs in coordinate one or two.
 
 Generated and checked by AI systems.
 -/

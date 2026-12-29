@@ -23,7 +23,8 @@ unconditionally in Lean at `p = 5` in `PlanarFive.lean`).
 * Step 3, `quadrangleLift_contains_C8_of_quadratic`: if every column difference is a
   quadratic function, write `g(a, b) = g(a, 0) + A(b)a² + B(b)a + C(b)` with `A` injective
   and close a walk on the four lines `0, 1, 2, x`; the holonomy is
-  `2a₀tS_A + t²R + tS_B`. Case A: some third divided difference `S_A ≠ 0`, solve for `a₀`.
+  `2a₀tS_A + t²R + tS_B`. In Case A, the scaled third divided difference
+  `S_A = 2x(x−1)(x−2) A[0,1,2,x]` is nonzero for some `x ∉ {0, 1, 2}`, so we solve for `a₀`.
   Case B: `A` is linear; then `x = 3` with `t = S_B / (24 (A 1 - A 0))` if `S_B ≠ 0`, and
   the reordered walk on the lines `0, 1, 3, 2` (holonomy identically zero) if `S_B = 0`.
 
@@ -124,8 +125,9 @@ def mw₁ {F : Type*} [CommRing F] (x : F) : F := 2 * x * (x - 2)
 /-- Third weight of the main walk. -/
 def mw₂ {F : Type*} [CommRing F] (x : F) : F := -(x * (x - 1))
 
-/-- The main walk on the lines `0, 1, 2, x` (in this order), starting at `a₀` with step
-`t`, lifts to an `8`-cycle when its fourth-coordinate holonomy vanishes. -/
+/-- For an odd prime `p`, `x ∉ {0, 1, 2}` and `t ≠ 0`, the main walk on the lines
+`0, 1, 2, x` starting at `a₀` with step `t` lifts to an `8`-cycle when its fourth-coordinate
+holonomy vanishes. -/
 theorem quadrangleLift_c8_of_main {p : ℕ} (hp : p.Prime) (g : ZMod p → ZMod p → ZMod p)
     (x a₀ t : ZMod p) (h2 : (2 : ZMod p) ≠ 0) (hx0 : x ≠ 0) (hx1 : x ≠ 1) (hx2 : x ≠ 2)
     (ht : t ≠ 0)
@@ -222,7 +224,7 @@ theorem quadrangleLift_contains_C8_of_quadratic (p : ℕ) (hp : p.Prime) (h5 : 5
       hdec b₂ a₂ + hdec b₃ a₀ - hdec b₃ a₃
   by_cases hA : ∃ x : ZMod p, x ≠ 0 ∧ x ≠ 1 ∧ x ≠ 2 ∧
       mw₀ x * A 0 + mw₁ x * A 1 + mw₂ x * A 2 + 2 * A x ≠ 0
-  · -- Case A: a nonzero third divided difference of `A`
+  · -- Case A: a nonzero scaled third divided difference of `A`
     obtain ⟨x, hx0, hx1, hx2, hS⟩ := hA
     obtain ⟨S, hSdef⟩ : ∃ S : ZMod p,
         S = mw₀ x * A 0 + mw₁ x * A 1 + mw₂ x * A 2 + 2 * A x := ⟨_, rfl⟩
