@@ -5,7 +5,7 @@
       "orcid": "0000-0001-6221-9014"
     }
   ],
-  "title": "No C8-Free (p_1, l_1)-Lift of the Biaffine Part of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}",
+  "title": "No C8-Free (p_1,l_1)-Lift of W(p) for Prime p >= 5 (DS28 Prob. 11)",
   "description": "Lean 4 + Mathlib formalization (generalized-quadrangle-c8-lift; 21 compared theorems; zero remaining external hypotheses; zero sorry in Solution.lean and the audited library, zero native_decide, standard axioms only; Challenge.lean holds the 21 intentional Palomar Comparator sorry placeholders). Generated and checked by AI systems. No human mathematician has yet refereed the proof.",
   "upload_type": "software",
   "access_right": "open",

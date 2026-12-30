@@ -779,7 +779,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_unconditional",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, 5 <= p, arbitrary g : ZMod p -> ZMod p -> ZMod p; unconditional in pure-kernel Lean 4.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_unconditional_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -789,7 +789,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8_unconditional",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, 5 <= p, arbitrary g : ZMod p -> ZMod p -> ZMod p; unconditional in pure-kernel Lean 4.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_unconditional_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -799,7 +799,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_all_odd_prime",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, 3 <= p; unconditional pure-kernel cyclotomic proof in Z[X]/(Phi_p(X)).",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_all_odd_prime_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -809,7 +809,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.c8_of_closed_walk_sep",
       "applicability": "instantiable",
       "assumptions_plain": "Commutative ring F, binary G2, G3, G4, and a0..a3, b0..b3 with three vanishing holonomies, distinct cyclic neighbors, and each opposite pair separated in first coordinate or dP/dL for some coordinate.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.c8_of_closed_walk_sep_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -819,7 +819,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_iso",
       "applicability": "instantiable",
       "assumptions_plain": "Arbitrary p in N and g : (Z/pZ)^2 -> Z/pZ; explicit vertex bijection.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_iso_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -829,7 +829,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_not_planar",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, g : ZMod p -> ZMod p -> ZMod p, b != b' in ZMod p such that a -> g a b - g a b' is not planar.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_not_planar_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -839,7 +839,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.planarFunctionsQuadratic_five",
       "applicability": "instantiable",
       "assumptions_plain": "Closed statement PlanarFunctionsQuadratic 5 (no extra hypotheses; 125-triple kernel check).",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.planarFunctionsQuadratic_five_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -849,7 +849,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8_of_quadratic",
       "applicability": "instantiable",
       "assumptions_plain": "p prime with 5 <= p, every column difference b != b' is quadratic on ZMod p.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_of_quadratic_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -859,7 +859,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, 5 <= p, explicit premise PlanarFunctionsQuadratic p, arbitrary g : ZMod p -> ZMod p -> ZMod p.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -869,7 +869,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "p prime, 5 <= p, explicit premise PlanarFunctionsQuadratic p, arbitrary g : ZMod p -> ZMod p -> ZMod p.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -879,7 +879,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.quadrangleLift_five_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "Arbitrary g : ZMod 5 -> ZMod 5 -> ZMod 5; unconditional in kernel via 125-triple PlanarFunctionsQuadratic 5 enumeration.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.quadrangleLift_five_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -889,7 +889,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.biaffineQuadrangleLift_five_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "Arbitrary g : ZMod 5 -> ZMod 5 -> ZMod 5; unconditional in kernel via biaffine isomorphism and p = 5 planar check.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.biaffineQuadrangleLift_five_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -899,7 +899,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.plOnly_contains_C8_of_ringChar_two",
       "applicability": "instantiable",
       "assumptions_plain": "Finite field F with ringChar F = 2 and |F| >= 4; arbitrary f2, f3, f4 : F -> F -> F.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.plOnly_contains_C8_of_ringChar_two_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -909,7 +909,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.wengerType_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "Finite field F with |F| >= 4; arbitrary g2, g3, g4 : F -> F.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.wengerType_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -919,7 +919,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.twinBlowup_not_contains_C8",
       "applicability": "instantiable",
       "assumptions_plain": "Field F with char != 2, class map with fibres <= 3, distinct u_i, nonvanishing det_3 and q4Form.",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.twinBlowup_not_contains_C8_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -969,7 +969,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_25",
       "applicability": "instantiable",
       "assumptions_plain": "Any finite field F with |F| = 25; proved via F_5[t]/(t^2 + t + 1).",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_25_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""
@@ -979,7 +979,7 @@
       "decl": "GeneralizedQuadrangleC8Lift.exists_c8_free_plOnly_27",
       "applicability": "instantiable",
       "assumptions_plain": "Any finite field F with |F| = 27; proved via F_3[t]/(t^3 + 2t^2 + 1).",
-      "witness_status": "pending_replay",
+      "witness_status": "verified",
       "witness_decl": "GeneralizedQuadrangleC8Lift.Sanity.exists_c8_free_plOnly_27_nonvacuous",
       "carrier_status": "n/a",
       "carrier_witness_decl": ""

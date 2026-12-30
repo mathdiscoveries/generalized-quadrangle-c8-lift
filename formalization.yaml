@@ -2,7 +2,7 @@
 version: "v0.4"
 
 project:
-  name: "No C8-Free (p_1, l_1)-Lift of the Biaffine Part of Generalized Quadrangle W(p) for Any Prime p >= 5, Plus C8-Free BGamma_4 Graphs at q in {13, 17, 19, 23, 25, 27}"
+  name: "No C8-Free (p_1,l_1)-Lift of W(p) for Prime p >= 5 (DS28 Prob. 11)"
   description: >-
     For an additive structure F, the bipartite graph BGamma_4(F; f_2, f_3, f_4) on F^4 + F^4
     has incidence p_2 + l_2 = f_2(p_1, l_1), p_3 + l_3 = f_3(p_1, l_1, p_2, l_2), and
@@ -28,7 +28,7 @@ classification:
   msc2020: ["05C35", "05C38", "51E12", "11T06"]
 
 sources:
-  - title: 'Eight-Cycles in $(p_1, l_1)$-Lifts of $W(p)$ for Primes $p \ge 5$ and $C_8$-Free $B\Gamma_4$ Graphs up to $q = 27$'
+  - title: "No C8-Free (p_1,l_1)-Lift of W(p) for Prime p >= 5 (DS28 Prob. 11)"
     authors:
       - "Tyler B. Hughes"
     id: "https://doi.org/10.5281/zenodo.24745964"
@@ -74,7 +74,7 @@ sources:
     location: "Combinatorica 9 (1989), no. 3, 315-320"
     relationship: independently-proves
     author_endorsement: not-contacted
-    note: "zbMATH review Zbl 0692.05014 read (paywalled original unread). Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, proved unconditionally in this formalization by planarFunctionsQuadratic_all_odd_prime via an elementary cyclotomic degree-bound argument."
+    note: "Zbl 0692.05014 record and keywords checked. The classification is reported by Beierle and Beyne, §1. The original article was not accessed. Independent classification of planar functions over prime fields F_p (p odd prime) as quadratic polynomials, proved unconditionally in this formalization by planarFunctionsQuadratic_all_odd_prime via an elementary cyclotomic degree-bound argument."
   - title: "A degree bound for planar functions"
     authors:
       - "Christof Beierle"
