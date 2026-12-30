@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "Eight-Cycles in $(p_1, l_1)$-Lifts of $W(p)$ for Primes $p \\ge 5$ and $C_8$-Free $B\\Gamma_4$ Graphs up to $q = 27$",
+  "paper_title": "No C8-Free (p_1,l_1)-Lift of W(p) for Prime p >= 5 (DS28 Prob. 11)",
   "human_referee_status": "pending",
   "lean": {
     "enabled": true,
@@ -15,16 +15,16 @@
     "require_full_verify_coverage": false,
     "closure_hashes": {
       "GeneralizedQuadrangleC8Lift.lean": "6c2888091527a95f09ad835e984e953f0ef4a1d284bc2234a455404be1653cb5",
-      "GeneralizedQuadrangleC8Lift/Basic.lean": "adf6ad2c63815dc984597cbc30f39e053736da5e7414f4139819afc32c2cd9d6",
-      "GeneralizedQuadrangleC8Lift/Cycle.lean": "34f2aef6504ecdcf58b75adfd33cc6b94ccdba06509280d2ea5e75a205348610",
-      "GeneralizedQuadrangleC8Lift/Defs.lean": "56b846ea201237490443ad430510f8f147e1ede6d8c737ae82d4cbe8c49dcb14",
-      "GeneralizedQuadrangleC8Lift/PlOnly.lean": "2b0c9a21068ca35cacbfe711bea1c658c8d6ea4d60da1a3d932aef521d10f99f",
+      "GeneralizedQuadrangleC8Lift/Basic.lean": "cda2e6e3b33acd128f3506f318af3fc3a06cad5bf1fe771c237ccb451d1f1fd6",
+      "GeneralizedQuadrangleC8Lift/Cycle.lean": "868b9f8037047a5f4cc6116f01ae8d83434d041cdebd0917ffb7c2c2571f745d",
+      "GeneralizedQuadrangleC8Lift/Defs.lean": "abc428e422f91174c5a1b56e2aa7049a14002722881b9988c9ff2e3f0a01bf38",
+      "GeneralizedQuadrangleC8Lift/PlOnly.lean": "228ac5096c8cc18bd39dd577e858a91fc67b9b3a0a335a7963d81ce39eef60a5",
       "GeneralizedQuadrangleC8Lift/PlanarFive.lean": "5c6992cd840744440c5649a0c7b1bffe146f9ff9ec068b94e479d7963217b3dd",
       "GeneralizedQuadrangleC8Lift/PlanarPrime.lean": "21d624649f7f329dce3e1d483ec234125fc28742312ae74288e18bdec5a32797",
-      "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "6b5dea4daaf5a74980bfa7ff2214942050c18cc03d9c102ddceb3a14e3c5f963",
-      "GeneralizedQuadrangleC8Lift/Sanity.lean": "6243d9b509dc77348e284aceca13ec3ed4886332d4fcc8db9e4a0f9c46c38349",
+      "GeneralizedQuadrangleC8Lift/Quadrangle.lean": "8833fd0ab322c9df9b3f6a665afed5daa07c272e56ca8d9c036d4caea5cd0bab",
+      "GeneralizedQuadrangleC8Lift/Sanity.lean": "579787946c166ea3c3c5f57884c6c445abfefb475d8254a3f1aae3c624373e88",
       "GeneralizedQuadrangleC8Lift/TwinBlowup.lean": "cb4ef5d0c5df4abcaa4663e3b6d40fe3c328657a058d73f6818dd3c57781aed0",
-      "GeneralizedQuadrangleC8Lift/Witnesses.lean": "db4c8f273bdf198c0c00e16026e6c6f1b80a1ce7e8fde3d62a00ec5888aaf682"
+      "GeneralizedQuadrangleC8Lift/Witnesses.lean": "4e0c67314d9f2a46bd50cee4aaec9a47179ccaa7d140062a5412d0242449e4ce"
     },
     "config_hashes": {
       "lean-toolchain": "ca5f1f601d34c49079e38d7e7041eb0f2a9c227fbc1df0f404820069a052330c",
@@ -95,46 +95,16 @@
         "unclosed_string": false
       },
       "GeneralizedQuadrangleC8Lift/Defs.lean": {
-        "code_sha256": "f8bd88cb61cb044909efc7943362619d25e94a3ea1728011170422343d364075",
-        "code_lines": 43,
+        "code_sha256": "dcb098ba09f85a1dc1d4cecf59676e2667e3dbd3a31e3bf1f90af5cc7d7e14d9",
+        "code_lines": 62,
         "doc_slots": [
           [
-            2,
+            21,
             false,
             "mod_doc"
           ],
           [
-            4,
-            false,
-            "decl_doc"
-          ],
-          [
-            9,
-            false,
-            "decl_doc"
-          ],
-          [
-            14,
-            false,
-            "decl_doc"
-          ],
-          [
-            18,
-            false,
-            "decl_doc"
-          ],
-          [
-            22,
-            false,
-            "decl_doc"
-          ],
-          [
-            24,
-            false,
-            "decl_doc"
-          ],
-          [
-            26,
+            23,
             false,
             "decl_doc"
           ],
@@ -144,22 +114,52 @@
             "decl_doc"
           ],
           [
-            30,
+            33,
             false,
             "decl_doc"
           ],
           [
-            32,
+            37,
             false,
             "decl_doc"
           ],
           [
-            34,
+            41,
             false,
             "decl_doc"
           ],
           [
-            36,
+            43,
+            false,
+            "decl_doc"
+          ],
+          [
+            45,
+            false,
+            "decl_doc"
+          ],
+          [
+            47,
+            false,
+            "decl_doc"
+          ],
+          [
+            49,
+            false,
+            "decl_doc"
+          ],
+          [
+            51,
+            false,
+            "decl_doc"
+          ],
+          [
+            53,
+            false,
+            "decl_doc"
+          ],
+          [
+            55,
             false,
             "decl_doc"
           ]
