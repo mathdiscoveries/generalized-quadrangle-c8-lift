@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "paper_title": "No C8-Free (p_1,l_1)-Lift of W(p) for Prime p >= 5 (DS28 Prob. 11)",
+  "paper_title": "8-cycles in first-coordinate lifts of W(p) over prime fields",
   "human_referee_status": "pending",
   "lean": {
     "enabled": true,
